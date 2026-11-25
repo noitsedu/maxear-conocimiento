@@ -1,0 +1,37 @@
+[
+  {
+    "id": "historia",
+    "pregunta": "Quiero entender cómo hemos llegado hasta aquí",
+    "tema": "Historia",
+    "descripcion": "De los primeros humanos a la historia que casi nadie se atreve a contar.",
+    "libros": ["sapiens", "spqr", "napoleon", "historia-general-de-las-drogas"]
+  },
+  {
+    "id": "filosofia",
+    "pregunta": "Quiero pensar mejor sobre la vida",
+    "tema": "Filosofía",
+    "descripcion": "De las preguntas de siempre a los dos filósofos que lo empezaron todo.",
+    "libros": ["las-preguntas-de-la-vida", "meditaciones", "la-republica", "etica-a-nicomaco"]
+  },
+  {
+    "id": "matematicas",
+    "pregunta": "Quiero perderle el miedo a las matemáticas",
+    "tema": "Matemáticas",
+    "descripcion": "Del cuento al rigor: de los acertijos al cálculo de verdad.",
+    "libros": ["el-hombre-que-calculaba", "el-ultimo-teorema-de-fermat", "la-musica-de-los-numeros-primos", "calculus-spivak"]
+  },
+  {
+    "id": "dinero-poder",
+    "pregunta": "Quiero entender el dinero y el poder",
+    "tema": "Economía y poder",
+    "descripcion": "De tu propia cartera a las fuerzas que mueven países enteros.",
+    "libros": ["la-psicologia-del-dinero", "el-principe", "por-que-fracasan-los-paises", "el-capital"]
+  },
+  {
+    "id": "literatura",
+    "pregunta": "Quiero que una novela me cambie la cabeza",
+    "tema": "Literatura",
+    "descripcion": "Cuatro historias que no se olvidan, de la más breve a la más grande.",
+    "libros": ["el-extranjero", "1984", "crimen-y-castigo", "don-quijote"]
+  }
+]

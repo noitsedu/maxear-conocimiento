@@ -1,0 +1,472 @@
+{
+  "1984": {
+    "archivo": "/portadas/1984.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788418933011",
+    "editorial": "Editorial Alma",
+    "anio": "2023",
+    "idioma": "spa",
+    "anchoPx": 720
+  },
+  "stilton-isla-del-tesoro": {
+    "archivo": "/portadas/stilton-isla-del-tesoro.jpg",
+    "fuente": "aportada a mano",
+    "idioma": "spa",
+    "anchoPx": 673
+  },
+  "sapiens": {
+    "archivo": "/portadas/sapiens.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 7387235,
+    "url": "https://covers.openlibrary.org/b/id/7387235-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 789,
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "como-ganar-amigos": {
+    "archivo": "/portadas/como-ganar-amigos.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788493664923",
+    "editorial": "ELIPSE",
+    "anio": "2012",
+    "idioma": "spa",
+    "anchoPx": 805
+  },
+  "el-hombre-que-calculaba": {
+    "archivo": "/portadas/el-hombre-que-calculaba.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788490569986",
+    "editorial": "Molino RBA",
+    "anio": "2018",
+    "idioma": "spa",
+    "anchoPx": 789
+  },
+  "la-metamorfosis": {
+    "archivo": "/portadas/la-metamorfosis.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788420651361",
+    "editorial": "Alianza",
+    "anio": "2011",
+    "idioma": "spa",
+    "anchoPx": 794
+  },
+  "las-preguntas-de-la-vida": {
+    "archivo": "/portadas/las-preguntas-de-la-vida.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788434453630",
+    "editorial": "Ariel",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 760
+  },
+  "la-psicologia-del-dinero": {
+    "archivo": "/portadas/la-psicologia-del-dinero.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788408268130",
+    "editorial": "Booket",
+    "anio": "Feb ",
+    "idioma": "spa",
+    "anchoPx": 790
+  },
+  "protocolos": {
+    "archivo": "/portadas/protocolos.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788408327370",
+    "editorial": "Planeta",
+    "anio": "2026",
+    "idioma": "spa",
+    "anchoPx": 793
+  },
+  "el-extranjero": {
+    "archivo": "/portadas/el-extranjero.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9786313006670",
+    "editorial": "V & R Editoras S.A.",
+    "anio": "2026",
+    "idioma": "spa",
+    "anchoPx": 798
+  },
+  "el-hombre-en-busca-de-sentido": {
+    "archivo": "/portadas/el-hombre-en-busca-de-sentido.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788425432026",
+    "editorial": "Herder",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 700
+  },
+  "momentos-estelares": {
+    "archivo": "/portadas/momentos-estelares.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788408272366",
+    "editorial": "",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 784
+  },
+  "siddhartha": {
+    "archivo": "/portadas/siddhartha.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788497596664",
+    "editorial": "",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 790
+  },
+  "el-ciclista": {
+    "archivo": "/portadas/el-ciclista.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 13598913,
+    "url": "https://covers.openlibrary.org/b/id/13598913-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 311
+  },
+  "el-ultimo-teorema-de-fermat": {
+    "archivo": "/portadas/el-ultimo-teorema-de-fermat.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788408153887",
+    "editorial": "Booket («El enigma de Fermat»)",
+    "anio": "2016",
+    "idioma": "spa",
+    "anchoPx": 782
+  },
+  "meditaciones": {
+    "archivo": "/portadas/meditaciones.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788418395208",
+    "editorial": "Editorial Alma",
+    "anio": "2022",
+    "idioma": "spa",
+    "anchoPx": 667
+  },
+  "el-principe": {
+    "archivo": "/portadas/el-principe.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788420664231",
+    "editorial": "Alianza",
+    "anio": "2010",
+    "idioma": "spa",
+    "anchoPx": 795
+  },
+  "el-arbol-de-la-ciencia": {
+    "archivo": "/portadas/el-arbol-de-la-ciencia.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788420653297",
+    "editorial": "Alianza",
+    "anio": "2011",
+    "idioma": "spa",
+    "anchoPx": 795
+  },
+  "el-arte-de-tener-razon": {
+    "archivo": "/portadas/el-arte-de-tener-razon.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 3359538,
+    "url": "https://covers.openlibrary.org/b/id/3359538-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 866,
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "tropezar-con-la-felicidad": {
+    "archivo": "/portadas/tropezar-con-la-felicidad.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788434440227",
+    "editorial": "Ariel",
+    "anio": "2026",
+    "idioma": "spa",
+    "anchoPx": 766
+  },
+  "el-proceso": {
+    "archivo": "/portadas/el-proceso.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788497592819",
+    "editorial": "Debolsillo",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 789
+  },
+  "spqr": {
+    "archivo": "/portadas/spqr.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 12390933,
+    "url": "https://covers.openlibrary.org/b/id/12390933-L.jpg",
+    "idioma": "por",
+    "anchoPx": 821,
+    "revisar": true,
+    "motivo": "no es edición en español",
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "las-leyes-de-la-naturaleza-humana": {
+    "archivo": "/portadas/las-leyes-de-la-naturaleza-humana.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 12325377,
+    "url": "https://covers.openlibrary.org/b/id/12325377-L.jpg",
+    "idioma": "desconocido",
+    "anchoPx": 738,
+    "revisar": true,
+    "motivo": "idioma sin confirmar",
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "matar-a-un-ruisenor": {
+    "archivo": "/portadas/matar-a-un-ruisenor.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788490701218",
+    "editorial": "B de Bolsillo",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 781
+  },
+  "discurso-del-metodo": {
+    "archivo": "/portadas/discurso-del-metodo.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 13192050,
+    "url": "https://covers.openlibrary.org/b/id/13192050-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 762,
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "niebla": {
+    "archivo": "/portadas/niebla.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788412055870",
+    "editorial": "Ediciones del Viento",
+    "anio": "2020",
+    "idioma": "spa",
+    "anchoPx": 775
+  },
+  "historia-del-mundo": {
+    "archivo": "/portadas/historia-del-mundo.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 14250659,
+    "url": "https://covers.openlibrary.org/b/id/14250659-L.jpg",
+    "idioma": "desconocido",
+    "anchoPx": 794,
+    "revisar": true,
+    "motivo": "idioma sin confirmar",
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "anatomia-de-un-instante": {
+    "archivo": "/portadas/anatomia-de-un-instante.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788439722137",
+    "editorial": "Mondadori",
+    "anio": "2009",
+    "idioma": "spa",
+    "anchoPx": 650
+  },
+  "el-inversor-inteligente": {
+    "archivo": "/portadas/el-inversor-inteligente.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 13270364,
+    "url": "https://covers.openlibrary.org/b/id/13270364-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 801,
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "como-plantear-y-resolver-problemas": {
+    "archivo": "/portadas/como-plantear-y-resolver-problemas.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9789682400643",
+    "editorial": "Trillas",
+    "anio": "1994",
+    "idioma": "spa",
+    "anchoPx": 777
+  },
+  "la-musica-de-los-numeros-primos": {
+    "archivo": "/portadas/la-musica-de-los-numeros-primos.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788496489837",
+    "editorial": "Acantilado",
+    "anio": "2007",
+    "idioma": "spa",
+    "anchoPx": 763
+  },
+  "justicia": {
+    "archivo": "/portadas/justicia.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 11513945,
+    "url": "https://covers.openlibrary.org/b/id/11513945-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 780,
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "camino-de-servidumbre": {
+    "archivo": "/portadas/camino-de-servidumbre.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788420651682",
+    "editorial": "Alianza",
+    "anio": "2011",
+    "idioma": "spa",
+    "anchoPx": 800
+  },
+  "napoleon": {
+    "archivo": "/portadas/napoleon.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9780143127857",
+    "editorial": "Penguin (inglés)",
+    "anio": "",
+    "idioma": "eng",
+    "anchoPx": 800,
+    "revisar": true,
+    "motivo": "no es edición en español"
+  },
+  "el-arte-de-la-estadistica": {
+    "archivo": "/portadas/el-arte-de-la-estadistica.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788412619850",
+    "editorial": "Capitán Swing",
+    "anio": "2023",
+    "idioma": "spa",
+    "anchoPx": 769
+  },
+  "el-cisne-negro": {
+    "archivo": "/portadas/el-cisne-negro.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788408008545",
+    "editorial": "Booket",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 783
+  },
+  "por-que-fracasan-los-paises": {
+    "archivo": "/portadas/por-que-fracasan-los-paises.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 7250080,
+    "url": "https://covers.openlibrary.org/b/id/7250080-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 817,
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "asi-hablo-zaratustra": {
+    "archivo": "/portadas/asi-hablo-zaratustra.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788420650913",
+    "editorial": "Alianza",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 800
+  },
+  "la-divina-comedia": {
+    "archivo": "/portadas/la-divina-comedia.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788437632186",
+    "editorial": "Cátedra",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 737
+  },
+  "la-republica": {
+    "archivo": "/portadas/la-republica.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9781986350297",
+    "editorial": "CreateSpace Independent Publishing Platform",
+    "anio": "2018",
+    "idioma": "spa",
+    "anchoPx": 800
+  },
+  "crimen-y-castigo": {
+    "archivo": "/portadas/crimen-y-castigo.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9781717353030",
+    "editorial": "CreateSpace Independent Publishing Platform",
+    "anio": "2018",
+    "idioma": "spa",
+    "anchoPx": 800
+  },
+  "prometeo-americano": {
+    "archivo": "/portadas/prometeo-americano.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 13320960,
+    "url": "https://covers.openlibrary.org/b/id/13320960-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 778,
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "historia-general-de-las-drogas": {
+    "archivo": "/portadas/historia-general-de-las-drogas.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788467027532",
+    "editorial": "Espasa (un volumen)",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 775
+  },
+  "el-capital": {
+    "archivo": "/portadas/el-capital.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 12903754,
+    "url": "https://covers.openlibrary.org/b/id/12903754-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 304
+  },
+  "etica-a-nicomaco": {
+    "archivo": "/portadas/etica-a-nicomaco.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 13705487,
+    "url": "https://covers.openlibrary.org/b/id/13705487-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 800,
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "la-historia-del-arte": {
+    "archivo": "/portadas/la-historia-del-arte.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9780714898704",
+    "editorial": "Phaidon",
+    "anio": "",
+    "idioma": "spa",
+    "anchoPx": 840
+  },
+  "cien-anos-de-soledad": {
+    "archivo": "/portadas/cien-anos-de-soledad.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788497592208",
+    "editorial": "Debolsillo",
+    "anio": "2003",
+    "idioma": "spa",
+    "anchoPx": 789
+  },
+  "el-animal-divino": {
+    "archivo": "/portadas/el-animal-divino.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 8443212,
+    "url": "https://covers.openlibrary.org/b/id/8443212-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 352
+  },
+  "calculus-spivak": {
+    "archivo": "/portadas/calculus-spivak.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9788429151367",
+    "editorial": "Reverté",
+    "anio": "1996",
+    "idioma": "spa",
+    "anchoPx": 861
+  },
+  "la-rebelion-de-las-masas": {
+    "archivo": "/portadas/la-rebelion-de-las-masas.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 1047940,
+    "url": "https://covers.openlibrary.org/b/id/1047940-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 678,
+    "nota": "misma portada, versión en alta resolución"
+  },
+  "el-conde-de-montecristo": {
+    "archivo": "/portadas/el-conde-de-montecristo.jpg",
+    "fuente": "Amazon (por ISBN)",
+    "isbn13": "9780343322229",
+    "editorial": "Creative Media Partners, LLC",
+    "anio": "2018",
+    "idioma": "spa",
+    "anchoPx": 800
+  },
+  "don-quijote": {
+    "archivo": "/portadas/don-quijote.jpg",
+    "fuente": "Open Library",
+    "openLibraryId": 13983034,
+    "url": "https://covers.openlibrary.org/b/id/13983034-L.jpg",
+    "idioma": "spa",
+    "anchoPx": 803,
+    "nota": "misma portada, versión en alta resolución"
+  }
+}

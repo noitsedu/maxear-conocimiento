@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* ─── Sistema de diseño (Fase 5, inspirado en Apple Books y apple.com) ─────────
+   · Interfaz: la letra del sistema (SF Pro en Mac/iPhone; Geist en el resto).
+   · Libros (títulos y textos): serif tipo New York (la de Apple Books);
+     en otros sistemas, Iowan Old Style, Charter o Times New Roman.
+   · Colores con variante clara y oscura (la web sigue el modo del sistema). */
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", var(--font-geist), system-ui, sans-serif;
+  --font-serif: "New York", ui-serif, "Iowan Old Style", "Charter", "Times New Roman", Times, Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", var(--font-geist-mono), monospace;
+
+  /* Curva de las animaciones: arranca rápido y frena suave */
+  --ease-libro: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  /* Colores con nombre (ver :root más abajo) */
+  --color-fondo: var(--fondo);
+  --color-tinta: var(--tinta);
+  --color-tinta-2: var(--tinta-2);
+  --color-tinta-3: var(--tinta-3);
+  --color-pista: var(--pista);
+  --color-mando: var(--mando);
+  --color-linea: var(--linea);
+}
+
+/* Claro: contraste tinta 16,3:1 · tinta-2 4,9:1 sobre el fondo */
+:root {
+  --fondo: #fbfbfd;
+  --tinta: #1d1d1f;
+  --tinta-2: #6e6e73;
+  --tinta-3: #d2d2d7;
+  --pista: rgb(232 232 237 / 0.62);
+  --mando: #ffffff;
+  --linea: rgb(0 0 0 / 0.08);
+  --foco: rgb(255 255 255 / 1);
+  --suelo: #eeeef2; /* suelo del escaparate, bajo los libros */
+  color-scheme: light;
+}
+
+/* Oscuro: contraste tinta 18,9:1 · tinta-2 7,6:1 sobre negro */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #000000;
+    --tinta: #f5f5f7;
+    --tinta-2: #a1a1a6;
+    --tinta-3: #3a3a3c;
+    --pista: rgb(118 118 128 / 0.24);
+    --mando: rgb(99 99 102 / 0.75);
+    --linea: rgb(255 255 255 / 0.1);
+    --foco: rgb(60 60 67 / 0.55);
+    --suelo: #161618;
+    color-scheme: dark;
+  }
+}
+
+/* Nota: los estilos 3D de la estantería están dentro de los propios componentes
+   (Estanteria3D.tsx y Libro3D.tsx) como clases de Tailwind. */
