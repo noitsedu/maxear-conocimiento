@@ -5,7 +5,7 @@ import AccionesLista from "@/components/AccionesLista";
 import Estanteria3D from "@/components/Estanteria3D";
 import Marco from "@/components/Marco";
 import { aItems, porSlugs } from "@/lib/catalogo";
-import { avisoDe, motivoDe } from "@/lib/listas/elegir";
+import { avisoDe } from "@/lib/listas/elegir";
 import { comoParametros, leerRespuestas, tituloDe } from "@/lib/listas/respuestas";
 
 // Una lista: /lista?temas=…&nivel=…&…&l=<libro>,<libro>…
@@ -34,7 +34,7 @@ export async function generateMetadata(props: PageProps<"/lista">): Promise<Meta
 async function Lista(props: PageProps<"/lista">) {
   const { libros, respuestas, titulo } = await leer(props);
   if (!libros.length) redirect("/");
-  const items = aItems(libros).map((it, i) => ({ ...it, motivo: respuestas ? motivoDe(libros[i], respuestas, i, libros.length) : undefined }));
+  const items = aItems(libros, { enIngles: respuestas?.idioma === "en" });
   const slugs = libros.map((l) => l.slug);
   const aviso = respuestas && avisoDe(libros, respuestas);
   const parametros = respuestas ? comoParametros(respuestas).toString() : "";

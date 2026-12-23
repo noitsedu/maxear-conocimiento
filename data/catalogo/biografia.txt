@@ -1,42 +1,61 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-Steve Jobs|Walter Isaacson|1|5|tecnologia|El carácter imposible de quien cambió varias industrias.
-Einstein: su vida y su universo|Walter Isaacson|2|5|ciencia|El genio rebelde detrás de la relatividad.
-Leonardo da Vinci|Walter Isaacson|2|5|arte|La curiosidad sin límites de quien lo dibujaba todo.
-Elon Musk|Walter Isaacson|1|5|tecnologia|Cohetes, coches y caos, vistos muy de cerca.
-Benjamin Franklin|Walter Isaacson|2|5|historia|Impresor, inventor, diplomático: un hombre hecho a sí mismo.
-Diario de Ana Frank|Ana Frank|1|2|historia|La voz de una adolescente escondida de los nazis.
-El largo camino hacia la libertad|Nelson Mandela|2|6|politica-economia|De una aldea a la presidencia, pasando por veintisiete años de cárcel.
-Autobiografía: historia de mis experiencias con la verdad|Mahatma Gandhi|3|5|filosofia|Gandhi cuenta sus errores y cómo llegó a la no violencia.
-Autobiografía de Malcolm X|Malcolm X y Alex Haley|2|5|politica-economia|De la calle y la cárcel a líder que hizo temblar a su país.
-Mi historia|Michelle Obama|1|4|politica-economia|Una chica de Chicago llega a la Casa Blanca sin dejar de ser ella.
-Una educación|Tara Westover|1|3|psicologia|Creció sin escuela, en una familia aislada, y acabó en Cambridge.
-Open|Andre Agassi|1|4|psicologia|Un campeón de tenis que odiaba el tenis.
-Nunca te pares|Phil Knight|1|3|finanzas|El fundador de Nike cuenta cómo estuvo a punto de perderlo todo.
-María Antonieta|Stefan Zweig|2|4|historia|Una mujer corriente a la que la historia no dejó serlo.
-María Estuardo|Stefan Zweig|2|4|historia|Una reina, sus pasiones y su rival.
-Fouché|Stefan Zweig|2|3|politica-economia|El político que traicionó a todos y sobrevivió a todos.
-Magallanes|Stefan Zweig|2|3|historia|El hombre que quiso dar la vuelta al mundo y no volvió.
-Castellio contra Calvino|Stefan Zweig|3|3|filosofia|Un hombre solo defiende la tolerancia frente al fanatismo.
-Tres maestros: Balzac, Dickens, Dostoievski|Stefan Zweig|3|2|literatura|Tres novelistas vistos por otro gran escritor.
-Vidas paralelas|Plutarco|4|10|historia|Grandes griegos y romanos comparados por parejas.
-Limónov|Emmanuel Carrère|2|4|historia|Poeta, mercenario, preso: una vida rusa que parece inventada.
-El adversario|Emmanuel Carrère|2|1|misterio|Fingió ser médico durante años. Después mató a su familia.
-Confieso que he vivido|Pablo Neruda|2|4|literatura|Las memorias de un poeta que estuvo en todas partes.
-Vivir para contarla|Gabriel García Márquez|2|5|literatura|De dónde salieron las historias de Macondo.
-Mi último suspiro|Luis Buñuel|1|3|arte|El cineasta recuerda su vida con humor y surrealismo.
-Vida secreta de Salvador Dalí|Salvador Dalí|2|4|arte|Dalí inventa a Dalí, y es difícil no seguirle el juego.
-Cartas a Theo|Vincent van Gogh|2|4|arte|Van Gogh se explica ante su hermano: el arte, el dinero y el dolor.
-Marie Curie: la vida heroica|Ève Curie|2|4|ciencia|La científica de los dos Nobel, contada por su hija.
-Alan Turing|Andrew Hodges|4|8|tecnologia|El matemático que descifró Enigma e imaginó el ordenador.
-La noche|Elie Wiesel|1|1|historia|Un adolescente en Auschwitz pierde a su familia y su fe.
-Persépolis|Marjane Satrapi|1|1|historia|Crecer en Irán durante la revolución, en viñetas.
-Maus|Art Spiegelman|1|1|historia|El Holocausto contado en cómic por el hijo de un superviviente.
-Hitler|Ian Kershaw|4|12|historia|El estudio de referencia sobre el dictador y el país que lo siguió.
-Stalin: la corte del zar rojo|Simon Sebag Montefiore|3|8|historia|La intimidad del terror: cómo vivía el círculo de Stalin.
-Churchill: la biografía|Andrew Roberts|4|10|historia|Los fracasos y la hora decisiva de Winston Churchill.
-Alejandro Magno|Robin Lane Fox|3|6|historia|El rey que conquistó medio mundo antes de los treinta y tres.
-Cleopatra|Stacy Schiff|2|4|historia|La reina de Egipto sin la leyenda que escribieron sus enemigos.
-Pablo Escobar: mi padre|Juan Pablo Escobar|1|4|historia|El narcotraficante visto por su hijo, sin glorificarlo.
-Hacia rutas salvajes|Jon Krakauer|1|2|filosofia|Un joven lo dejó todo y se fue a Alaska. Esto fue lo que buscaba.
-Mal de altura|Jon Krakauer|1|3|historia|La tragedia del Everest de 1996, contada por quien estaba allí.
-Yo sé por qué canta el pájaro enjaulado|Maya Angelou|2|3|literatura|La infancia de una niña negra en el sur de Estados Unidos.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Steve Jobs|Walter Isaacson|1|5|tecnologia|Steve Jobs|Un genio insoportable cambió varias industrias en zapatillas. Isaacson no lo perdona ni lo hunde, y por eso es tan bueno.
+Einstein: su vida y su universo|Walter Isaacson|2|5|ciencia|Einstein: His Life and Universe|No, no suspendía matemáticas. Lo demás es todavía mejor: una oficina de patentes, un año milagroso y poquísimos calcetines.
+Leonardo da Vinci|Walter Isaacson|2|5|arte|Leonardo da Vinci|Dejaba casi todo a medias, y aun así es Leonardo. La mejor noticia que tendremos nunca los que empezamos demasiadas cosas.
+Elon Musk|Walter Isaacson|1|5|tecnologia|Elon Musk|Isaacson lo siguió durante dos años y salió vivo. Te caiga bien o fatal, entenderás de dónde sale tanto ruido.
+Benjamin Franklin|Walter Isaacson|2|5|politica|Benjamin Franklin: An American Life|Impresor, inventor, diplomático y ligón. Hizo tantas cosas que tu currículum parecerá una nota adhesiva.
+Diario de Ana Frank|Ana Frank|1|2|historia|The Diary of a Young Girl|Una adolescente lista, graciosa y encerrada. Su humor hace que duela mucho más. Hay que leerlo, y releerlo.
+El largo camino hacia la libertad|Nelson Mandela|2|6|politica|Long Walk to Freedom|Veintisiete años preso y salió sin ganas de venganza. Tú sigues enfadado por un aparcamiento de 2019.
+Autobiografía: historia de mis experiencias con la verdad|Mahatma Gandhi|3|5|filosofia-practica|The Story of My Experiments with Truth|Gandhi cuenta sus dudas, sus manías y sus dietas con una honestidad desconcertante. Menos santo que en el póster y más interesante.
+Autobiografía de Malcolm X|Malcolm X y Alex Haley|2|5|politica|The Autobiography of Malcolm X|De delincuente a líder, y con el valor de cambiar de opinión en público. Eso último lo hace poquísima gente.
+Mi historia|Michelle Obama|1|4|politica|Becoming|De un barrio de Chicago a la Casa Blanca, y sin perder la guasa. Cuenta lo raro que es no poder abrir una ventana.
+Una educación|Tara Westover|1|3|psicologia|Educated|Pisó un aula por primera vez a los diecisiete años y acabó doctorándose en Cambridge. Quéjate otra vez de tus deberes.
+Open|Andre Agassi|1|4|psicologia|Open|Uno de los mejores tenistas de la historia confiesa que odia el tenis. Y habla de su peluquín. No hace falta más.
+Nunca te pares|Phil Knight|1|3|negocios|Shoe Dog|Cómo unas zapatillas vendidas desde un maletero acabaron siendo Nike. Casi se arruina en cada capítulo, y se lee del tirón.
+María Antonieta|Stefan Zweig|2|4|historia|Marie Antoinette|Zweig coge a una reina frívola y te la devuelve persona. Lo de «que coman pasteles», por cierto, es más que dudoso.
+María Estuardo|Stefan Zweig|2|4|historia|Mary Stuart|Dos reinas, una isla y muy poco sitio. Zweig cuenta la historia como si hubiera estado detrás de la cortina.
+Fouché|Stefan Zweig|2|3|politica|Joseph Fouché|El político que traicionó a todos y sobrevivió a todos. Recomendado como guía de campo, no como ejemplo.
+Magallanes|Stefan Zweig|2|3|historia|Conqueror of the Seas|Salieron cinco barcos y volvió uno. Zweig te embarca sin mareos y con motines.
+Castellio contra Calvino|Stefan Zweig|3|3|filosofia|The Right to Heresy|Un hombre solo contra el fanatismo de su época. Zweig lo escribió en 1936, y no hablaba solo del siglo XVI.
+Tres maestros: Balzac, Dickens, Dostoievski|Stefan Zweig|3|2|literatura|Three Masters|Zweig te presenta a tres gigantes con el entusiasmo de un fan. Sales con una lista de lecturas nueva. Perdón.
+Vidas paralelas|Plutarco|4|10|historia|Parallel Lives|Un griego y un romano, frente a frente, a ver quién fue mejor. Plutarco inventó el debate de «Messi o Cristiano».
+Limónov|Emmanuel Carrère|2|4|historia|Limonov|Poeta, vagabundo, mayordomo, soldado y peligro público. Carrère no sabe si admirarlo o llamar a la policía, y tú tampoco.
+El adversario|Emmanuel Carrère|2|1|misterio|The Adversary|Fingió ser médico durante dieciocho años y, al ir a descubrirse, hizo lo impensable. Real, breve y te deja helado.
+Confieso que he vivido|Pablo Neruda|2|4|literatura|Memoirs|Neruda cuenta su vida con mesa larga y vino. Hay páginas preciosas y alguna indefendible: léelo entero.
+Vivir para contarla|Gabriel García Márquez|2|5|literatura|Living to Tell the Tale|García Márquez demuestra que no se inventaba tanto. Su familia ya venía escrita.
+Mi último suspiro|Luis Buñuel|1|3|arte|My Last Sigh|Buñuel da la receta de su dry martini y habla de Dios, por ese orden. Las memorias más simpáticas de un surrealista de Calanda.
+Vida secreta de Salvador Dalí|Salvador Dalí|2|4|arte|The Secret Life of Salvador Dalí|Dalí a los seis años quería ser cocinera; a los siete, Napoleón. Su ambición, avisa, no ha parado de crecer. No te creas nada y disfruta.
+Cartas a Theo|Vincent van Gogh|2|4|arte|The Letters of Vincent van Gogh|El hombre que no vendía cuadros escribía cartas maravillosas a su hermano. Se te quita la idea del loco y te queda un amigo.
+Marie Curie: la vida heroica|Ève Curie|2|4|ciencia|Madame Curie|La cuenta su hija, así que hay cariño. Dos Nobel, un cobertizo con goteras y ni una queja: qué rabia da la gente así.
+Alan Turing|Andrew Hodges|4|8|tecnologia|Alan Turing: The Enigma|Ayudó a ganar una guerra e imaginó el ordenador, y su país se lo agradeció condenándolo. Larga, rigurosa y necesaria.
+La noche|Elie Wiesel|1|1|historia|Night|Wiesel tenía quince años cuando llegó a Auschwitz. Cien páginas que no se comentan: se leen.
+Persépolis|Marjane Satrapi|1|1|historia|Persepolis|Crecer en Irán con velo, revolución e Iron Maiden. En blanco y negro, con más matices que muchos ensayos.
+Maus|Art Spiegelman|1|1|historia|Maus|El Holocausto contado con ratones y gatos, y con un padre difícil de aguantar. El cómic que calló a los que decían «es solo un cómic».
+Hitler|Ian Kershaw|4|12|historia|Hitler|Cómo un don nadie acabó destruyendo Europa, y cuánta gente le abrió la puerta. Kershaw no hace un monstruo: hace algo peor, una explicación.
+Stalin: la corte del zar rojo|Simon Sebag Montefiore|3|8|historia|Stalin: The Court of the Red Tsar|Cenas, chistes y purgas en la corte de Stalin. Lo más aterrador es lo normales que parecían en la sobremesa.
+Churchill: la biografía|Andrew Roberts|4|10|politica|Churchill: Walking with Destiny|Metía la pata a lo grande y acertó cuando más falta hacía. Roberts se lee miles de papeles para que tú disfrutes de los desplantes.
+Alejandro Magno|Robin Lane Fox|3|6|historia|Alexander the Great|A los treinta y dos había conquistado medio mundo conocido. Tú a los treinta y dos estabas aprendiendo a poner lavadoras.
+Cleopatra|Stacy Schiff|2|4|historia|Cleopatra: A Life|Hablaba muchas lenguas y dirigía un imperio, y la recordamos por el maquillaje. Schiff arregla la injusticia.
+Pablo Escobar: mi padre|Juan Pablo Escobar|1|4|historia|Pablo Escobar: My Father|El hijo cuenta al padre sin convertirlo en serie. Buen antídoto si te has comprado la camiseta.
+Hacia rutas salvajes|Jon Krakauer|1|2|filosofia-practica|Into the Wild|Un joven lo deja todo y se va solo a Alaska. Unos lo ven como un héroe y otros como un insensato; Krakauer te deja decidir.
+Mal de altura|Jon Krakauer|1|3|historia|Into Thin Air|El autor subió al Everest el peor día posible y volvió para contarlo. Lo leerás con manta y se te quitarán las ganas de aventura.
+Yo sé por qué canta el pájaro enjaulado|Maya Angelou|2|3|literatura|I Know Why the Caged Bird Sings|Angelou cuenta una infancia durísima con una voz que sale cantando. Hay libros que hacen compañía, y este es de esos.
+Autobiografía|Charles Darwin|1|1|ciencia|The Autobiography of Charles Darwin|Darwin escribe para sus hijos y se describe como un tipo lento con buena paciencia. La falsa modestia mejor fundamentada de la ciencia.
+Memorias de ultratumba|François-René de Chateaubriand|4|14|historia|Memoirs from Beyond the Grave|Quería que se publicaran cuando ya no pudieran contestarle. Conoció a Napoleón y te recuerda que Napoleón lo conoció a él.
+Isabel la Católica|Manuel Fernández Álvarez|3|7|historia|-|Ni la santa del sello ni la mala del póster. Una reina con muchísimo trabajo y pocas dudas.
+Carlos V, el césar y el hombre|Manuel Fernández Álvarez|4|10|historia|-|Heredó medio mundo, viajó sin parar y acabó en Yuste comiendo lo que no debía. El peso de la corona, en varios sentidos.
+Goya|Robert Hughes|3|6|arte|Goya|Hughes sobrevivió a un accidente soñando con Goya y luego escribió esto. Pasión de crítico con resaca de hospital.
+Los años|Annie Ernaux|3|2|historia|The Years|Ernaux cuenta su vida sin decir «yo», y es también la de todos. Un álbum de fotos escrito, y sin posar.
+Correr|Jean Echenoz|1|1|historia|Running|Zátopek corría horrible y lo ganaba todo. Una vida contada con la misma zancada: rara y perfecta.
+De qué hablo cuando hablo de correr|Haruki Murakami|1|1|desarrollo-personal|What I Talk About When I Talk About Running|Murakami corre maratones y escribe novelas con el mismo método: aburrirse con disciplina. Te levantas del sofá, al menos mentalmente.
+Éramos unos niños|Patti Smith|1|3|arte|Just Kids|Patti Smith y Robert Mapplethorpe, pobres y jóvenes en Nueva York. La única vez que da envidia no tener para cenar.
+Born to Run|Bruce Springsteen|1|6|arte|Born to Run|El Jefe escribe como canta: largo, sincero y con guitarras. Habla de su depresión con una valentía poco rockera, o muy rockera.
+Mi vida|Isadora Duncan|2|4|arte|My Life|La mujer que se quitó los zapatos y cambió la danza. Vivía como bailaba, sin red y sin zapatillas.
+La vida de Samuel Johnson|James Boswell|4|14|literatura|The Life of Samuel Johnson|Boswell siguió a su ídolo apuntando cada frase. Hoy se llamaría acoso; entonces salió la mejor biografía en inglés.
+Titan|Ron Chernow|3|10|negocios|=|Rockefeller fue el hombre más rico del mundo y daba monedas de diez centavos de propina. Chernow lo explica todo menos eso, y casi también.
+Alexander Hamilton|Ron Chernow|3|11|historia|=|El tocho que alguien leyó de vacaciones y convirtió en musical de rap. Tú con las tuyas haces fotos de los pies.
+The Snowball|Alice Schroeder|2|10|dinero|=|La vida de Warren Buffett, con sus aciertos, sus hamburguesas y sus meteduras de pata en casa. Más humano que sus dividendos.
+Genius: The Life and Science of Richard Feynman|James Gleick|2|6|ciencia|=|El Feynman de verdad, detrás de las anécdotas que él mismo contaba tan bien. También sin bongos era extraordinario.
+The Glass Castle|Jeannette Walls|1|3|psicologia|=|Unos padres brillantes, encantadores y un desastre absoluto. Walls los quiere igual, y tú discutes con ella en cada capítulo.
+Born a Crime|Trevor Noah|1|3|historia|=|Su mera existencia era ilegal en la Sudáfrica del apartheid. Un cómico cuenta una infancia tremenda y la que se roba el libro es su madre.
+Bossypants|Tina Fey|1|2|-|=|Consejos para mandar en un mundo de señores, contados con chistes buenísimos. El único libro de liderazgo con el que me he atragantado.

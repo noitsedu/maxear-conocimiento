@@ -7,9 +7,11 @@ export default function PaginaInicio() {
     <main className="flex min-h-screen flex-col items-center px-5 pt-10 pb-8 sm:px-6 sm:pt-16">
       <header className="text-center">
         <h1 className="text-[38px] leading-[1.05] font-semibold tracking-[-0.035em] text-balance text-tinta sm:text-[60px]">¿Cómo maxear tu conocimiento?</h1>
-        <p className="mx-auto mt-3 max-w-[32ch] text-[17px] leading-snug tracking-[-0.01em] text-balance text-tinta-2 sm:max-w-none sm:text-[21px]">
-          Responde cinco preguntas y te monto tu propia estantería.
+        <p className="mx-auto mt-3 max-w-[46ch] text-[17px] leading-snug tracking-[-0.01em] text-balance text-tinta-2 sm:text-[21px]">
+          Seguro que tienes una nota llena de libros que «ya leerás». Contesta a seis preguntas y te doy una lista que sí vas a leer: por dónde
+          empezar, qué va después y por qué.
         </p>
+        <p className="mt-4 text-[14px] font-medium text-tinta-2 sm:text-[15px]">Más de 1.100 libros. Un minuto. Gratis.</p>
       </header>
       <div className="mt-8 flex w-full justify-center sm:mt-12">
         <Formulario />
@@ -18,7 +20,7 @@ export default function PaginaInicio() {
         href="/los-52"
         className="mt-auto flex min-h-11 items-center rounded-full px-4 text-[15px] font-medium text-tinta-2 underline decoration-tinta-3 underline-offset-4 transition outline-none hover:text-tinta focus-visible:outline-2 focus-visible:outline-tinta"
       >
-        O mira la lista de la casa: 52 libros para un año
+        ¿Prefieres no decidir nada? Aquí tienes 52, uno por semana
       </Link>
     </main>
   );

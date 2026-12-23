@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 export default function PaginaLos52() {
-  const items = aItems(catalogo.filter((l) => l.deLaCasa), false);
+  const items = aItems(catalogo.filter((l) => l.deLaCasa), { numerar: false });
   const rutas = rutasDatos.map(({ libros, ...r }) => ({
     ...r,
     indices: libros.map((s) => {

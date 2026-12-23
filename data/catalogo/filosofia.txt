@@ -1,44 +1,56 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-El mundo de Sofía|Jostein Gaarder|1|3|literatura|Una chica recibe cartas anónimas que la llevan por toda la historia de la filosofía.
-Ética para Amador|Fernando Savater|1|1|-|Un padre le explica a su hijo qué es la libertad y cómo se aprende a vivir bien.
-El mito de Sísifo|Albert Camus|3|2|-|Si la vida no tiene un sentido dado, ¿cómo vivirla? El ensayo clave sobre el absurdo.
-Cartas a Lucilio|Séneca|2|3|psicologia|Consejos de un estoico a un amigo sobre el tiempo, el miedo, la amistad y la muerte.
-Sobre la brevedad de la vida|Séneca|1|1|psicologia|La vida no es corta: la desperdiciamos. Un texto breve que cambia cómo miras tu agenda.
-Manual de vida|Epicteto|1|1|psicologia|Qué depende de ti y qué no: el resumen más práctico del estoicismo.
-El banquete|Platón|2|1|-|Varios amigos cenan, beben y discuten qué es el amor.
-Apología de Sócrates|Platón|1|1|derecho|La defensa de Sócrates ante el tribunal que lo condenó a muerte.
-Fedón|Platón|3|1|-|Las últimas horas de Sócrates, conversando sobre el alma y la muerte.
-Política|Aristóteles|4|4|politica-economia|El análisis de las formas de gobierno del que parte casi toda la teoría política.
-Confesiones|San Agustín|3|3|biografia|La búsqueda interior de un hombre que pasó de la vida desordenada a la fe.
-Ensayos|Michel de Montaigne|3|8|psicologia|Un hombre se observa a sí mismo y acaba inventando un género: el ensayo.
-Pensamientos|Blaise Pascal|3|3|-|Fragmentos sobre la fe, la razón y la fragilidad humana.
-Ética demostrada según el orden geométrico|Baruch Spinoza|4|6|-|Dios, la mente y las emociones, demostrados como si fueran geometría.
-Investigación sobre el conocimiento humano|David Hume|3|3|-|¿Cómo sabemos lo que creemos saber? Un clásico contra las falsas certezas.
-Crítica de la razón pura|Immanuel Kant|4|12|-|Los límites de lo que la razón puede conocer. Una de las cumbres más duras de la filosofía.
-Fundamentación de la metafísica de las costumbres|Immanuel Kant|4|3|derecho|De dónde nace el deber moral, según Kant.
-El mundo como voluntad y representación|Arthur Schopenhauer|4|10|-|La visión de un mundo movido por un deseo ciego que nunca se sacia.
-Aforismos sobre el arte de saber vivir|Arthur Schopenhauer|2|2|psicologia|Consejos de un pesimista para sufrir lo menos posible.
-Más allá del bien y del mal|Friedrich Nietzsche|4|3|-|Un ataque a las verdades morales que damos por sentadas.
-La genealogía de la moral|Friedrich Nietzsche|4|2|historia|De dónde salieron las ideas de bueno y malo, y a quién beneficiaron.
-Temor y temblor|Søren Kierkegaard|4|2|-|La historia de Abraham como puerta al problema de la fe y la angustia.
-El existencialismo es un humanismo|Jean-Paul Sartre|2|1|-|Estamos condenados a ser libres: el existencialismo explicado por su autor.
-La náusea|Jean-Paul Sartre|3|2|literatura|Un historiador descubre, en las cosas más corrientes, el vértigo de existir.
-El segundo sexo|Simone de Beauvoir|3|8|historia|Qué ha significado ser mujer a lo largo de la historia. Base del feminismo moderno.
-Tractatus logico-philosophicus|Ludwig Wittgenstein|4|3|matematicas|Los límites del lenguaje son los límites del mundo, en proposiciones numeradas.
-Investigaciones filosóficas|Ludwig Wittgenstein|4|5|-|El significado de las palabras está en cómo las usamos.
-Ser y tiempo|Martin Heidegger|4|12|-|Qué significa existir sabiendo que vamos a morir. Muy exigente.
-La condición humana|Hannah Arendt|4|4|politica-economia|Labor, trabajo y acción: qué hacemos cuando hacemos cosas juntos.
-Eichmann en Jerusalén|Hannah Arendt|3|3|historia|El juicio a un burócrata del Holocausto y la idea de la banalidad del mal.
-Vigilar y castigar|Michel Foucault|4|4|derecho|Cómo pasamos del castigo público a la vigilancia constante.
-La sociedad del cansancio|Byung-Chul Han|2|1|psicologia|Nos explotamos a nosotros mismos y lo llamamos éxito.
-La agonía del Eros|Byung-Chul Han|2|1|psicologia|Por qué el amor se debilita cuando todo se vuelve rendimiento.
-Meditaciones del Quijote|José Ortega y Gasset|3|2|literatura|«Yo soy yo y mi circunstancia»: el comienzo del pensamiento de Ortega.
-Del sentimiento trágico de la vida|Miguel de Unamuno|3|3|-|El choque entre la razón y el deseo de no morir.
-Las consolaciones de la filosofía|Alain de Botton|1|2|psicologia|Seis filósofos aplicados a problemas cotidianos: el dinero, el amor, el fracaso.
-Más Platón y menos Prozac|Lou Marinoff|1|2|psicologia|La filosofía usada como herramienta para los problemas de cada día.
-Zen y el arte del mantenimiento de la motocicleta|Robert M. Pirsig|3|3|literatura|Un viaje en moto entre padre e hijo que se convierte en una pregunta sobre la calidad.
-Tao Te Ching|Lao Tse|2|1|-|Ochenta y un poemas breves sobre el camino, el equilibrio y no forzar las cosas.
-Analectas|Confucio|3|2|politica-economia|Las enseñanzas de Confucio sobre el respeto, el gobierno y la virtud.
-Emilio, o De la educación|Jean-Jacques Rousseau|4|6|psicologia|Cómo educar a un niño sin estropear lo que ya es.
-Sobre la libertad|John Stuart Mill|3|2|politica-economia|Hasta dónde puede llegar el poder de la sociedad sobre cada persona.
-Walden|Henry David Thoreau|2|3|biografia|Dos años en una cabaña para averiguar qué necesitamos de verdad para vivir.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Origen y fundamentos de la desigualdad entre los hombres|Jean-Jacques Rousseau|3|2|politica|Discourse on the Origin of Inequality|Todo iba bien hasta que alguien cercó un terreno y dijo «esto es mío». Rousseau, precursor de las reuniones de lindes.
+El mundo de Sofía|Jostein Gaarder|1|3|literatura|Sophie's World|Una niña recibe cartas anónimas y, en vez de llamar a la policía, aprende filosofía. Está aquí porque es la forma menos dolorosa de conocer a todos los filósofos de golpe.
+El mito de Sísifo|Albert Camus|3|2|filosofia-practica|The Myth of Sisyphus|Un señor empuja una piedra cuesta arriba para siempre y Camus concluye que hay que imaginarlo feliz. Léelo un lunes: te sentirás comprendido.
+El banquete|Platón|2|1|-|Symposium|Unos griegos beben y discuten qué es el amor. Es la sobremesa más influyente de la historia y nadie saca el móvil.
+Apología de Sócrates|Platón|1|1|derecho|Apology|Sócrates va a juicio por hacer preguntas incómodas y se defiende haciendo más. Pésima estrategia legal, lección magistral de dignidad.
+Fedón|Platón|3|1|-|Phaedo|Sócrates pasa sus últimas horas razonando con calma sobre la inmortalidad del alma. Tú pierdes los nervios si se cae el wifi. Por eso está aquí.
+Política|Aristóteles|4|4|politica|Politics|Aristóteles clasificó los gobiernos y sus averías hace más de dos mil años. Léelo antes de opinar en la cena de Navidad.
+Confesiones|San Agustín|3|3|biografia|Confessions|San Agustín le pidió a Dios castidad, «pero todavía no». La sinceridad de ese «todavía no» explica por qué seguimos leyéndolo.
+Ensayos|Michel de Montaigne|3|8|filosofia-practica|The Complete Essays|Montaigne se encerró en una torre a escribir sobre sí mismo e inventó un género. Es internet, pero con ideas.
+Pensamientos|Blaise Pascal|3|3|-|Pensées|Pascal dejó un montón de notas sin ordenar y es un clásico universal. Lo tuyo en la aplicación de notas todavía no ha llegado a eso.
+Ética demostrada según el orden geométrico|Baruch Spinoza|4|6|matematicas|Ethics|Spinoza demuestra la ética como si fuera geometría, con axiomas y todo. Lo he metido porque hay que tener mucho valor para eso, y para leerlo también.
+Investigación sobre el conocimiento humano|David Hume|3|3|-|An Enquiry Concerning Human Understanding|Hume te quita la certeza de que mañana saldrá el sol y luego se va tan tranquilo a jugar al backgammon. Un aguafiestas encantador.
+Crítica de la razón pura|Immanuel Kant|4|12|-|Critique of Pure Reason|El Everest de la filosofía: mucha gente presume de él y casi nadie ha pasado del campamento base. Está aquí por si tú sí.
+Fundamentación de la metafísica de las costumbres|Immanuel Kant|4|3|derecho|Groundwork of the Metaphysics of Morals|Kant te prohíbe mentir incluso cuando te viene fenomenal. Es el libro que convierte «¿y si todos hicieran lo mismo?» en un sistema.
+El mundo como voluntad y representación|Arthur Schopenhauer|4|10|-|The World as Will and Representation|Schopenhauer explica por qué sufres, con mucho detalle y ninguna prisa. Entra cuando estés de buen humor: lo vas a necesitar.
+Más allá del bien y del mal|Friedrich Nietzsche|4|3|-|Beyond Good and Evil|Nietzsche le pega fuego a toda la filosofía anterior, y además escribe bien. Elegido para que discutas con él en los márgenes.
+La genealogía de la moral|Friedrich Nietzsche|4|2|historia|On the Genealogy of Morality|¿Quién decidió qué es bueno y quién salía ganando? Nietzsche investiga la moral como un detective con muy mal genio.
+Temor y temblor|Søren Kierkegaard|4|2|-|Fear and Trembling|Kierkegaard le da mil vueltas a la historia de Abraham e Isaac y no duerme en paz. Tú tampoco, y de eso se trata.
+El existencialismo es un humanismo|Jean-Paul Sartre|2|1|filosofia-practica|Existentialism Is a Humanism|Sartre en modo resumen: eres libre y no tienes excusa. Una conferencia corta para no tener que empezar por «El ser y la nada».
+La náusea|Jean-Paul Sartre|3|2|literatura|Nausea|Un hombre mira la raíz de un castaño y entra en crisis. Es la novela que mejor explica el existencialismo, y la que peor te sienta en el parque.
+El segundo sexo|Simone de Beauvoir|3|8|historia|The Second Sex|Beauvoir desmonta siglos de «es que las mujeres son así» con una paciencia que yo no habría tenido. Más de medio siglo de debates empieza aquí.
+Tractatus logico-philosophicus|Ludwig Wittgenstein|4|3|matematicas|Tractatus Logico-Philosophicus|Wittgenstein creyó resolver toda la filosofía en unas cien páginas y se fue a dar clase a niños. Luego cambió de opinión. Hay que quererlo.
+Investigaciones filosóficas|Ludwig Wittgenstein|4|5|-|Philosophical Investigations|El mismo Wittgenstein se lleva la contraria a sí mismo, y con mejores argumentos. Ojalá todos rectificáramos con esta clase.
+Ser y tiempo|Martin Heidegger|4|12|-|Being and Time|Heidegger tarda muchísimo en preguntar qué significa «ser». Está para que, si alguien lo cita, sepas si lo ha leído.
+La condición humana|Hannah Arendt|4|4|politica|The Human Condition|Arendt distingue entre trabajar, fabricar y actuar. Descubrirás en cuál de las tres se te va la vida, y quizá no te guste.
+Eichmann en Jerusalén|Hannah Arendt|3|3|historia|Eichmann in Jerusalem|Arendt fue a ver a un monstruo y se encontró a un burócrata. Aquí no hay chiste: hay una idea que conviene tener siempre a mano.
+Vigilar y castigar|Michel Foucault|4|4|derecho|Discipline and Punish|Foucault explica qué tienen en común la cárcel, la escuela y el cuartel. No volverás a mirar igual una lista de asistencia.
+La agonía del Eros|Byung-Chul Han|2|1|psicologia|The Agony of Eros|Han cree que el amor se muere porque ya solo nos miramos a nosotros mismos. Lectura perfecta para entre deslizamiento y deslizamiento.
+Meditaciones del Quijote|José Ortega y Gasset|3|2|literatura|Meditations on Quixote|De aquí sale «yo soy yo y mi circunstancia». La frase completa es mejor que la taza en la que la viste.
+Del sentimiento trágico de la vida|Miguel de Unamuno|3|3|-|The Tragic Sense of Life|Unamuno no quiere morirse y se lo toma como algo personal. Pocas veces la angustia ha tenido tanta energía.
+Analectas|Confucio|3|2|politica|The Analects|Confucio llevaba siglos dando consejos de liderazgo antes de que existiera LinkedIn. Los suyos no llevan emojis.
+Emilio, o De la educación|Jean-Jacques Rousseau|4|6|psicologia|Emile, or On Education|Rousseau explica cómo educar a un niño perfecto. A los suyos los dejó en un hospicio. Léelo con esa información en la mano.
+Sobre la libertad|John Stuart Mill|3|2|politica|On Liberty|¿Cuándo puede alguien prohibirte algo? Mill lo pensó tan bien que seguimos plagiándolo sin saberlo.
+La teoría de los sentimientos morales|Adam Smith|4|5|economia|The Theory of Moral Sentiments|Antes de la mano invisible, Smith escribió sobre la empatía. Lo pongo para fastidiar a quienes creen que solo le importaba el dinero.
+Lo que el dinero no puede comprar|Michael J. Sandel|2|2|economia|What Money Can't Buy|¿Se puede pagar por saltarse una cola? ¿Y por un riñón? Sandel empieza con preguntas fáciles y te deja sin suelo.
+Teoría de la justicia|John Rawls|4|8|politica|A Theory of Justice|Diseña una sociedad sin saber si te tocará ser rico o pobre. El experimento mental es genial; las páginas que lo rodean son muchas.
+Anarquía, Estado y utopía|Robert Nozick|4|5|politica|Anarchy, State, and Utopia|La respuesta a Rawls desde el despacho de al lado: ni un impuesto de más. Léelos juntos, como un combate de boxeo muy educado.
+El hombre rebelde|Albert Camus|4|3|politica|The Rebel|Camus analiza por qué las revoluciones que quieren salvarnos acaban con policía secreta. Le costó la amistad con Sartre, así que algo diría.
+Homo ludens|Johan Huizinga|4|3|historia|Homo Ludens|Huizinga defiende que la cultura nace del juego. La próxima vez que te llamen infantil, cita la página.
+Historia de la filosofía occidental|Bertrand Russell|3|12|historia|A History of Western Philosophy|Toda la filosofía contada por alguien con opiniones y mala leche. A Nietzsche no lo soporta, y se lo pasa en grande.
+Los problemas de la filosofía|Bertrand Russell|2|2|-|The Problems of Philosophy|Empieza dudando de si la mesa existe y te lo toma en serio. Corto, claro y peligroso para los muebles.
+La consolación de la filosofía|Boecio|3|2|filosofia-practica|The Consolation of Philosophy|Boecio espera su ejecución y la Filosofía va a visitarlo. Se quejó menos que yo con un resfriado.
+Elogio de la locura|Erasmo de Rotterdam|2|2|historia|In Praise of Folly|La Locura da un discurso para reclamar lo que es suyo: casi todo. Quinientos años y sigue con mucho trabajo.
+Diálogos sobre la religión natural|David Hume|3|3|-|Dialogues Concerning Natural Religion|Tres amigos discuten si Dios existe sin que nadie tire el vino. Hume esperó a estar muerto para publicarlo, por si acaso.
+Meditaciones metafísicas|René Descartes|3|2|-|Meditations on First Philosophy|Descartes duda de todo, incluso de estar despierto. Tú lo haces cada lunes, pero sin publicarlo.
+El ser y la nada|Jean-Paul Sartre|4|14|-|Being and Nothingness|Setecientas páginas para decirte que eres libre. El camarero que hace de camarero justifica el viaje.
+Fenomenología del espíritu|G. W. F. Hegel|4|16|-|The Phenomenology of Spirit|Hegel es difícil hasta para quien lo admira. Si terminas la primera página y crees haberla entendido, vuelve a empezar.
+La gaya ciencia|Friedrich Nietzsche|3|5|-|The Gay Science|Aquí Nietzsche anuncia que Dios ha muerto, y curiosamente es su libro más alegre. Se le nota que hacía sol.
+El ocaso de los ídolos|Friedrich Nietzsche|3|2|-|Twilight of the Idols|Un resumen de Nietzsche hecho por Nietzsche, a martillazos. Ideal para saber si queréis seguir viéndoos.
+Mil mesetas|Gilles Deleuze y Félix Guattari|4|14|politica|A Thousand Plateaus|Los autores dicen que puedes empezar por donde quieras. Te pierdes igual, pero con libertad.
+Discurso sobre las ciencias y las artes|Jean-Jacques Rousseau|3|1|historia|Discourse on the Sciences and Arts|Rousseau gana un premio cultural diciendo que la cultura nos estropea. Con ese descaro se empieza una carrera.
+What Does It All Mean?|Thomas Nagel|1|1|-|=|La filosofía en nueve preguntas y menos de cien páginas. Sin nombres raros: solo tú, la duda y un rato libre.
+Reasons and Persons|Derek Parfit|4|10|-|=|¿Seguirías siendo tú si te teletransportan? Parfit lo pensó tan a fondo que dejó de tener miedo a la muerte. No prometo lo mismo.
+Think|Simon Blackburn|2|3|-|=|Una introducción a las grandes preguntas que no te trata de tonto. El título es una orden, y sienta bien obedecerla.
+The View from Nowhere|Thomas Nagel|4|5|-|=|¿Se puede mirar el mundo sin ser nadie en concreto? Nagel lo intenta. Es el que preguntó cómo sería ser un murciélago.

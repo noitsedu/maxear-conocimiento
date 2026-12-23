@@ -2,19 +2,20 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { comoParametros, DE_FICCION, MAX_TEMAS, NIVELES, TAMANOS, TEMAS, TIEMPOS, TIPOS, type Respuestas } from "@/lib/listas/respuestas";
+import { comoParametros, DE_FICCION, GRUPOS, IDIOMAS, MAX_TEMAS, NIVELES, TAMANOS, TIEMPOS, TIPOS, type Respuestas } from "@/lib/listas/respuestas";
 import type { CategoriaId } from "@/lib/tipos";
 
 // El formulario de la portada: una pregunta por pantalla. Al terminar, lleva a la estantería.
 
 type Opcion = { id: string; nombre: string; nota: string };
-type Paso = { clave: "nivel" | "tipo" | "tiempo" | "cuantos"; pregunta: string; opciones: readonly Opcion[] };
+type Paso = { clave: "nivel" | "tipo" | "tiempo" | "idioma" | "cuantos"; pregunta: string; apunte: string; opciones: readonly Opcion[] };
 
 const PASOS: Paso[] = [
-  { clave: "tipo", pregunta: "¿Cómo te apetece aprenderlo?", opciones: TIPOS },
-  { clave: "nivel", pregunta: "¿Cuánto lees ahora mismo?", opciones: NIVELES },
-  { clave: "tiempo", pregunta: "¿Cuánto tiempo tienes para leer?", opciones: TIEMPOS },
-  { clave: "cuantos", pregunta: "¿Cuántos libros quieres?", opciones: TAMANOS },
+  { clave: "tipo", pregunta: "¿Cómo quieres que te lo cuenten?", apunte: "Hay gente de ideas y gente de historias. Y luego está la gente que lo quiere todo.", opciones: TIPOS },
+  { clave: "nivel", pregunta: "Sinceramente, ¿cuánto lees?", apunte: "No se lo voy a contar a nadie. Es para no darte a Kant de desayuno.", opciones: NIVELES },
+  { clave: "tiempo", pregunta: "¿Cuánto tiempo le vas a dedicar?", apunte: "El de verdad, no el de los propósitos de enero.", opciones: TIEMPOS },
+  { clave: "idioma", pregunta: "¿En qué idioma leemos?", apunte: "Algunos de los mejores sobre finanzas y estadística solo están en inglés.", opciones: IDIOMAS },
+  { clave: "cuantos", pregunta: "Última: ¿cuántos libros quieres?", apunte: "Van en orden: cada uno te prepara para el siguiente.", opciones: TAMANOS },
 ];
 
 export default function Formulario() {
@@ -41,7 +42,7 @@ export default function Formulario() {
 
   const crear = async (r: typeof dichas) => {
     setEstado("creando");
-    const respuestas = { temas, tipo: r.tipo ?? "mezcla", nivel: r.nivel, tiempo: r.tiempo, cuantos: Number(r.cuantos) } as Respuestas;
+    const respuestas = { temas, tipo: r.tipo ?? "mezcla", nivel: r.nivel, tiempo: r.tiempo, idioma: r.idioma, cuantos: Number(r.cuantos) } as Respuestas;
     try {
       const res = await fetch(`/api/lista?${comoParametros(respuestas)}`);
       const { url } = await res.json();
@@ -84,9 +85,11 @@ export default function Formulario() {
       </div>
 
       <h2 ref={titulo} tabIndex={-1} className="mt-3 text-center font-serif text-[28px] leading-[1.12] font-semibold tracking-[-0.015em] text-balance text-tinta outline-none sm:text-[36px]">
-        {actual?.pregunta ?? "¿De qué quieres saber más?"}
+        {actual?.pregunta ?? "¿Qué te gustaría entender de una vez?"}
       </h2>
-      {!actual && <p className="mt-2 text-[15px] text-tinta-2 sm:text-[17px]">Elige hasta {MAX_TEMAS}.</p>}
+      <p className="mt-2 max-w-[48ch] text-center text-[15px] leading-snug text-balance text-tinta-2 sm:text-[17px]">
+        {actual?.apunte ?? `Elige hasta ${MAX_TEMAS} temas. Para ser experto en todo ya haremos otra lista.`}
+      </p>
 
       {actual ? (
         <div key={actual.clave} className="mt-7 grid w-full gap-3 sm:grid-cols-2">
@@ -106,8 +109,12 @@ export default function Formulario() {
         </div>
       ) : (
         <>
-          <div className="mt-7 flex flex-wrap justify-center gap-2 sm:gap-2.5">
-            {TEMAS.map((t) => {
+          <div className="mt-7 flex w-full flex-col gap-6">
+            {GRUPOS.map((g) => (
+              <div key={g.nombre} role="group" aria-label={g.nombre}>
+                <p className="mb-2.5 text-center text-[14px] font-medium text-tinta-2">{g.nombre}</p>
+                <div className="flex flex-wrap justify-center gap-2">
+                  {g.temas.map((t) => {
               const puesto = temas.includes(t.id);
               return (
                 <button
@@ -116,28 +123,31 @@ export default function Formulario() {
                   onClick={() => alternar(t.id)}
                   aria-pressed={puesto}
                   disabled={!puesto && temas.length >= MAX_TEMAS}
-                  className={`min-h-11 rounded-full border px-4 text-[15px] font-medium transition outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinta active:scale-[0.97] disabled:opacity-40 sm:px-5 sm:text-[17px] ${
+                  className={`min-h-11 rounded-full border px-4 text-[15px] font-medium transition outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinta active:scale-[0.97] disabled:opacity-40 sm:text-[16px] ${
                     puesto ? "border-tinta bg-tinta text-fondo" : "border-linea bg-mando text-tinta enabled:hover:border-tinta-2"
                   }`}
                 >
                   {t.nombre}
                 </button>
               );
-            })}
+                  })}
+                </div>
+              </div>
+            ))}
           </div>
           <button
             type="button"
             disabled={!temas.length}
             onClick={() => setPaso(1)}
-            className="mt-8 min-h-12 rounded-full bg-tinta px-8 text-[17px] font-semibold text-fondo transition outline-none hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinta active:scale-[0.97] disabled:opacity-30"
+            className="sticky bottom-5 z-10 mt-8 min-h-12 rounded-full bg-tinta px-8 text-[17px] font-semibold text-fondo transition outline-none hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinta active:scale-[0.97] disabled:invisible"
           >
-            Continuar
+            Vamos
           </button>
         </>
       )}
 
       <p aria-live="polite" className="mt-6 min-h-6 text-[15px] text-tinta-2">
-        {estado === "creando" ? "Colocando tus libros…" : estado === "error" ? "No he podido crear la lista. Comprueba tu conexión y vuelve a elegir." : ""}
+        {estado === "creando" ? "Quitándole el polvo a tus libros…" : estado === "error" ? "No he podido crear la lista. Comprueba tu conexión y vuelve a elegir." : ""}
       </p>
     </section>
   );

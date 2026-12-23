@@ -1,0 +1,37 @@
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+¿Existe la suerte?|Nassim Nicholas Taleb|3|3|finanzas|Fooled by Randomness|Quizá no eres un genio: quizá has tenido suerte. Taleb te lo explica sin ningún tacto, y es lo mejor del libro.
+Moneyball|Michael Lewis|2|3|negocios|Moneyball|Un equipo de béisbol pobre gana con estadística. No hace falta entender el béisbol, y menos mal.
+El poder del pensamiento matemático|Jordan Ellenberg|2|5|problemas|How Not to Be Wrong|El manual para no equivocarse, escrito por un matemático con gracia. Tu profesor debió empezar por aquí.
+La señal y el ruido|Nate Silver|3|5|politica|The Signal and the Noise|Por qué fallan los pronósticos, explicado por alguien que vive de hacerlos. Un hombre con sentido del riesgo.
+El andar del borracho|Leonard Mlodinow|2|3|psicologia|The Drunkard's Walk|El azar manda más de lo que tu currículum admite. Ayuda a llevar mejor los fracasos y bastante peor los éxitos.
+Cómo mentir con estadísticas|Darrell Huff|1|1|-|How to Lie with Statistics|Un manual para mentir con gráficos, publicado con fines educativos. Léelo antes de creerte el próximo «nueve de cada diez».
+Armas de destrucción matemática|Cathy O'Neil|2|2|tecnologia|Weapons of Math Destruction|Un algoritmo decide si te dan un crédito, y nadie sabe explicar por qué. O'Neil sí, y no está contenta.
+Las matemáticas del amor|Hannah Fry|1|1|psicologia|The Mathematics of Love|¿Cuándo dejar de buscar pareja y quedarte con alguien? Hay una fórmula. No se la enseñes en la primera cita.
+Factfulness|Hans Rosling|1|2|politica|Factfulness|Trece preguntas sobre el mundo que un chimpancé acierta más que tú. No es un insulto, es literalmente el experimento.
+Naked Statistics|Charles Wheelan|1|3|-|=|La estadística que no te explicaron, contada con pizza y programas de la tele. El mejor primer libro sobre el tema, y lo digo con un 95 % de confianza.
+The Lady Tasting Tea|David Salsburg|2|3|historia|=|Una señora afirma saber si la leche se echó antes que el té, y nace la estadística moderna. Inglaterra en su máximo esplendor.
+Thinking in Bets|Annie Duke|1|2|problemas|=|Una campeona de póquer te enseña a decidir sin saberlo todo. Que salga bien no significa que decidieras bien. Duele, pero libera.
+Superpronosticadores|Philip E. Tetlock y Dan Gardner|2|4|problemas|Superforecasting|Gente corriente que predice el futuro mejor que los expertos. Su secreto: cambiar de opinión. Revolucionario.
+El libro del porqué|Judea Pearl y Dana Mackenzie|3|5|tecnologia|The Book of Why|Correlación no es causalidad, vale, ¿y entonces qué es causalidad? Pearl lleva la vida contestando a eso.
+Calling Bullshit|Carl T. Bergstrom y Jevin D. West|1|3|problemas|=|Un curso universitario para detectar trolas con gráficos. Desde que existe, las comidas familiares duran más.
+How to Make the World Add Up|Tim Harford|1|3|problemas|=|Diez reglas para que las cifras no te tomen el pelo. La primera es mirar qué sientes, porque ahí empieza el engaño.
+Everybody Lies|Seth Stephens-Davidowitz|1|2|psicologia|=|Mentimos en las encuestas, pero no en el buscador. Lo que escribimos a las dos de la mañana, en gráficos.
+Invisible Women|Caroline Criado Perez|1|3|politica|=|Qué pasa cuando los datos se olvidan de media humanidad. Desde el frío de la oficina hasta los cinturones del coche: indigna con cifras.
+The Theory That Would Not Die|Sharon Bertsch McGrayne|3|4|historia|=|El teorema de Bayes fue odiado, prohibido y usado a escondidas durante dos siglos. La telenovela de una fórmula.
+Estadística|David Freedman, Robert Pisani y Roger Purves|3|8|-|Statistics|El manual que explica con palabras lo que otros tapan con letras griegas. Si tuviste mal profesor, aquí tienes la revancha.
+Probability and Statistics|Morris H. DeGroot y Mark J. Schervish|4|12|matematicas|=|Probabilidad y estadística con todas las demostraciones. Seria y elegante: la probabilidad de que te canses es distinta de cero.
+All of Statistics|Larry Wasserman|4|12|matematicas|=|Toda la estadística en un libro, según el título. Va rapidísimo: abróchate la desviación típica.
+An Introduction to Statistical Learning|Gareth James, Daniela Witten, Trevor Hastie y Robert Tibshirani|3|10|tecnologia|=|La puerta de entrada al aprendizaje automático, y los autores la regalan en su web. No hay excusa, ya la he buscado.
+The Elements of Statistical Learning|Trevor Hastie, Robert Tibshirani y Jerome Friedman|4|14|tecnologia|=|El hermano mayor del anterior: menos simpático y muchísimo más fuerte. Aquí las bromas se las traga una matriz.
+Statistical Rethinking|Richard McElreath|4|12|ciencia|=|Estadística bayesiana con gólems y mala leche. El manual avanzado que más carcajadas saca, y competencia no tiene.
+Bayesian Data Analysis|Andrew Gelman, John B. Carlin, Hal S. Stern y Donald B. Rubin|4|14|matematicas|=|La referencia bayesiana. Mi creencia previa era que no lo acabaría; tras los datos, la he reforzado.
+Think Stats|Allen B. Downey|3|5|tecnologia|=|Aprende estadística programando en Python en vez de sufriendo en la pizarra. Dos asignaturas pendientes de un tiro.
+Introduction to Probability|Joseph K. Blitzstein y Jessica Hwang|4|12|matematicas|=|El curso de probabilidad más querido de Harvard, con historias para entender cada fórmula. La gente lo recomienda sin que le paguen.
+Fifty Challenging Problems in Probability|Frederick Mosteller|3|4|problemas|=|Cincuenta problemas que tu intuición va a fallar uno tras otro. Baratísimo por humillación.
+Struck by Lightning|Jeffrey S. Rosenthal|1|2|matematicas|=|¿Qué es más probable, que te caiga un rayo o que te toque la lotería? No preguntes al señor que te vende el décimo.
+Mostly Harmless Econometrics|Joshua D. Angrist y Jörn-Steffen Pischke|4|8|economia|=|Cómo saber si algo causa algo cuando no puedes hacer experimentos. El título es un guiño a Douglas Adams, y las regresiones van en serio.
+Mastering 'Metrics|Joshua D. Angrist y Jörn-Steffen Pischke|3|6|economia|=|La versión amable del anterior, con guiños de kung-fu. Econometría con cinturón amarillo.
+The Visual Display of Quantitative Information|Edward R. Tufte|2|3|arte|=|El libro más bonito que existe sobre gráficos. Tras él, un diagrama de tarta en 3D te dará dolor físico.
+Storytelling with Data|Cole Nussbaumer Knaflic|1|2|negocios|=|Cómo hacer un gráfico que se entienda en la última fila. Si presentas algo en el trabajo, tus compañeros te lo pagarán en cafés.
+Practical Statistics for Data Scientists|Peter Bruce, Andrew Bruce y Peter Gedeck|3|6|tecnologia|=|Lo que de verdad usarás si trabajas con datos, y lo que puedes olvidar sin remordimientos. Agradecido por la segunda parte.
+Ruido|Daniel Kahneman, Olivier Sibony y Cass R. Sunstein|3|5|psicologia|Noise|Dos jueces, el mismo caso y sentencias distintas. No es sesgo, es ruido, y hay a montones en cualquier despacho.

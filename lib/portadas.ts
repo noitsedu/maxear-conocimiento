@@ -17,8 +17,9 @@ export type AspectoLibro = {
 
 const tabla = colores as Record<string, Omit<AspectoLibro, "portada" | "diseno"> & { version: string }>;
 
-export function aspectoDe(libro: Pick<Libro, "slug" | "categoria">): AspectoLibro {
-  const c = tabla[libro.slug];
+export function aspectoDe(libro: Pick<Libro, "slug" | "categoria" | "enIngles">): AspectoLibro {
+  // Las portadas reales son ediciones en español: si se pide el libro en inglés, va la diseñada
+  const c = libro.enIngles ? undefined : tabla[libro.slug];
   if (!c) {
     const diseno = disenoDe(libro.slug, libro.categoria);
     const [fondo, tinta] = diseno.paleta;

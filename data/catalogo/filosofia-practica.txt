@@ -1,0 +1,37 @@
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Ética para Amador|Fernando Savater|1|1|filosofia|-|Un padre le explica la ética a su hijo adolescente y el hijo no huye. Solo por ese milagro ya merecía un sitio.
+Cartas a Lucilio|Séneca|2|3|psicologia|Letters from a Stoic|El correo de un romano riquísimo que te aconseja no depender del dinero. La ironía es considerable; los consejos, también.
+Sobre la brevedad de la vida|Séneca|1|1|psicologia|On the Shortness of Life|Séneca te demuestra que la vida no es corta, es que la malgastas. Dos mil años después sigue hablando de tu móvil sin conocerlo.
+Manual de vida|Epicteto|1|1|psicologia|The Enchiridion|Epicteto fue esclavo y aun así se quejaba menos que tú en un atasco. Lo elegí porque separa lo que depende de ti de lo que no, y cabe en un bolsillo.
+Aforismos sobre el arte de saber vivir|Arthur Schopenhauer|2|2|psicologia|The Wisdom of Life|El mayor pesimista de Europa escribe consejos para ser feliz. Funciona porque no te promete nada.
+La sociedad del cansancio|Byung-Chul Han|2|1|psicologia|The Burnout Society|Cien páginas para entender por qué te explotas a ti mismo y encima lo publicas. Es corto a propósito: sabe que estás agotado.
+Las consolaciones de la filosofía|Alain de Botton|1|2|psicologia|The Consolations of Philosophy|Seis filósofos te consuelan por no tener dinero, amor o prestigio. Más barato que el psicólogo y Séneca no te corta a los cincuenta minutos.
+Más Platón y menos Prozac|Lou Marinoff|1|2|psicologia|Plato, Not Prozac!|Un filósofo pasa consulta y receta a Platón. No sustituye al médico, pero te enseña a usar la filosofía para algo más que aprobar.
+Zen y el arte del mantenimiento de la motocicleta|Robert M. Pirsig|3|3|literatura|Zen and the Art of Motorcycle Maintenance|Un padre, un hijo, una moto y una pregunta sobre qué es la calidad. No aprenderás a cambiar el aceite. Aprenderás por qué importa cambiarlo bien.
+Tao Te Ching|Lao Tse|2|1|filosofia|Tao Te Ching|El arte de conseguir cosas sin forzarlas, en poemas brevísimos. Lo contrario de tu bandeja de entrada.
+Walden|Henry David Thoreau|2|3|biografia|Walden|Thoreau se fue a vivir solo a una cabaña junto a un lago, aunque comía a menudo con la familia. Aun así, nadie ha explicado mejor cuánto te sobra.
+Antifrágil|Nassim Nicholas Taleb|3|5|problemas|Antifragile|Hay cosas que mejoran con los golpes. Taleb, por ejemplo, que reparte unos cuantos en cada página.
+Jugarse la piel|Nassim Nicholas Taleb|3|3|problemas|Skin in the Game|No te fíes de quien no pierde nada si se equivoca. Regla útil para asesores, tertulianos y quien te recomienda libros.
+¿Tener o ser?|Erich Fromm|2|2|psicologia|To Have or to Be?|Fromm te pregunta si vives o si coleccionas. Recomendado antes del Black Friday, nunca después.
+Cómo ser un estoico|Massimo Pigliucci|1|3|psicologia|How to Be a Stoic|Pigliucci pasea con Epicteto y le pide consejo para la vida moderna. Epicteto no menciona el móvil, pero se le ve en la cara.
+El arte de la buena vida|William B. Irvine|1|3|psicologia|A Guide to the Good Life|Imagina de vez en cuando que pierdes lo que tienes y lo querrás más. Suena tétrico y funciona fatal de bien.
+El obstáculo es el camino|Ryan Holiday|1|2|desarrollo-personal|The Obstacle Is the Way|Estoicismo en capítulos cortos para gente con prisa. Marco Aurelio, pero con ritmo de entrenador.
+El ego es el enemigo|Ryan Holiday|1|2|desarrollo-personal|Ego Is the Enemy|Un libro para esa persona que conoces. Luego lo empiezas y resulta que esa persona eres tú.
+Diario para estoicos|Ryan Holiday y Stephen Hanselman|1|4|desarrollo-personal|The Daily Stoic|Una página al día, 366 en total. El propósito de año nuevo con menos sudor de esta web.
+El camino del Tao|Alan Watts|2|2|filosofia|Tao: The Watercourse Way|Watts explica el taoísmo sin apretar los puños. Relájate: es la única forma de entenderlo.
+La sabiduría de la inseguridad|Alan Watts|2|2|psicologia|The Wisdom of Insecurity|Cuanto más buscas seguridad, más nervioso estás. Escrito en 1951 y no ha necesitado actualización.
+Cuatro mil semanas|Oliver Burkeman|1|3|desarrollo-personal|Four Thousand Weeks|Una vida son unas cuatro mil semanas. El dato da vértigo; el libro, curiosamente, tranquiliza.
+Ikigai|Héctor García y Francesc Miralles|1|1|desarrollo-personal|Ikigai|Dos autores visitan el pueblo de los centenarios en Japón. Secreto: verdura, amigos y no jubilarse de la vida.
+Cómo vivir: una vida con Montaigne|Sarah Bakewell|2|4|biografia|How to Live|Una pregunta y veinte respuestas sacadas de Montaigne. La biografía que más ganas da de ser amigo del biografiado.
+En el café de los existencialistas|Sarah Bakewell|2|4|filosofia|At the Existentialist Café|Sartre, Beauvoir, un cóctel de albaricoque y toda la filosofía del siglo. Cotilleo de altísimo nivel.
+La conquista de la felicidad|Bertrand Russell|1|2|psicologia|The Conquest of Happiness|Un matemático y Nobel de Literatura te explica por qué eres infeliz y cómo dejar de serlo. Con una lógica que da rabia.
+Elogio de la ociosidad|Bertrand Russell|2|2|economia|In Praise of Idleness|Russell propone trabajar cuatro horas al día. Lo dijo en 1932 y seguimos en trámites.
+Invitación a la filosofía|André Comte-Sponville|1|2|filosofia|-|Doce temas, de la muerte al amor, en capítulos cortos. Para entrar en la filosofía sin que te cobren peaje.
+Pequeño tratado de las grandes virtudes|André Comte-Sponville|2|4|filosofia|A Small Treatise on the Great Virtues|Dieciocho virtudes, empezando por la cortesía. La del humor también está: por eso me fío de él.
+Filosofía para la vida y otras situaciones peligrosas|Jules Evans|1|3|psicologia|Philosophy for Life and Other Dangerous Situations|Soldados, astronautas y gente con ansiedad que sale adelante con filosofía antigua. El título ya es un buen consejo.
+Aprender a vivir|Luc Ferry|1|3|filosofia|A Brief History of Thought|Toda la filosofía contada como una búsqueda de la salvación, por un ministro francés que escribía claro. Dos rarezas en una.
+El arte de no amargarse la vida|Rafael Santandreu|1|2|psicologia|-|Te propone dejar de decir «es terrible» ante cosas que son solo un fastidio. Pruébalo un lunes, en atasco y con lluvia.
+Disertaciones|Epicteto|2|4|filosofia|Discourses|Las clases de Epicteto, con sus broncas a los alumnos incluidas. Como tener un entrenador personal, pero del siglo II.
+Meditaciones para mortales|Oliver Burkeman|1|2|desarrollo-personal|Meditations for Mortals|Nunca vas a ponerte al día con todo. Burkeman te da la noticia y, encima, te alivia.
+Status Anxiety|Alain de Botton|1|3|psicologia|=|Por qué nos importa tanto lo que piense gente que ni nos cae bien. De Botton lo pregunta con educación británica y puntería suiza.
+The Good Life|Robert Waldinger y Marc Schulz|1|3|psicologia|=|Más de ochenta años siguiendo a las mismas personas para saber qué nos hace felices. Era llamar a tus amigos. Llama.

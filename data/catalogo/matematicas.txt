@@ -1,31 +1,40 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-El diablo de los números|Hans Magnus Enzensberger|1|1|-|Un niño que odia las mates sueña con un diablo que se las explica.
-El tío Petros y la conjetura de Goldbach|Apostolos Doxiadis|1|2|literatura|Un sobrino descubre la obsesión matemática que arruinó a su tío.
-Planilandia|Edwin A. Abbott|2|1|ciencia-ficcion|Un cuadrado que vive en dos dimensiones descubre la tercera.
-Matemática... ¿estás ahí?|Adrián Paenza|1|2|-|Problemas y curiosidades para disfrutar pensando.
-Alex en el país de los números|Alex Bellos|1|4|historia|Un viaje por el mundo buscando dónde se esconden las matemáticas.
-El poder del pensamiento matemático|Jordan Ellenberg|2|5|ciencia|Cómo las matemáticas te ayudan a no equivocarte en la vida real.
-El placer de la X|Steven Strogatz|1|3|-|Las matemáticas, del uno al infinito, contadas con cariño.
-Los códigos secretos|Simon Singh|1|4|historia|La historia de la criptografía, de los jeroglíficos a internet.
-El hombre que solo amaba los números|Paul Hoffman|1|3|biografia|La vida de Paul Erdős, genio nómada con una maleta y un cerebro.
-Una mente prodigiosa|Sylvia Nasar|2|5|biografia|John Nash: el genio, la enfermedad y el Nobel.
-El teorema del loro|Denis Guedj|1|4|historia|Una novela que recorre la historia de las matemáticas con un misterio.
-Historia de las matemáticas|Carl B. Boyer|4|8|historia|El recorrido completo, de Babilonia al siglo XX.
-¿Qué son las matemáticas?|Richard Courant y Herbert Robbins|4|8|-|Un clásico para entender las ideas, no solo hacer cuentas.
-Apología de un matemático|G. H. Hardy|2|1|biografia|Un gran matemático defiende la belleza de lo inútil.
-Los elementos|Euclides|4|10|historia|La geometría desde cinco postulados: el manual más duradero de la historia.
-Cero|Charles Seife|2|3|historia|La biografía de un número que dio miedo a media humanidad.
-La señal y el ruido|Nate Silver|3|5|politica-economia|Por qué fallan las predicciones y cómo hacerlas mejor.
-El andar del borracho|Leonard Mlodinow|2|3|psicologia|Cómo el azar gobierna tu vida mucho más de lo que crees.
-Cómo mentir con estadísticas|Darrell Huff|1|1|politica-economia|Los trucos con los que un gráfico puede engañarte.
-Armas de destrucción matemática|Cathy O'Neil|2|2|tecnologia|Algoritmos que deciden sobre ti, y se equivocan.
-Los grandes problemas matemáticos|Ian Stewart|3|4|-|Los retos que han desvelado a los matemáticos, bien explicados.
-De aquí al infinito|Ian Stewart|3|4|-|Una visita guiada por las matemáticas de hoy.
-Las matemáticas del amor|Hannah Fry|1|1|psicologia|Patrones y probabilidades aplicados a encontrar pareja.
-Hola mundo|Hannah Fry|1|2|tecnologia|Cómo ser humanos en la era de los algoritmos.
-Cálculo|Tom M. Apostol|4|12|-|Un tratado de cálculo riguroso, para ir muy en serio.
-Álgebra lineal y sus aplicaciones|David C. Lay|4|10|tecnologia|Vectores y matrices: la base de casi toda la ciencia de datos.
-La proporción áurea|Mario Livio|2|3|arte|La historia de phi, el número que aparece donde no lo esperas.
-¿Es Dios un matemático?|Mario Livio|3|3|filosofia|¿Inventamos las matemáticas o las descubrimos?
-Gödel para todos|Guillermo Martínez y Gustavo Piñeiro|3|2|filosofia|El teorema que puso límites a la razón, paso a paso.
-Los crímenes de Oxford|Guillermo Martínez|1|2|misterio|Asesinatos acompañados de símbolos lógicos en la universidad.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+El diablo de los números|Hans Magnus Enzensberger|1|1|problemas|The Number Devil|Un diablillo enseña matemáticas a un niño que las odia. Lo leen los hijos y lo entienden, por fin, los padres.
+El tío Petros y la conjetura de Goldbach|Apostolos Doxiadis|1|2|literatura|Uncle Petros and Goldbach's Conjecture|Un tío raro, un problema imposible y una familia que lo da por perdido. Una novela de obsesión, pero con números primos.
+Planilandia|Edwin A. Abbott|2|1|ciencia-ficcion|Flatland|Un cuadrado descubre que existe la tercera dimensión y nadie le cree. Geometría, sátira y uno de los mejores protagonistas con cuatro lados.
+Matemática... ¿estás ahí?|Adrián Paenza|1|2|problemas|-|Paenza hace que las matemáticas parezcan una charla de bar, de las buenas. Saldrás con acertijos para fastidiar a tus amigos.
+Alex en el país de los números|Alex Bellos|1|4|historia|Alex's Adventures in Numberland|Un periodista recorre el mundo buscando números curiosos y gente aún más curiosa. Turismo raro, pero muy rentable.
+El placer de la X|Steven Strogatz|1|3|-|The Joy of X|Las matemáticas del colegio, pero explicadas por alguien que disfruta. Te dará rabia no haberlo tenido a los catorce.
+Los códigos secretos|Simon Singh|1|4|historia|The Code Book|Espías, reinas decapitadas y mensajes secretos. Llevas matemáticas en la dosis y ni lo notas.
+El hombre que solo amaba los números|Paul Hoffman|1|3|biografia|The Man Who Loved Only Numbers|Paul Erdős vivía con una maleta y se presentaba en casa de otros matemáticos a hacer teoremas. El peor invitado y el mejor colega.
+Una mente prodigiosa|Sylvia Nasar|2|5|biografia|A Beautiful Mind|La vida real de John Nash, que es menos bonita y más interesante que la película.
+El teorema del loro|Denis Guedj|1|4|historia|The Parrot's Theorem|Un loro, un librero y una herencia de libros de matemáticas. La historia de la disciplina disfrazada de misterio con plumas.
+Historia de las matemáticas|Carl B. Boyer|4|8|historia|A History of Mathematics|Toda la historia de las matemáticas, sin atajos. Para cuando ya has caído y no quieres que te rescaten.
+¿Qué son las matemáticas?|Richard Courant y Herbert Robbins|4|8|problemas|What Is Mathematics?|Einstein lo elogió, así que no necesita que lo haga yo. Va a las ideas de verdad, y las ideas de verdad sudan.
+Apología de un matemático|G. H. Hardy|2|1|biografia|A Mathematician's Apology|Hardy presume de no haber hecho nunca nada útil. Luego su trabajo acabó sirviendo para mucho, el pobre.
+Los elementos|Euclides|4|10|historia|The Elements|El libro de texto con más éxito de la historia, en activo más de dos mil años. A ver qué aplicación aguanta eso.
+Cero|Charles Seife|2|3|historia|Zero: The Biography of a Dangerous Idea|Un número tan inquietante que hubo quien no quiso ni verlo. La biografía de la nada, y no le falta nada.
+Los grandes problemas matemáticos|Ian Stewart|3|4|problemas|Visions of Infinity|Los problemas que llevan siglos dejando mal a gente brillantísima. Es reconfortante no ser el único.
+De aquí al infinito|Ian Stewart|3|4|-|From Here to Infinity|Una visita guiada a las matemáticas que se hacen hoy. Stewart es de los pocos guías que no pierden al grupo.
+Álgebra lineal y sus aplicaciones|David C. Lay|4|10|tecnologia|Linear Algebra and Its Applications|Matrices, vectores y la sospecha de que toda la inteligencia artificial es esto. Es bastante esto.
+La proporción áurea|Mario Livio|2|3|arte|The Golden Ratio|Todo lo que internet te contó sobre el número áureo, corregido con cariño. La verdad es menos mágica y más interesante.
+¿Es Dios un matemático?|Mario Livio|3|3|filosofia|Is God a Mathematician?|¿Las matemáticas se inventan o se descubren? No hay respuesta fácil, pero sí una discusión estupenda.
+Gödel para todos|Guillermo Martínez y Gustavo Piñeiro|3|2|filosofia|-|Qué demostró Gödel, y sobre todo qué no demostró, que es lo que oirás en las cenas. Paso a paso y sin misticismo.
+Álgebra lineal|Stanley I. Grossman y José Job Flores Godoy|4|10|-|-|El que ha acompañado a media ingeniería hispanohablante en sus peores noches. Con ejercicios de sobra para todas ellas.
+Introducción a la filosofía matemática|Bertrand Russell|4|4|filosofia|Introduction to Mathematical Philosophy|Russell lo escribió en la cárcel, donde por fin nadie le interrumpía. ¿Qué es un número? Siéntate, que no es tan fácil.
+Everything and More|David Foster Wallace|4|5|literatura|=|Un novelista de los difíciles escribe sobre el infinito, y no abrevia. Notas al pie de las notas al pie.
+Infinite Powers|Steven Strogatz|2|4|historia|=|La historia del cálculo como si fuera una aventura. Por fin alguien te dice para qué servían las derivadas.
+Humble Pi|Matt Parker|1|3|problemas|=|Puentes, aviones y loterías que fallaron por un error de cuentas. Las páginas van numeradas al revés, ya te haces una idea.
+Things to Make and Do in the Fourth Dimension|Matt Parker|2|3|problemas|=|Un matemático monologuista corta pizzas de formas ilegales. Se aprende topología con hambre.
+Euler's Gem|David S. Richeson|3|4|historia|=|Una fórmula diminuta sobre caras, vértices y aristas que lo conecta casi todo. Romántico, si te gustan los poliedros.
+A Mathematician's Lament|Paul Lockhart|1|1|-|=|Imagina que enseñaran música sin dejarte oír ninguna canción. Eso hicimos con las matemáticas, y Lockhart está muy enfadado.
+Measurement|Paul Lockhart|2|5|problemas|=|Después de quejarse, Lockhart demuestra cómo debería hacerse. Triángulos, preguntas y ninguna prisa.
+Proofs from THE BOOK|Martin Aigner y Günter M. Ziegler|4|6|problemas|=|Erdős decía que Dios guarda un libro con las demostraciones perfectas. Aquí hay una filtración.
+How to Prove It|Daniel J. Velleman|3|8|problemas|=|El paso entre hacer cuentas y hacer matemáticas. Aprenderás a decir «por lo tanto» con pruebas.
+Linear Algebra Done Right|Sheldon Axler|4|10|-|=|Álgebra lineal esquivando los determinantes hasta el final. El título llama «mal hecho» a todo lo demás, y lo sostiene.
+Principles of Mathematical Analysis|Walter Rudin|4|14|-|=|Los estudiantes lo llaman «Baby Rudin», con el cariño que se tiene a quien te ha hecho llorar. Elegantísimo y sin compasión.
+Concrete Mathematics|Ronald L. Graham, Donald E. Knuth y Oren Patashnik|4|14|tecnologia|=|Matemáticas para informáticos con chistes de alumnos en los márgenes. Los chistes son malos y las matemáticas, maravillosas.
+Prime Obsession|John Derbyshire|3|5|historia|=|La hipótesis de Riemann explicada en capítulos alternos: uno de historia, uno de números. Si la resuelves, hay un millón esperándote.
+Love and Math|Edward Frenkel|2|4|biografia|=|Un chico al que cerraron la puerta de la universidad salta la valla para ir a clase. Literalmente. Lo cuenta con un entusiasmo que se pega.
+El universo de las matemáticas|William Dunham|2|5|historia|The Mathematical Universe|Un paseo de la A a la Z por teoremas y personajes. El abecedario que te habría gustado tener.
+Cálculo|Tom M. Apostol|4|12|-|Calculus, Volume 1|Cálculo de verdad, con integrales antes que derivadas y demostraciones para todo. Para quien Spivak se le quedó en aperitivo.

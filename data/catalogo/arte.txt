@@ -1,39 +1,59 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-Modos de ver|John Berger|1|1|filosofia|Mirar un cuadro, o un anuncio, nunca es inocente.
-¿Qué estás mirando?|Will Gompertz|1|4|historia|El arte moderno explicado con humor y sin miedo.
-Piensa como un artista|Will Gompertz|1|1|psicologia|Qué hacen los artistas que también te sirve a ti.
-El camino del artista|Julia Cameron|1|4|psicologia|Doce semanas de ejercicios para recuperar la creatividad.
-Roba como un artista|Austin Kleon|1|1|psicologia|Nada es del todo original, y eso es una buena noticia.
-La transfiguración del lugar común|Arthur C. Danto|4|4|filosofia|¿Por qué una caja en un museo es arte y otra igual no?
-La obra de arte en la época de su reproductibilidad técnica|Walter Benjamin|4|1|tecnologia|Qué pierde el arte cuando puede copiarse sin límite.
-De lo espiritual en el arte|Vasili Kandinsky|3|1|filosofia|El color y la forma como una música que se ve.
-Punto y línea sobre el plano|Vasili Kandinsky|3|2|-|Los elementos básicos de la pintura, uno a uno.
-Historia de la belleza|Umberto Eco|3|4|historia|Qué nos ha parecido bello en cada época.
-Historia de la fealdad|Umberto Eco|3|4|historia|La otra cara de la belleza, llena de monstruos.
-Obra abierta|Umberto Eco|4|4|filosofia|Cuando es el público quien termina la obra.
-Sobre la fotografía|Susan Sontag|3|2|filosofia|Qué hacemos con el mundo cuando lo fotografiamos.
-La cámara lúcida|Roland Barthes|3|1|filosofia|Por qué una foto te hiere y otra te deja frío.
-Interacción del color|Josef Albers|3|2|-|Un mismo color cambia según el que tiene al lado.
-Psicología del color|Eva Heller|1|3|psicologia|Qué sentimos ante cada color, y por qué.
-Las vidas de los más excelentes pintores, escultores y arquitectos|Giorgio Vasari|4|8|historia|Los artistas del Renacimiento contados por uno que los conoció.
-Arte y percepción visual|Rudolf Arnheim|4|6|psicologia|Cómo el ojo y la mente organizan una imagen.
-La deshumanización del arte|José Ortega y Gasset|3|1|filosofia|Por qué el arte nuevo no gusta a todo el mundo.
-El arte de la novela|Milan Kundera|3|2|literatura|Un novelista explica qué puede decir solo la novela.
-Cartas a un joven poeta|Rainer Maria Rilke|2|1|literatura|Consejos sobre escribir, amar y estar solo.
-Mientras escribo|Stephen King|1|3|literatura|Memorias y consejos de alguien que escribe todos los días.
-El guion|Robert McKee|3|6|literatura|Cómo se construye una historia que funciona.
-El cine según Hitchcock|François Truffaut|2|4|-|Dos directores hablan, película a película, de cómo se crea el suspense.
-Esculpir en el tiempo|Andréi Tarkovski|3|3|filosofia|El cine entendido como poesía hecha de tiempo.
-Cómo escuchar la música|Aaron Copland|2|3|-|Un compositor enseña a oír lo que suele pasar desapercibido.
-El ruido eterno|Alex Ross|3|7|historia|El siglo XX escuchado a través de su música.
-Musicofilia|Oliver Sacks|2|4|psicologia|Lo que la música le hace al cerebro.
-Saber ver la arquitectura|Bruno Zevi|3|3|-|Un edificio no se mira: se recorre.
-Hacia una arquitectura|Le Corbusier|3|2|tecnologia|La casa como máquina de vivir.
-El elogio de la sombra|Junichiro Tanizaki|2|1|filosofia|La belleza japonesa de la penumbra frente a la luz de Occidente.
-Anhelo de vivir|Irving Stone|2|5|biografia|La vida de Van Gogh convertida en novela.
-La agonía y el éxtasis|Irving Stone|2|8|biografia|Miguel Ángel, el mármol y los papas, en una novela enorme.
-La joven de la perla|Tracy Chevalier|1|2|literatura|Una criada entra en el taller de Vermeer.
-Diseñar para el mundo real|Victor Papanek|3|4|politica-economia|El diseño debería resolver problemas de verdad.
-La psicología de los objetos cotidianos|Donald A. Norman|2|3|tecnologia|Por qué empujas las puertas de las que hay que tirar.
-Los secretos de las obras de arte|Rose-Marie Hagen y Rainer Hagen|2|5|historia|Grandes cuadros leídos detalle a detalle.
-Lo bello y lo sublime|Immanuel Kant|3|1|filosofia|Un Kant joven y accesible habla de gusto y emociones.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Modos de ver|John Berger|1|1|filosofia|Ways of Seeing|Berger te enseña a mirar un cuadro, y de paso un anuncio de perfumes. Finito, y no vuelves a ver igual un museo.
+¿Qué estás mirando?|Will Gompertz|1|4|historia|What Are You Looking At?|Para quien ha estado delante de un lienzo en blanco pensando «esto lo hace mi sobrino». Gompertz te explica por qué no lo hizo.
+Piensa como un artista|Will Gompertz|1|1|desarrollo-personal|Think Like an Artist|Los artistas son curiosos, tercos y buenos copiando. Dos de tres ya las tienes.
+El camino del artista|Julia Cameron|1|4|desarrollo-personal|The Artist's Way|Doce semanas para recuperar tu lado creativo, con deberes. Si se te da bien aplazar cosas, ya tienes proyecto para el año.
+Roba como un artista|Austin Kleon|1|1|desarrollo-personal|Steal Like an Artist|Nada es original, así que roba bien y a gente buena. Se lee en media hora, incluidos los dibujos.
+La transfiguración del lugar común|Arthur C. Danto|4|4|filosofia|The Transfiguration of the Commonplace|Si una caja de estropajos está en el súper, es una caja; en una galería, es arte. Danto se tomó la broma muy en serio.
+La obra de arte en la época de su reproductibilidad técnica|Walter Benjamin|4|1|filosofia|The Work of Art in the Age of Mechanical Reproduction|¿Qué pierde un cuadro cuando está en mil pósteres? Benjamin lo pensó antes de los imanes de nevera con «El beso».
+De lo espiritual en el arte|Vasili Kandinsky|3|1|filosofia|Concerning the Spiritual in Art|Kandinsky oía los colores y te explica a qué suenan. O le sigues o te mareas; en los dos casos, merece la pena.
+Punto y línea sobre el plano|Vasili Kandinsky|3|2|-|Point and Line to Plane|Más de cien páginas sobre puntos y rayas, y te las crees. Tu bloc de notas pasa a ser vanguardia.
+Historia de la belleza|Umberto Eco|3|4|historia|History of Beauty|Lo guapo cambia mucho según el siglo. Consuelo barato: seguro que hay una época en la que tú arrasabas.
+Historia de la fealdad|Umberto Eco|3|4|historia|On Ugliness|El hermano feo del anterior, y bastante más divertido. Monstruos, demonios y kitsch con notas de Eco.
+Obra abierta|Umberto Eco|4|4|filosofia|The Open Work|Eco defiende que la obra también la terminas tú. Excelente excusa para no haber entendido una película.
+Sobre la fotografía|Susan Sontag|3|2|filosofia|On Photography|Sontag pensó sobre hacer fotos a todo antes de que hicieras fotos a tu desayuno. Se sale con menos carrete y más criterio.
+La cámara lúcida|Roland Barthes|3|1|filosofia|Camera Lucida|Barthes busca a su madre en una fotografía y, de paso, explica qué tienen las fotos que duelen. Teoría con el corazón en la mano.
+Interacción del color|Josef Albers|3|2|-|Interaction of Color|Albers demuestra que un color nunca está solo y que tus ojos mienten. Fin de la discusión sobre si aquello es azul o verde.
+Psicología del color|Eva Heller|1|3|psicologia|-|Por qué hay tan poca comida azul y por qué tu banco no es rosa. Datos curiosos para amargar cualquier visita a una tienda de pinturas.
+Las vidas de los más excelentes pintores, escultores y arquitectos|Giorgio Vasari|4|8|historia|The Lives of the Artists|Vasari conoció a medio Renacimiento y lo cotilleó todo. El primer libro de historia del arte es, en el fondo, una revista.
+Arte y percepción visual|Rudolf Arnheim|4|6|psicologia|Art and Visual Perception|Por qué un cuadro «pesa» hacia un lado y te inquieta. Arnheim le pone ciencia a eso que decías con las manos.
+La deshumanización del arte|José Ortega y Gasset|3|1|filosofia|The Dehumanization of Art|Ortega explica por qué el arte moderno no gusta a la mayoría: está hecho para eso. Finísimo, y algo clasista, todo hay que decirlo.
+El arte de la novela|Milan Kundera|3|2|literatura|The Art of the Novel|Kundera cuenta para qué sirve una novela, y no es para dormirse. Peligro: te hará pedir más a todas las que leas.
+Cartas a un joven poeta|Rainer Maria Rilke|2|1|literatura|Letters to a Young Poet|Un chico pide opinión sobre sus versos y recibe un manual para vivir. A mí me contestan «visto».
+Mientras escribo|Stephen King|1|3|literatura|On Writing|Mitad memorias, mitad taller, cero humo. King odia los adverbios, sinceramente, profundamente, absolutamente.
+El guion|Robert McKee|3|6|literatura|Story|El libro que han subrayado muchos guionistas de Hollywood. Úsalo para escribir, o para estropearles las series a tus amigos.
+El cine según Hitchcock|François Truffaut|2|4|-|Hitchcock/Truffaut|Un director joven interroga a su ídolo película a película. La mejor clase de cine posible, y el profesor es un guasón.
+Esculpir en el tiempo|Andréi Tarkovski|3|3|filosofia|Sculpting in Time|Tarkovski habla del cine como quien habla de rezar. Te deja con ganas de verlo todo, incluso despacio.
+Cómo escuchar la música|Aaron Copland|2|3|-|What to Listen for in Music|Copland te enseña a oír lo que suena mientras tú buscabas las llaves. No hace falta saber solfeo, solo callarse un rato.
+El ruido eterno|Alex Ross|3|7|historia|The Rest Is Noise|El siglo XX contado por sus compositores, que estaban como el siglo: mal. Te hará gracia esa música que «no se entiende».
+Musicofilia|Oliver Sacks|2|4|psicologia|Musicophilia|Gente a la que le cae un rayo y se pone a tocar el piano. Sacks explica por qué tienes esa canción pegada desde el martes.
+Saber ver la arquitectura|Bruno Zevi|3|3|-|Architecture as Space|Un edificio no es su fachada, es el hueco de dentro. Después de Zevi, hasta tu pasillo tiene interés.
+Hacia una arquitectura|Le Corbusier|3|2|tecnologia|Toward an Architecture|«La casa es una máquina de habitar». Sale de aquí, y es el responsable intelectual de muchos bloques de tu ciudad.
+El elogio de la sombra|Junichiro Tanizaki|2|1|filosofia|In Praise of Shadows|Tanizaki defiende la penumbra, la laca y hasta los retretes tradicionales. Apagas la luz del salón y le das la razón.
+Anhelo de vivir|Irving Stone|2|5|biografia|Lust for Life|La vida de Van Gogh en novela, tan intensa como sus cielos. Te cuento lo de la oreja: es lo de menos.
+La agonía y el éxtasis|Irving Stone|2|8|biografia|The Agony and the Ecstasy|Miguel Ángel contra el mármol, contra el Papa y contra dormir bien. Mirarás el techo de la Sixtina con dolor de cuello solidario.
+La joven de la perla|Tracy Chevalier|1|2|literatura|Girl with a Pearl Earring|Nadie sabe quién era la chica del cuadro, así que Chevalier le inventa una vida. Y ahora no puedes mirarlo sin creértela.
+Diseñar para el mundo real|Victor Papanek|3|4|tecnologia|Design for the Real World|Papanek acusa a los diseñadores de crear trastos inútiles. Lo leerás mirando de reojo tu cajón de cables.
+La psicología de los objetos cotidianos|Donald A. Norman|2|3|tecnologia|The Design of Everyday Things|Si empujas una puerta de tirar, la culpa es de la puerta. El libro que te devuelve la dignidad en público.
+Los secretos de las obras de arte|Rose-Marie Hagen y Rainer Hagen|2|5|historia|-|Cuadros famosos analizados detalle a detalle, como si fueran la escena de un crimen. Hay muchos perros con significado.
+Lo bello y lo sublime|Immanuel Kant|3|1|filosofia|Observations on the Feeling of the Beautiful and Sublime|Un Kant joven, breve y casi simpático. Aprovecha, que luego escribió las «Críticas». Hay páginas que han envejecido fatal, avisado quedas.
+El arte y la ilusión|Ernst H. Gombrich|4|8|psicologia|Art and Illusion|¿Por qué los egipcios pintaban así? No es que no supieran. Gombrich explica cuánto pone tu cerebro en cada cuadro.
+Bauhaus|Magdalena Droste|1|2|tecnologia|Bauhaus|La escuela que diseñó tu lámpara, tu silla y medio Ikea. Duró catorce años y seguimos sentados en ella.
+Dentro del cubo blanco|Brian O'Doherty|4|2|filosofia|Inside the White Cube|¿Por qué las galerías son blancas y dan ganas de susurrar? No es casualidad: está todo pensado para intimidarte.
+Conversaciones con Picasso|Brassaï|2|4|biografia|Conversations with Picasso|Brassaï iba a hacer fotos y volvía a casa a apuntar lo que oía. Picasso no decía una frase normal ni pidiendo la sal.
+La arquitectura de la felicidad|Alain de Botton|1|3|filosofia-practica|The Architecture of Happiness|¿Puede un salón ponerte de mal humor? Puede. De Botton explica por qué, y acabas moviendo el sofá.
+La forma del cine|Serguéi Eisenstein|4|5|-|Film Form|El inventor del montaje explica que dos planos juntos suman tres. Matemáticas que solo funcionan en el cine.
+El lenguaje del cine|Marcel Martin|3|4|-|-|Planos, encuadres y silencios, bien ordenados. Tras leerlo, ya nadie quiere ver una serie contigo.
+How Music Works|David Byrne|2|4|-|=|El de Talking Heads cuenta por qué la música suena como suena. Hasta la forma de la sala compone, y tu ducha también.
+This Is Your Brain on Music|Daniel J. Levitin|2|4|ciencia|=|Un productor musical metido a neurocientífico. Por qué una canción de tus quince años te desarma en un supermercado.
+The Story of Art Without Men|Katy Hessel|1|4|historia|=|La historia del arte con todas las que faltaban en la foto. Eran muchas: habría que revisar la foto.
+The Shock of the New|Robert Hughes|3|5|historia|=|Un crítico australiano sin pelos en la lengua recorre el arte moderno. Le gusta mucho, y lo que no le gusta te lo cuenta aún mejor.
+Ninth Street Women|Mary Gabriel|3|8|biografia|=|Cinco pintoras que cambiaron el arte mientras los pintores se llevaban la portada. Con mucho whisky y mucha trementina.
+The Yellow House|Martin Gayford|2|3|biografia|=|Van Gogh y Gauguin comparten piso nueve semanas. Todos hemos tenido una convivencia mala, pero esta acabó con una oreja de menos.
+Seven Days in the Art World|Sarah Thornton|1|2|economia|=|Una socióloga se cuela en subastas, ferias y talleres. Como un documental de naturaleza, pero los animales llevan gafas de diseño.
+In the Blink of an Eye|Walter Murch|2|1|-|=|El montador de «Apocalypse Now» explica cuándo cortar. Cortito, como debe ser un libro sobre cortar.
+Making Movies|Sidney Lumet|1|2|-|=|Lumet cuenta cómo se hace una película, desde el guion hasta los nervios. El mejor jefe que nunca tendrás.
+The Elements of Typographic Style|Robert Bringhurst|3|3|-|=|Un poeta escribe sobre letras y espacios con devoción. Después verás una carta de restaurante en Comic Sans y sentirás tristeza.
+Thinking with Type|Ellen Lupton|1|2|tecnologia|=|Tipografía para gente normal, con ejemplos preciosos. Dejarás de estirar las letras: te lo pido por favor.
+Drawing on the Right Side of the Brain|Betty Edwards|1|4|psicologia|=|«Yo no sé dibujar». Eso es que no te enseñaron a mirar. Lo de los dos lados del cerebro está superado; los dibujos no mienten.
+Understanding Comics|Scott McCloud|1|2|literatura|=|Un cómic que explica cómo funcionan los cómics, protagonizado por su autor. Mucho más listo que muchos libros sin viñetas.

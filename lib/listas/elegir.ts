@@ -1,6 +1,5 @@
 import type { LibroCatalogo } from "@/lib/catalogo";
-import { DE_FICCION, TEMAS, type Respuestas } from "@/lib/listas/respuestas";
-import type { TramoId } from "@/lib/tipos";
+import { DE_FICCION, type Respuestas } from "@/lib/listas/respuestas";
 
 // ─── La máquina de listas ─────────────────────────────────────────────────────
 // Convierte las respuestas del formulario en una lista ordenada de fácil a difícil.
@@ -16,17 +15,24 @@ const REPARTO: Record<Respuestas["nivel"], [number, number, number, number]> = {
 // Semanas de lectura como máximo, según el tiempo disponible
 const TOPE: Record<Respuestas["tiempo"], number> = { poco: 2, normal: 5, mucho: Infinity };
 
-const esNovela = (l: LibroCatalogo) => DE_FICCION.includes(l.categoria) || ["stilton-isla-del-tesoro", "matar-a-un-ruisenor", "el-hombre-que-calculaba"].includes(l.slug);
+const NOVELAS_DE_OTROS_TEMAS = new Set([
+  "stilton-isla-del-tesoro", "matar-a-un-ruisenor", "el-hombre-que-calculaba", "a-sangre-fria", "tiempo-de-matar", "la-tapadera",
+  "el-mundo-de-sofia", "zen-y-el-arte-del-mantenimiento-de-la-motocicleta", "la-nausea", "planilandia", "el-teorema-del-loro",
+  "el-tio-petros-y-la-conjetura-de-goldbach", "el-diablo-de-los-numeros", "anhelo-de-vivir", "la-agonia-y-el-extasis",
+  "la-joven-de-la-perla", "el-dia-que-nietzsche-lloro", "la-meta",
+]);
+const esNovela = (l: LibroCatalogo) => DE_FICCION.includes(l.categoria) || (l.categoria === "derecho" && l.tema2 === "literatura") || NOVELAS_DE_OTROS_TEMAS.has(l.slug);
 
 export function elegir(r: Respuestas, catalogo: LibroCatalogo[], excluir: string[] = [], azar = Math.random): LibroCatalogo[] {
   const fuera = new Set(excluir);
   const encaja = (l: LibroCatalogo) => r.temas.includes(l.categoria) || (l.tema2 !== undefined && r.temas.includes(l.tema2));
+  const enIdioma = (l: LibroCatalogo) => (r.idioma === "es" ? !l.soloEn : r.idioma === "en" ? Boolean(l.en) : true);
   const soloFiccion = r.temas.every((t) => DE_FICCION.includes(t));
   const delTipo = (l: LibroCatalogo) => soloFiccion || r.tipo === "mezcla" || esNovela(l) === (r.tipo === "novela");
 
   // Cuanto más arriba, mejor: tema principal, ficha larga escrita y un poco de azar para que varíe
   const nota = new Map(catalogo.map((l) => [l, (r.temas.includes(l.categoria) ? 3 : 0) + (l.deLaCasa ? 0.8 : 0) + azar() * 3]));
-  const posibles = catalogo.filter((l) => l.resumen && encaja(l)).sort((a, b) => nota.get(b)! - nota.get(a)!);
+  const posibles = catalogo.filter((l) => l.porque && enIdioma(l) && encaja(l)).sort((a, b) => nota.get(b)! - nota.get(a)!);
 
   // Rondas de más a menos exigentes: si no hay bastantes libros perfectos, se va cediendo
   const rondas = [
@@ -74,25 +80,7 @@ export function avisoDe(lista: LibroCatalogo[], r: Respuestas): string {
   if (lista.length < r.cuantos) return `De momento solo tengo ${lista.length} libros sobre esto. Añade otro tema y la lista crece.`;
   if (!soloFiccion && r.tipo === "novela" && lista.some((l) => !esNovela(l))) return "No tengo tantas novelas sobre esto, así que he completado con no ficción.";
   if (!soloFiccion && r.tipo === "ensayo" && lista.some(esNovela)) return "No tengo tanta no ficción sobre esto, así que he completado con novelas.";
+  if (lista.some((l) => !REPARTO[r.nivel][l.tramo - 1])) return "Es un tema exigente: alguno de estos libros es más denso de lo que pedías.";
   if (lista.some((l) => l.semanas > TOPE[r.tiempo])) return "Hay algún libro más largo de lo que pedías: no tengo tantos cortos sobre esto.";
   return "";
-}
-
-const RAZON_TRAMO: Record<TramoId, string> = {
-  1: "Se lee con ganas y no te pide saber nada antes.",
-  2: "Pide un poco más de atención, y a estas alturas de la lista ya la tienes.",
-  3: "Es denso, así que llega cuando ya has cogido ritmo.",
-  4: "Es de los exigentes de verdad. Ve sin prisa.",
-};
-
-/** Por qué está ese libro en esa lista. Se calcula con las respuestas: no hay texto inventado. */
-export function motivoDe(l: LibroCatalogo, r: Respuestas, posicion: number, total: number): string {
-  const nombre = (id?: string) => TEMAS.find((t) => t.id === id)?.nombre.toLowerCase() ?? "";
-  const tema = r.temas.includes(l.categoria)
-    ? `Lo pediste tú: ${nombre(l.categoria)}.`
-    : esNovela(l)
-      ? `Una historia para acercarte a otro de tus temas: ${nombre(l.tema2)}.`
-      : `Conecta con uno de tus temas: ${nombre(l.tema2)}.`;
-  const sitio = posicion === 0 ? "Va el primero para que arranques con buen pie." : posicion === total - 1 ? "Cierra la lista." : "";
-  return [tema, RAZON_TRAMO[l.tramo], sitio].filter(Boolean).join(" ");
 }

@@ -1,6 +1,7 @@
 // Convierte data/catalogo/*.txt (fáciles de editar a mano) en data/catalogo.json (lo que usa la web).
 //   node scripts/crear-catalogo.mjs
-// Cada línea: título|autor|tramo|semanas|segundo tema (o -)|resumen. El nombre del archivo es el tema.
+// Cada línea: título|autor|tramo|semanas|segundo tema (o -)|título en inglés|por qué está aquí
+//   título en inglés: «-» si no hay, «=» si el libro solo está en inglés. El nombre del archivo es el tema.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const DIR = "data/catalogo";
@@ -16,8 +17,8 @@ for (const categoria of temas)
     if (!linea.trim() || linea.startsWith("#")) return;
     const donde = `${categoria}.txt:${i + 1}`;
     const p = linea.split("|").map((x) => x.trim());
-    if (p.length !== 6 || p.some((x) => !x)) throw new Error(`${donde}: deben ser 6 campos`);
-    const [titulo, autor, tramo, semanas, tema2, resumen] = p;
+    if (p.length !== 7 || p.some((x) => !x)) throw new Error(`${donde}: deben ser 7 campos`);
+    const [titulo, autor, tramo, semanas, tema2, ingles, porque] = p;
     if (!["1", "2", "3", "4"].includes(tramo) || !(Number(semanas) > 0)) throw new Error(`${donde}: tramo o semanas incorrectos`);
     if (tema2 !== "-" && (!temas.includes(tema2) || tema2 === categoria)) throw new Error(`${donde}: tema «${tema2}» incorrecto`);
     if (claves.has(titulo.toLowerCase())) throw new Error(`${donde}: «${titulo}» está repetido`);
@@ -26,7 +27,7 @@ for (const categoria of temas)
     if (usados.has(s)) s = `${s}-${slug(autor).split("-").pop()}`;
     if (usados.has(s)) throw new Error(`${donde}: dirección repetida ${s}`);
     usados.add(s);
-    libros.push({ slug: s, titulo, autor, tramo: +tramo, categoria, ...(tema2 !== "-" && { tema2 }), semanas: +semanas, resumen });
+    libros.push({ slug: s, titulo, autor, tramo: +tramo, categoria, ...(tema2 !== "-" && { tema2 }), semanas: +semanas, ...(ingles === "=" ? { en: titulo, soloEn: true } : ingles !== "-" && { en: ingles }), porque });
   });
 
 writeFileSync("data/catalogo.json", "[\n" + libros.map((l) => "  " + JSON.stringify(l)).join(",\n") + "\n]\n");

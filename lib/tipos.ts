@@ -6,7 +6,14 @@ export type CategoriaId =
   | "filosofia"
   | "matematicas"
   | "historia"
-  | "politica-economia"
+  | "politica"
+  | "economia"
+  | "negocios"
+  | "dinero"
+  | "estadistica"
+  | "problemas"
+  | "filosofia-practica"
+  | "desarrollo-personal"
   | "derecho"
   | "psicologia"
   | "finanzas"
@@ -30,6 +37,7 @@ export type Libro = {
   categoria: CategoriaId;
   semanas: number; // tiempo de lectura orientativo
   tema2?: CategoriaId; // segundo tema que toca el libro
+  enIngles?: boolean; // se está mostrando la edición en inglés
 };
 
 export type Categoria = {

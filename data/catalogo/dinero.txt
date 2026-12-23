@@ -1,0 +1,28 @@
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Padre rico, padre pobre|Robert T. Kiyosaki|1|2|desarrollo-personal|Rich Dad Poor Dad|Se le puede discutir casi todo, pero ha hecho pensar en su dinero a más gente que cualquier banco. Quédate con lo de activos y pasivos.
+El hombre más rico de Babilonia|George S. Clason|1|1|desarrollo-personal|The Richest Man in Babylon|Ahorra una décima parte de lo que ganas, contado con camellos. Tiene un siglo y sigue siendo el mejor consejo que no estás siguiendo.
+El millonario de al lado|Thomas J. Stanley y William D. Danko|1|2|estadistica|The Millionaire Next Door|Los ricos de verdad conducen coches viejos. El del deportivo, según los datos, suele estar pagándolo.
+Un paso por delante de Wall Street|Peter Lynch|2|3|finanzas|One Up on Wall Street|Lynch te anima a fijarte en lo que ya conoces antes de invertir. Ir al centro comercial pasa a ser investigación de mercado.
+El pequeño libro para invertir con sentido común|John C. Bogle|1|2|finanzas|The Little Book of Common Sense Investing|Bogle resume cómo invertir en una idea: compra barato el mercado entero y no toques nada. Aburridísimo. Por eso funciona.
+El cuadrante del flujo del dinero|Robert T. Kiyosaki|1|2|negocios|Cashflow Quadrant|Empleado, autónomo, dueño o inversor: cuatro cuadros para ver dónde estás. Simplifica una barbaridad, pero te deja pensando.
+Invirtiendo a largo plazo|Francisco García Paramés|2|3|finanzas|-|Un gestor español cuenta cómo aprendió a invertir a base de leer informes que nadie quería leer. Vocación o castigo, según se mire.
+Independízate de papá Estado|Carlos Galán|1|2|-|-|Educación financiera desde España, con nuestros impuestos y nuestras pensiones. Es decir, comedia y terror en el mismo volumen.
+Dinero: domina el juego|Tony Robbins|2|5|finanzas|Money: Master the Game|El señor que te hace gritar en un estadio se sienta a preguntar a grandes inversores. Sáltate los gritos y quédate con las comisiones.
+El camino simple hacia la riqueza|JL Collins|1|2|-|The Simple Path to Wealth|Empezó como cartas a su hija, que no quería oír hablar de dinero. Funcionó con ella y era un público más difícil que tú.
+La bolsa o la vida|Vicki Robin y Joe Dominguez|1|3|filosofia-practica|Your Money or Your Life|Calcula cuántas horas de vida te cuesta cada compra. Aviso: arruina las rebajas para siempre.
+I Will Teach You to Be Rich|Ramit Sethi|1|2|desarrollo-personal|=|El título parece una estafa y el contenido es sensatísimo. Automatiza tus ahorros y gasta sin culpa en lo que te gusta.
+Die with Zero|Bill Perkins|1|2|filosofia-practica|=|Lo contrario a todo lo demás de esta estantería: gástatelo a tiempo. Un contrapeso para ahorradores que no saben parar.
+The Millionaire Mind|Thomas J. Stanley|2|3|psicologia|=|Stanley les preguntó a los ricos cómo piensan. Respuesta decepcionante: con disciplina y zapatos resolados.
+The Bogleheads' Guide to Investing|Taylor Larimore, Mel Lindauer y Michael LeBoeuf|2|3|finanzas|=|Un club de fans de los fondos indexados, que ya hay que tener ganas. Los consejos son estupendos y nadie intenta venderte nada.
+Just Keep Buying|Nick Maggiulli|1|2|estadistica|=|El título es el consejo entero. El resto son datos para que te lo creas.
+A Wealth of Common Sense|Ben Carlson|2|2|finanzas|=|Por qué lo simple gana a lo complicado al invertir. Nada emocionante: esa es la idea.
+The Automatic Millionaire|David Bach|1|1|-|=|Ahorra sin usar la fuerza de voluntad, porque ya sabemos cómo está la tuya. Y la mía.
+Broke Millennial|Erin Lowry|1|2|-|=|Finanzas para quien abre la aplicación del banco con un ojo cerrado. Sin sermones sobre el café.
+The Total Money Makeover|Dave Ramsey|1|2|desarrollo-personal|=|Ramsey odia las deudas como otros odian a su ex. Si debes dinero, te viene bien alguien así de intenso.
+Get Good with Money|Tiffany Aliche|1|2|-|=|Diez pasos con ejercicios, contados por una profesora con paciencia infinita. Por fin alguien explica un presupuesto sin suspirar.
+Quit Like a Millionaire|Kristy Shen y Bryce Leung|1|2|-|=|Una ingeniera hizo números y se jubiló con treinta y pocos. Da envidia, pero enseña las cuentas.
+The Psychology of Investing|John R. Nofsinger|2|3|psicologia|=|Tu peor enemigo en bolsa se afeita, o se maquilla, en tu espejo. Aquí están sus trucos.
+Millionaire Teacher|Andrew Hallam|1|2|-|=|Un profesor se hizo millonario con sueldo de profesor. Nueve reglas y ninguna implica criptomonedas.
+All Your Worth|Elizabeth Warren y Amelia Warren Tyagi|1|2|-|=|De aquí sale la regla del 50-30-20 que has visto en mil vídeos. Mejor beber de la fuente que del tiktoker.
+Same as Ever|Morgan Housel|1|2|filosofia-practica|=|Todo el mundo intenta adivinar qué va a cambiar; Housel mira lo que no cambia nunca. Tú, por ejemplo.
+The Art of Spending Money|Morgan Housel|1|2|psicologia|=|Ganarlo es una habilidad y gastarlo bien es otra. Curiosamente, para la segunda casi nadie pide consejo.

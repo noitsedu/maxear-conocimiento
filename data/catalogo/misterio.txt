@@ -1,49 +1,66 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-Estudio en escarlata|Arthur Conan Doyle|1|1|-|El primer caso de Sherlock Holmes y el doctor Watson.
-El sabueso de los Baskerville|Arthur Conan Doyle|1|2|-|Una maldición familiar, un páramo y unas huellas enormes.
-Las aventuras de Sherlock Holmes|Arthur Conan Doyle|1|3|-|Doce casos para ver pensar al mejor detective.
-Y no quedó ninguno|Agatha Christie|1|1|psicologia|Diez desconocidos en una isla. Uno a uno, van cayendo.
-Asesinato en el Orient Express|Agatha Christie|1|1|derecho|Un tren parado por la nieve y un vagón lleno de sospechosos.
-El asesinato de Roger Ackroyd|Agatha Christie|1|2|-|El caso con la sorpresa más discutida de Agatha Christie.
-Muerte en el Nilo|Agatha Christie|1|2|-|Un crucero de lujo, una heredera y Poirot de vacaciones.
-Los crímenes de la calle Morgue|Edgar Allan Poe|1|1|-|El relato con el que nació la novela de detectives.
-Narraciones extraordinarias|Edgar Allan Poe|2|3|psicologia|Terror, culpa y locura en los cuentos de Poe.
-El halcón maltés|Dashiell Hammett|1|2|-|Sam Spade, una estatuilla y nadie de quien fiarse.
-Cosecha roja|Dashiell Hammett|2|2|politica-economia|Un detective limpia una ciudad corrupta enfrentando a todos.
-El sueño eterno|Raymond Chandler|2|2|-|Philip Marlowe se mete en una familia con demasiados secretos.
-El largo adiós|Raymond Chandler|2|3|-|Marlowe ayuda a un amigo y lo paga caro.
-El cartero siempre llama dos veces|James M. Cain|1|1|psicologia|Dos amantes, un marido y un plan que se tuerce.
-El talento de Mr. Ripley|Patricia Highsmith|1|3|psicologia|Un joven encantador quiere la vida de otro. Toda.
-Extraños en un tren|Patricia Highsmith|2|3|psicologia|Tú matas por mí y yo por ti: una propuesta en un tren.
-Rebeca|Daphne du Maurier|1|3|psicologia|La sombra de la primera esposa llena toda la mansión.
-Otra vuelta de tuerca|Henry James|3|1|psicologia|Una institutriz ve fantasmas. O cree verlos.
-El extraño caso del Dr. Jekyll y Mr. Hyde|Robert Louis Stevenson|1|1|psicologia|Un médico respetable y lo que lleva dentro.
-La piedra lunar|Wilkie Collins|2|4|-|Un diamante robado y varios testigos que se contradicen.
-La dama de blanco|Wilkie Collins|2|5|derecho|Un encuentro nocturno destapa una conspiración.
-Presunto inocente|Scott Turow|2|3|derecho|Un fiscal investiga un asesinato y acaba siendo el acusado.
-El silencio de los corderos|Thomas Harris|1|3|psicologia|Una agente novata pide ayuda a un asesino brillante.
-Los hombres que no amaban a las mujeres|Stieg Larsson|1|5|politica-economia|Un periodista y una hacker reabren una desaparición de hace décadas.
-Asesinos sin rostro|Henning Mankell|1|3|politica-economia|El primer caso del inspector Wallander.
-La verdad sobre el caso Harry Quebert|Joël Dicker|1|4|literatura|Un escritor intenta salvar a su maestro, acusado de asesinato.
-Perdida|Gillian Flynn|1|3|psicologia|Ella desaparece. Él parece culpable. Nada es lo que parece.
-La paciente silenciosa|Alex Michaelides|1|2|psicologia|Mató a su marido y no ha vuelto a hablar.
-La chica del tren|Paula Hawkins|1|2|psicologia|Lo que vio desde el tren, y lo que no logra recordar.
-El código Da Vinci|Dan Brown|1|3|arte|Un asesinato en el Louvre y pistas escondidas en cuadros.
-Los mares del Sur|Manuel Vázquez Montalbán|2|2|politica-economia|Pepe Carvalho investiga a un empresario que quería desaparecer.
-Días contados|Juan Madrid|2|2|-|Un fotógrafo se pierde en el Madrid más turbio.
-La tabla de Flandes|Arturo Pérez-Reverte|1|3|arte|Una pregunta oculta en un cuadro y una partida de ajedrez mortal.
-El club Dumas|Arturo Pérez-Reverte|1|4|literatura|Un cazador de libros persigue un manual para invocar al diablo.
-El maestro de esgrima|Arturo Pérez-Reverte|1|2|historia|Un espadachín a la antigua en un Madrid a punto de estallar.
-El guardián invisible|Dolores Redondo|1|3|-|Crímenes y leyendas en el valle del Baztán.
-La novia gitana|Carmen Mola|1|3|-|Una inspectora tras un asesino cruel en Madrid.
-Reina Roja|Juan Gómez-Jurado|1|3|psicologia|La mente más aguda de Europa vuelve a trabajar.
-Plenilunio|Antonio Muñoz Molina|3|4|psicologia|Un inspector busca en las miradas a un asesino de niñas.
-El hombre que fue Jueves|G. K. Chesterton|2|2|filosofia|Un policía se infiltra entre anarquistas y nada tiene sentido.
-El candor del padre Brown|G. K. Chesterton|1|2|filosofia|Un cura bajito entiende el crimen porque entiende a las personas.
-El espía que surgió del frío|John le Carré|2|2|historia|Un último trabajo en el Berlín del Muro.
-El topo|John le Carré|3|4|historia|Hay un traidor en lo más alto del espionaje británico.
-Chacal|Frederick Forsyth|1|4|historia|Un asesino a sueldo prepara el atentado contra De Gaulle.
-El perfume|Patrick Süskind|1|3|psicologia|Nació sin olor y mató para crear el aroma perfecto.
-It|Stephen King|2|10|psicologia|Siete amigos vuelven a enfrentarse a lo que vive bajo su pueblo.
-El resplandor|Stephen King|1|5|psicologia|Un hotel vacío, un invierno y un padre que se rompe.
-Misery|Stephen King|1|3|psicologia|Un escritor cae en manos de su mayor admiradora.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Los crímenes de Oxford|Guillermo Martínez|1|2|matematicas|The Oxford Murders|Un asesino que deja símbolos lógicos y dos matemáticos que no pueden resistirse. Tú tampoco podrás.
+Estudio en escarlata|Arthur Conan Doyle|1|1|-|A Study in Scarlet|Aquí se conocen Holmes y Watson buscando piso compartido. El compañero de piso más listo y más insufrible de Londres.
+El sabueso de los Baskerville|Arthur Conan Doyle|1|2|-|The Hound of the Baskervilles|Un páramo, niebla y un perro del infierno. Holmes pide lógica; tú pides dormir con la luz encendida.
+Las aventuras de Sherlock Holmes|Arthur Conan Doyle|1|3|-|The Adventures of Sherlock Holmes|Doce casos cortos, perfectos para el metro. Dos paradas y ya estás deduciendo cosas de los zapatos de la gente.
+Y no quedó ninguno|Agatha Christie|1|1|psicologia|And Then There Were None|Diez invitados, una isla y cada vez menos cubiertos en la mesa. No lo adivinas. Nadie lo adivina.
+Asesinato en el Orient Express|Agatha Christie|1|1|derecho|Murder on the Orient Express|Un muerto, un tren parado en la nieve y todos con coartada. Poirot lo resuelve sin despeinarse el bigote.
+El asesinato de Roger Ackroyd|Agatha Christie|1|2|-|The Murder of Roger Ackroyd|Hubo lectores indignados con el final. Yo no digo nada. Solo digo que no busques nada en internet.
+Muerte en el Nilo|Agatha Christie|1|2|-|Death on the Nile|Un crucero de lujo, celos y un pistoletazo. Unas vacaciones peores que las tuyas, por fin.
+Los crímenes de la calle Morgue|Edgar Allan Poe|1|1|-|The Murders in the Rue Morgue|El primer detective de la literatura y el culpable más raro de todos. Poe inventó el género y ya de entrada hizo trampa.
+Narraciones extraordinarias|Edgar Allan Poe|2|3|psicologia|Extraordinary Tales|Gatos, péndulos y corazones que laten bajo el suelo. Poe nunca tuvo un buen día, y lo celebramos.
+El halcón maltés|Dashiell Hammett|1|2|-|The Maltese Falcon|Todos mienten, todos quieren la estatuilla y Sam Spade no se fía ni de su sombra. Así se inventó el detective con gabardina.
+Cosecha roja|Dashiell Hammett|2|2|politica|Red Harvest|Un detective llega a una ciudad corrupta y enfrenta a todos contra todos. El plan de limpieza menos sutil de la historia.
+El sueño eterno|Raymond Chandler|2|2|-|The Big Sleep|Dicen que ni Chandler sabía quién mató al chófer. Da igual: aquí se viene por las frases.
+El largo adiós|Raymond Chandler|2|3|-|The Long Goodbye|Marlowe hace un favor a un amigo y le sale carísimo. Triste, elegante y con cócteles.
+El cartero siempre llama dos veces|James M. Cain|1|1|psicologia|The Postman Always Rings Twice|Un vagabundo, una mujer casada y un plan pésimo. No sale ningún cartero, por cierto.
+El talento de Mr. Ripley|Patricia Highsmith|1|3|psicologia|The Talented Mr. Ripley|Un estafador encantador y sin conciencia. Lo peor es que vas con él, y Highsmith lo sabe.
+Extraños en un tren|Patricia Highsmith|2|3|psicologia|Strangers on a Train|«Yo mato al tuyo y tú al mío». Desde entonces nadie sensato habla con desconocidos en el tren.
+Rebeca|Daphne du Maurier|1|3|psicologia|Rebecca|Se casa con un viudo rico y la difunta sigue mandando en la casa. El ama de llaves merece capítulo aparte y vigilancia.
+Otra vuelta de tuerca|Henry James|3|1|psicologia|The Turn of the Screw|¿Hay fantasmas o la institutriz está fatal? Lleva más de un siglo discutiéndose y sigue abierto el buzón de sugerencias.
+El extraño caso del Dr. Jekyll y Mr. Hyde|Robert Louis Stevenson|1|1|psicologia|Strange Case of Dr Jekyll and Mr Hyde|Ya sabes el final, qué rabia. Pero sigue siendo el mejor retrato de cómo eres tú antes y después del café.
+La piedra lunar|Wilkie Collins|2|4|-|The Moonstone|Desaparece un diamante maldito y cada testigo cuenta su versión. Uno de los primeros detectives de novela, y le interesan sobre todo las rosas.
+La dama de blanco|Wilkie Collins|2|5|derecho|The Woman in White|Una mujer vestida de blanco aparece de noche en un camino. Collins la publicó por entregas, y la gente sufría semana a semana.
+Presunto inocente|Scott Turow|2|3|derecho|Presumed Innocent|Un fiscal investiga el asesinato de su amante y acaba en el banquillo. Un conflicto de intereses de manual.
+El silencio de los corderos|Thomas Harris|1|3|psicologia|The Silence of the Lambs|El caníbal es, con diferencia, el más educado del libro. Muy buena novela para no volver a pedir habas.
+Los hombres que no amaban a las mujeres|Stieg Larsson|1|5|politica|The Girl with the Dragon Tattoo|Un periodista y una hacker brillante investigan a una familia encantadora de nazis. Llenó de crímenes los inviernos de media Europa.
+Asesinos sin rostro|Henning Mankell|1|3|politica|Faceless Killers|Wallander come mal, duerme peor y resuelve crímenes en Suecia. El policía al que dan ganas de hacerle un caldo.
+La verdad sobre el caso Harry Quebert|Joël Dicker|1|4|literatura|The Truth About the Harry Quebert Affair|Un escritor bloqueado investiga el crimen de su maestro. Seiscientas páginas que se van en un fin de semana sospechoso.
+Perdida|Gillian Flynn|1|3|psicologia|Gone Girl|Ella desaparece y él sonríe en la foto. A mitad de libro te cambian el suelo. No lo leáis en pareja.
+La paciente silenciosa|Alex Michaelides|1|2|psicologia|The Silent Patient|Dispara a su marido y no vuelve a hablar. El terapeuta se empeña en que lo haga, y quizá no debería.
+La chica del tren|Paula Hawkins|1|2|psicologia|The Girl on the Train|Mira por la ventanilla cada día y un día ve lo que no debía. La mejor publicidad para sacarse el carné de conducir.
+El código Da Vinci|Dan Brown|1|3|arte|The Da Vinci Code|La historia que cuenta es un disparate y los capítulos acaban todos en puñetazo. Lo leíste en dos días. Todos lo leímos en dos días.
+Los mares del Sur|Manuel Vázquez Montalbán|2|2|politica|Southern Seas|Pepe Carvalho quema libros para encender la chimenea y cocina de maravilla. Un detective con el que cenarías, sin prestarle nada.
+Días contados|Juan Madrid|2|2|-|-|El Madrid de los que nunca salen en la postal. Madrid, el autor, conoce Madrid, la ciudad, como si le debiera dinero.
+La tabla de Flandes|Arturo Pérez-Reverte|1|3|arte|The Flanders Panel|Una partida de ajedrez pintada en un cuadro empieza a matar gente. Y tú que pensabas que el ajedrez era aburrido.
+El club Dumas|Arturo Pérez-Reverte|1|4|literatura|The Club Dumas|Un cazador de libros raros busca un manual para invocar al diablo. El único oficio del sector del libro con riesgo laboral.
+El maestro de esgrima|Arturo Pérez-Reverte|1|2|historia|The Fencing Master|Un maestro de esgrima chapado a la antigua en un Madrid que conspira. El último caballero, y se lo hacen pagar.
+El guardián invisible|Dolores Redondo|1|3|-|The Invisible Guardian|Crímenes en el valle del Baztán, con lluvia y seres del bosque. El turismo rural nunca volvió a ser lo mismo.
+La novia gitana|Carmen Mola|1|3|-|The Gypsy Bride|Detrás de Carmen Mola había tres señores, y ese fue otro giro. La novela es bruta de verdad: no la leas cenando.
+Reina Roja|Juan Gómez-Jurado|1|3|psicologia|Red Queen|La mujer más lista del mundo no quiere salir de casa. La entendemos. Va a tiro limpio desde la primera página.
+Plenilunio|Antonio Muñoz Molina|3|4|psicologia|-|Un inspector busca a un asesino por su mirada. Muñoz Molina demuestra que se puede escribir despacio y tenerte en vilo.
+El hombre que fue Jueves|G. K. Chesterton|2|2|filosofia|The Man Who Was Thursday|Un policía se infiltra entre anarquistas y resulta que no es el único. Una pesadilla con un sentido del humor extraordinario.
+El candor del padre Brown|G. K. Chesterton|1|2|filosofia|The Innocence of Father Brown|Un cura bajito con paraguas que entiende el crimen porque ha confesado a medio pueblo. El detective al que nadie ve venir.
+El espía que surgió del frío|John le Carré|2|2|historia|The Spy Who Came In from the Cold|Espías cansados, mal pagados y sin martinis. Le Carré lo conocía desde dentro, y eso se nota en el frío.
+El topo|John le Carré|3|4|historia|Tinker Tailor Soldier Spy|Hay un traidor en la cúpula y un jubilado con gafas gruesas va a encontrarlo. Apunta los nombres: me lo agradecerás.
+Chacal|Frederick Forsyth|1|4|historia|The Day of the Jackal|Sabes que De Gaulle no murió así, y aun así sufres. Un asesino metódico y un policía que no duerme.
+El perfume|Patrick Süskind|1|3|psicologia|Perfume|Un hombre sin olor propio y con un olfato prodigioso hace lo peor posible. Vas a oler este libro, literalmente.
+It|Stephen King|2|10|psicologia|It|Un payaso en una alcantarilla y mil páginas sobre hacerse mayor. Lo del payaso, al final, es casi lo de menos.
+El resplandor|Stephen King|1|5|psicologia|The Shining|Un escritor se va con su familia a un hotel vacío para trabajar tranquilo. El argumento definitivo a favor de la oficina.
+Misery|Stephen King|1|3|psicologia|Misery|Un escritor cae en manos de su mayor admiradora. King escribiéndonos una carta a los lectores, y no muy cariñosa.
+Mystic River|Dennis Lehane|2|5|psicologia|Mystic River|Tres amigos de infancia y un coche al que uno no debió subirse. Lo que empieza como un crimen acaba como una tragedia griega con acento de Boston.
+Shutter Island|Dennis Lehane|1|3|psicologia|Shutter Island|Dos agentes, un manicomio en una isla y una tormenta. No te fíes de nadie, y menos del que te cuenta la historia.
+L. A. Confidential|James Ellroy|3|6|historia|L.A. Confidential|Tres policías, ningún santo y frases como puñetazos. Ellroy te trata como a un sospechoso.
+Los renglones torcidos de Dios|Torcuato Luca de Tena|1|5|psicologia|-|Una detective entra en un manicomio a investigar, o eso dice ella. Pasarás cuatrocientas páginas cambiando de opinión.
+El misterio del cuarto amarillo|Gastón Leroux|2|3|problemas|The Mystery of the Yellow Room|Una habitación cerrada por dentro y un agresor que se esfuma. El rompecabezas que todos los demás han intentado superar.
+Maigret y el cuerpo sin cabeza|Georges Simenon|1|1|psicologia|Maigret and the Headless Corpse|Maigret resuelve los casos sentándose a beber algo y mirando a la gente. Una técnica policial que estoy dispuesto a estudiar.
+El perro canelo|Georges Simenon|1|1|psicologia|The Yellow Dog|Un pueblo con miedo, un perro que aparece en cada crimen y un comisario con pipa. Cabe en una tarde de lluvia.
+La devoción del sospechoso X|Keigo Higashino|1|3|matematicas|The Devotion of Suspect X|Sabes quién lo hizo desde el principio, y aun así te la cuelan. Un matemático contra un físico, a ver quién calcula mejor.
+Los pilares de la Tierra|Ken Follett|1|10|historia|The Pillars of the Earth|Mil páginas sobre construir una catedral, y no puedes dormir. Follett hace por la arquitectura gótica lo que nadie en el instituto.
+La forma del agua|Andrea Camilleri|1|2|politica|The Shape of Water|Montalbano investiga, protesta y, sobre todo, come. Léelo con hambre y reserva mesa en Sicilia.
+Todo esto te daré|Dolores Redondo|1|6|-|All This I Will Give to You|Tu marido muere en un sitio en el que no debía estar y con una familia que no conocías. Galicia, pazos y secretos con denominación de origen.
+The Thursday Murder Club|Richard Osman|1|3|-|=|Cuatro jubilados investigan asesinatos entre tartas y siestas. La mejor propaganda de las residencias que se ha escrito.
+In the Woods|Tana French|2|5|psicologia|=|Un detective investiga un crimen en el bosque donde desaparecieron sus amigos. Debería apartarse del caso. No se aparta.
+Rivers of London|Ben Aaronovitch|1|3|ciencia-ficcion|=|Un policía novato toma declaración a un fantasma y lo destinan al departamento de magia. El papeleo es el mismo.
+Magpie Murders|Anthony Horowitz|1|4|literatura|=|Una editora lee un manuscrito de asesinatos al que le falta el último capítulo. Dos misterios por el precio de uno.
+The Daughter of Time|Josephine Tey|2|2|historia|=|Un policía aburrido en el hospital decide resolver un crimen de hace quinientos años. Sin levantarse de la cama: mi clase de detective.

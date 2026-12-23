@@ -1,41 +1,56 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-Cosmos|Carl Sagan|1|4|historia|Un paseo por el universo y por la historia de quienes quisieron entenderlo.
-El mundo y sus demonios|Carl Sagan|2|4|filosofia|La ciencia como una luz frente a la superstición y el engaño.
-Un punto azul pálido|Carl Sagan|2|3|filosofia|Nuestro sitio en el espacio, y por qué deberíamos cuidarlo.
-Historia del tiempo|Stephen Hawking|2|3|-|El Big Bang, los agujeros negros y el tiempo, para no físicos.
-El universo en una cáscara de nuez|Stephen Hawking|2|2|-|Las ideas más extrañas de la física, con ilustraciones.
-Breves respuestas a las grandes preguntas|Stephen Hawking|1|2|filosofia|¿Hay un Dios? ¿Sobreviviremos? Las últimas reflexiones de Hawking.
-El gen egoísta|Richard Dawkins|2|4|filosofia|La evolución vista desde los genes, no desde los individuos.
-El relojero ciego|Richard Dawkins|3|4|filosofia|Cómo la selección natural crea complejidad sin que nadie la diseñe.
-El origen de las especies|Charles Darwin|4|6|historia|El libro que cambió nuestra idea de la vida.
-El viaje del Beagle|Charles Darwin|3|5|biografia|El diario del viaje en el que Darwin empezó a ver.
-Seis piezas fáciles|Richard P. Feynman|2|2|-|Las bases de la física, explicadas por el mejor profesor.
-¿Está usted de broma, Sr. Feynman?|Richard P. Feynman|1|3|biografia|Las aventuras de un Nobel curioso y bromista.
-Siete breves lecciones de física|Carlo Rovelli|1|1|-|La física moderna en siete capítulos breves y hermosos.
-El orden del tiempo|Carlo Rovelli|2|2|filosofia|El tiempo no es lo que parece. Quizá ni siquiera existe como creemos.
-La estructura de las revoluciones científicas|Thomas S. Kuhn|4|4|filosofia|La ciencia no avanza en línea recta: da saltos.
-La lógica de la investigación científica|Karl R. Popper|4|7|filosofia|Una teoría es científica si puede demostrarse falsa.
-La doble hélice|James D. Watson|2|2|biografia|La carrera por descubrir la forma del ADN, contada sin modestia.
-El gen: una historia personal|Siddhartha Mukherjee|3|6|historia|De los guisantes de Mendel a editar el genoma humano.
-El emperador de todos los males|Siddhartha Mukherjee|3|6|historia|Una biografía del cáncer y de quienes lo combaten.
-La vida inmortal de Henrietta Lacks|Rebecca Skloot|1|3|derecho|Unas células cambiaron la medicina. Su dueña nunca lo supo.
-Primavera silenciosa|Rachel Carson|3|3|politica-economia|El libro que despertó la conciencia ecológica.
-La sexta extinción|Elizabeth Kolbert|2|3|historia|Las grandes extinciones, y la que estamos provocando.
-La red oculta de la vida|Merlin Sheldrake|2|3|-|Los hongos: ni plantas ni animales, y en todas partes.
-La vida secreta de los árboles|Peter Wohlleben|1|2|-|Un guardabosques cuenta cómo se comunican los árboles.
-El cerebro: nuestra historia|David Eagleman|1|2|psicologia|Cómo tu cerebro construye lo que llamas realidad.
-Incógnito|David Eagleman|2|3|psicologia|Casi todo lo que haces lo decide una parte de ti que no conoces.
-Compórtate|Robert M. Sapolsky|4|8|psicologia|Por qué hacemos lo mejor y lo peor, de las neuronas a la cultura.
-¿Por qué las cebras no tienen úlcera?|Robert M. Sapolsky|3|5|psicologia|Qué le hace el estrés a tu cuerpo.
-Ser mortal|Atul Gawande|1|2|filosofia|Un médico se pregunta cómo acompañar el final de la vida.
-Recuerda que vas a morir. Vive|Paul Kalanithi|1|1|biografia|Un neurocirujano se convierte en paciente y busca sentido.
-El cuerpo humano|Bill Bryson|1|4|-|Un viaje por dentro de ti, lleno de datos sorprendentes.
-La cuchara menguante|Sam Kean|1|3|historia|Historias disparatadas de la tabla periódica.
-Eso no estaba en mi libro de historia de la química|Alejandro Navarro Yáñez|1|2|historia|Anécdotas y descubrimientos de la química poco conocidos.
-El universo elegante|Brian Greene|3|5|-|Supercuerdas y dimensiones ocultas, con ejemplos claros.
-Agujeros negros y tiempo curvo|Kip S. Thorne|4|7|-|El legado de Einstein explicado por uno de sus herederos.
-La realidad no es lo que parece|Carlo Rovelli|3|3|filosofia|De Demócrito a la gravedad cuántica: de qué está hecho el mundo.
-El tercer chimpancé|Jared Diamond|2|4|historia|Qué nos separa del resto de los simios, y qué no.
-Eva|Cat Bohannon|2|5|historia|La evolución humana contada desde el cuerpo de las mujeres.
-Inmune|Philipp Dettmer|1|3|-|El sistema inmunitario, explicado como una gran batalla.
-Diálogo sobre los dos máximos sistemas del mundo|Galileo Galilei|4|6|historia|La obra que enfrentó a Galileo con la Iglesia.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Cosmos|Carl Sagan|1|4|historia|Cosmos|Sagan te hace sentir minúsculo y encima se lo agradeces. Si solo lees un libro de ciencia en tu vida, que sea este.
+El mundo y sus demonios|Carl Sagan|2|4|problemas|The Demon-Haunted World|Un equipo de detección de tonterías en forma de libro. Escrito en los noventa y más necesario cada vez que abres el móvil.
+Un punto azul pálido|Carl Sagan|2|3|filosofia|Pale Blue Dot|La Tierra vista desde lejísimos: un píxel. Cura discusiones de tráfico, egos y crisis de los cuarenta.
+Historia del tiempo|Stephen Hawking|2|3|-|A Brief History of Time|Uno de los libros más comprados y menos terminados del mundo. Son doscientas páginas: esta vez lo acabas.
+El universo en una cáscara de nuez|Stephen Hawking|2|2|-|The Universe in a Nutshell|Como el anterior, pero con dibujos. Hawking se apiadó de nosotros.
+Breves respuestas a las grandes preguntas|Stephen Hawking|1|2|filosofia|Brief Answers to the Big Questions|¿Hay Dios? ¿Podemos viajar en el tiempo? Hawking contesta como quien responde un correo, y suelta algún chiste por el camino.
+El gen egoísta|Richard Dawkins|2|4|filosofia|The Selfish Gene|Eres un vehículo que tus genes usan para hacer más genes. Si te ofende, tranquilo: ellos no se enteran.
+El relojero ciego|Richard Dawkins|3|4|filosofia|The Blind Watchmaker|Cómo algo tan complicado como un ojo pudo salir sin que nadie lo dibujara. Dawkins disfruta explicándolo, y se le nota.
+El origen de las especies|Charles Darwin|4|6|historia|On the Origin of Species|Darwin tardó veinte años en atreverse a publicarlo. Tú solo tienes que atreverte a leerlo, incluida la parte de las palomas.
+El viaje del Beagle|Charles Darwin|3|5|biografia|The Voyage of the Beagle|Un joven sin plan de futuro se sube a un barco y vuelve con la idea más importante de la biología. El año sabático mejor aprovechado de la historia.
+Seis piezas fáciles|Richard P. Feynman|2|2|-|Six Easy Pieces|Lo de «fáciles» lo decidió Feynman, que tenía un Nobel. Aun así, nadie explica la física con más ganas.
+¿Está usted de broma, Sr. Feynman?|Richard P. Feynman|1|3|biografia|Surely You're Joking, Mr. Feynman!|Un Nobel que abría cajas fuertes y tocaba los bongos. La prueba de que la curiosidad es más divertida que la disciplina.
+Siete breves lecciones de física|Carlo Rovelli|1|1|-|Seven Brief Lessons on Physics|Toda la física moderna en menos páginas que las instrucciones de una lavadora. Y se entiende bastante mejor.
+El orden del tiempo|Carlo Rovelli|2|2|filosofia|The Order of Time|Un físico te explica que el tiempo no es como crees. Excusa excelente para llegar tarde, siempre que la sepas defender.
+La estructura de las revoluciones científicas|Thomas S. Kuhn|4|4|filosofia|The Structure of Scientific Revolutions|Kuhn puso de moda la palabra «paradigma» y desde entonces no hay reunión a salvo. Aquí significa algo.
+La lógica de la investigación científica|Karl R. Popper|4|7|filosofia|The Logic of Scientific Discovery|Popper: si no hay forma de demostrar que es falso, no es ciencia. Pruébalo con tu horóscopo.
+La doble hélice|James D. Watson|2|2|biografia|The Double Helix|Watson cuenta cómo descubrió la forma del ADN y queda regular sin proponérselo. Ciencia con cotilleos, prisas y malas artes.
+El gen: una historia personal|Siddhartha Mukherjee|3|6|historia|The Gene: An Intimate History|La historia de lo que heredas, contada por un médico que escribe como un novelista. Por fin puedes culpar a tus abuelos con rigor.
+El emperador de todos los males|Siddhartha Mukherjee|3|6|historia|The Emperor of All Maladies|Una biografía del cáncer. No tiene gracia y no la busca, pero te deja admirando a la gente que lleva siglos plantándole cara.
+La vida inmortal de Henrietta Lacks|Rebecca Skloot|1|3|derecho|The Immortal Life of Henrietta Lacks|Las células de una mujer cambiaron la medicina y nadie le pidió permiso. Ciencia y justicia en una historia que no se olvida.
+Primavera silenciosa|Rachel Carson|3|3|politica|Silent Spring|Una bióloga se enfrentó a la industria de los pesticidas armada con datos y buena prosa. Ganó más de lo que nadie esperaba.
+La sexta extinción|Elizabeth Kolbert|2|3|historia|The Sixth Extinction|Ha habido cinco grandes extinciones y la sexta la llevamos nosotros. Es para reír por no llorar, aunque algo llorarás.
+La red oculta de la vida|Merlin Sheldrake|2|3|-|Entangled Life|Hongos que conectan bosques, controlan hormigas y hacen pan. No volverás a mirar un champiñón por encima del hombro.
+La vida secreta de los árboles|Peter Wohlleben|1|2|-|The Hidden Life of Trees|Un guarda forestal te presenta a los árboles como si fueran vecinos. Se pasa de cariñoso, dicen los botánicos, pero volverás a pasear.
+El cerebro: nuestra historia|David Eagleman|1|2|psicologia|The Brain: The Story of You|Kilo y medio de gelatina leyendo sobre kilo y medio de gelatina. Eagleman consigue que el asunto no te dé grima.
+Incógnito|David Eagleman|2|3|psicologia|Incognito|Casi todo lo que haces lo decide una parte de ti que no te consulta. Al menos ya tienes a quién echarle la culpa.
+Compórtate|Robert M. Sapolsky|4|8|psicologia|Behave|¿Por qué hiciste eso? Sapolsky retrocede desde un segundo antes hasta millones de años. Es enorme, y es buenísimo.
+¿Por qué las cebras no tienen úlcera?|Robert M. Sapolsky|3|5|psicologia|Why Zebras Don't Get Ulcers|La cebra se estresa cuando viene el león; tú, por un correo del viernes. Aquí tienes la explicación y algún remedio.
+Ser mortal|Atul Gawande|1|2|filosofia-practica|Being Mortal|Un cirujano se pregunta qué importa al final de la vida. Nadie quiere leerlo y todo el mundo lo recomienda después.
+Recuerda que vas a morir. Vive|Paul Kalanithi|1|1|filosofia-practica|When Breath Becomes Air|Un neurocirujano pasa de médico a paciente. Aquí no hago bromas: ten pañuelos y léelo.
+El cuerpo humano|Bill Bryson|1|4|-|The Body: A Guide for Occupants|Llevas toda la vida viviendo ahí dentro y no sabes ni dónde está el bazo. Bryson te enseña la casa.
+La cuchara menguante|Sam Kean|1|3|historia|The Disappearing Spoon|La tabla periódica contada como un programa de cotilleo. Hay cucharas que se derriten en el té, venenos y mucho ego.
+Eso no estaba en mi libro de historia de la química|Alejandro Navarro Yáñez|1|2|historia|-|La química no era aburrida: era tu libro de texto. Aquí sale la parte con envenenamientos.
+El universo elegante|Brian Greene|3|5|-|The Elegant Universe|La teoría de cuerdas explicada a gente sin doctorado. Al acabar no la dominarás, pero sabrás exactamente qué es lo que no entiendes.
+Agujeros negros y tiempo curvo|Kip S. Thorne|4|7|-|Black Holes and Time Warps|El físico que asesoró «Interstellar» lo explica en serio. Mucho más largo que la película, y sin música de Zimmer.
+La realidad no es lo que parece|Carlo Rovelli|3|3|filosofia|Reality Is Not What It Seems|Rovelli va de los griegos a la gravedad cuántica como quien da un paseo. Vuelves con la realidad algo desmontada.
+El tercer chimpancé|Jared Diamond|2|4|historia|The Third Chimpanzee|Compartimos casi todo el ADN con los chimpancés. Diamond investiga ese pequeño resto que inventó la ópera y las hipotecas.
+Eva|Cat Bohannon|2|5|historia|Eve|La evolución contada desde el cuerpo femenino, que la ciencia se había saltado durante un rato largo. Ya era hora.
+Inmune|Philipp Dettmer|1|3|-|Immune|Tu cuerpo libra una guerra mundial cada semana y tú pensando que era un catarro. Con dibujos espectaculares.
+Diálogo sobre los dos máximos sistemas del mundo|Galileo Galilei|4|6|historia|Dialogue Concerning the Two Chief World Systems|Galileo puso los argumentos del Papa en boca de un personaje llamado Simplicio. Le salió caro, y a nosotros nos quedó un libro estupendo.
+Una breve historia de casi todo|Bill Bryson|1|4|historia|A Short History of Nearly Everything|Bryson no sabía nada de ciencia y fue preguntando hasta entenderla. El único libro que te hará reír con la formación de la Tierra.
+El río del Edén|Richard Dawkins|2|2|filosofia|River Out of Eden|La evolución como un río de información que atraviesa el tiempo. El Dawkins más corto y más lírico: no se lo digas a él.
+Física para futuros presidentes|Richard A. Muller|1|4|politica|Physics for Future Presidents|Energía, terrorismo y clima, sin fórmulas y para quien manda. Ojalá fuera obligatorio en el trámite.
+Astrofísica para gente con prisas|Neil deGrasse Tyson|1|1|-|Astrophysics for People in a Hurry|El universo entero en lo que tardas en un par de viajes en tren. Él sí ha entendido tu agenda.
+Lab Girl|Hope Jahren|1|3|biografia|=|Una botánica cuenta su vida, su laboratorio y su mejor amigo, por orden de caos. Te hace querer plantar un árbol y pedir una beca.
+The Making of the Atomic Bomb|Richard Rhodes|4|12|historia|=|Los mejores cerebros del mundo construyen lo peor que se ha construido. Enorme y perfecto, con una tensión que ya sabes cómo acaba.
+Chaos|James Gleick|3|5|matematicas|=|Lo de la mariposa y el huracán, bien explicado. Una ciencia entera sobre por qué falla el pronóstico de tu boda.
+The Information|James Gleick|3|6|tecnologia|=|De los tambores africanos a los bits. Una historia de la información que, irónicamente, cuesta resumir.
+The Vital Question|Nick Lane|4|5|filosofia|=|¿Por qué la vida es como es? Un bioquímico apuesta por la energía y por unas chimeneas en el fondo del mar. Exigente y apasionante.
+An Immense World|Ed Yong|1|4|-|=|Cómo perciben el mundo los animales. Tu perro no huele la farola: está leyendo el periódico.
+I Contain Multitudes|Ed Yong|2|4|-|=|Llevas dentro billones de microbios, y algunos trabajan más que tú. Nunca vuelves a comer solo.
+Seven and a Half Lessons About the Brain|Lisa Feldman Barrett|1|1|psicologia|=|Tu cerebro no está para pensar, sino para llevar las cuentas del cuerpo. Un contable, vaya. Se lee en una tarde.
+Your Inner Fish|Neil Shubin|1|3|historia|=|Tus manos fueron aletas y tu hipo viene de los renacuajos. Un árbol genealógico con mucha escama.
+The Demon in the Freezer|Richard Preston|1|3|historia|=|La viruela se erradicó, pero alguien guarda una muestra en el congelador. Miedo de verdad, con bata blanca.
+Stiff|Mary Roach|1|3|-|=|La vida, muy activa, de los cadáveres donados a la ciencia. No sé cómo Roach consigue que te rías con respeto, pero lo consigue.

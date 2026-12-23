@@ -1,0 +1,44 @@
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Principios|Ray Dalio|2|5|desarrollo-personal|Principles|Un multimillonario convierte sus errores en un manual de reglas. Tú tienes errores de sobra: ya solo te falta el manual.
+De cero a uno|Peter Thiel|1|2|tecnologia|Zero to One|Thiel dice que competir es de perdedores y que busques un secreto. Provocador y corto, dos cualidades que escasean en los libros de empresa.
+El método Lean Startup|Eric Ries|2|3|tecnologia|The Lean Startup|Prueba tu idea antes de arruinarte con ella. Habría ahorrado muchas aplicaciones de citas para mascotas.
+Empresas que sobresalen|Jim Collins|2|3|estadistica|Good to Great|Por qué unas empresas dan el salto y otras no. Alguna de sus elegidas se estrelló después, y esa es otra lección gratis.
+La estrategia del océano azul|W. Chan Kim y Renée Mauborgne|2|3|-|Blue Ocean Strategy|Si todos pelean en el mismo charco, cámbiate de charco. Lo dice con más gráficos y mucho mejor.
+Empieza con el porqué|Simon Sinek|1|2|desarrollo-personal|Start with Why|La gente no compra lo que haces, sino por qué lo haces. Lo leerás en una tarde y lo oirás citar toda la vida.
+Los líderes comen al final|Simon Sinek|1|3|psicologia|Leaders Eat Last|Para jefes que se sirven los primeros en la cena de empresa. Déjalo encima de la mesa adecuada, como quien no quiere la cosa.
+La semana laboral de 4 horas|Timothy Ferriss|1|3|desarrollo-personal|The 4-Hour Workweek|Nadie trabaja cuatro horas, y el autor tampoco. Pero te hace la pregunta buena: qué parte de tu trabajo no sirve para nada.
+Nunca comas solo|Keith Ferrazzi|1|2|desarrollo-personal|Never Eat Alone|Hacer contactos sin parecer un buitre en una convención. Tiene su mérito, porque la línea es finísima.
+Rompe la barrera del no|Chris Voss|1|2|psicologia|Never Split the Difference|Un negociador de secuestros del FBI te enseña a pedir un aumento. Tu jefe será difícil, pero al menos no lleva rehenes.
+Obtenga el sí|Roger Fisher y William Ury|2|2|problemas|Getting to Yes|Negociar sin que nadie salga con ganas de venganza. Lleva décadas siendo el manual, y también sirve para decidir quién friega.
+La vaca púrpura|Seth Godin|1|1|-|Purple Cow|Ves una vaca y la olvidas; ves una vaca púrpura y haces una foto. Ya sabes de marketing más que ayer.
+La meta|Eliyahu M. Goldratt|2|3|problemas|The Goal|Una novela sobre una fábrica con cuellos de botella. Parece imposible que enganche, y te lo terminas.
+El dilema de los innovadores|Clayton M. Christensen|3|3|tecnologia|The Innovator's Dilemma|Las grandes empresas fracasan por hacer las cosas bien. Consuela mucho a quienes las hacemos regular.
+Dirección de marketing|Philip Kotler y Kevin Lane Keller|4|10|-|Marketing Management|El tocho con el que ha sufrido todo estudiante de empresa. Aquí por justicia: lo que sale en LinkedIn ya venía en el capítulo tres.
+Estrategia competitiva|Michael E. Porter|4|5|economia|Competitive Strategy|De aquí salen las cinco fuerzas que verás en cada presentación del mundo. Ve al original y sorprende a tu consultor.
+El ejecutivo eficaz|Peter F. Drucker|2|2|desarrollo-personal|The Effective Executive|Drucker explica en pocas páginas que estar ocupado no es ser útil. Reenvíalo con cuidado.
+Reinicia|Jason Fried y David Heinemeier Hansson|1|1|desarrollo-personal|Rework|Capítulos de dos páginas contra las reuniones de dos horas. Predica con el ejemplo, que no es tan habitual.
+Generación de modelos de negocio|Alexander Osterwalder y Yves Pigneur|1|2|problemas|Business Model Generation|Tu negocio entero en una hoja con nueve casillas. Si no cabe, el problema no es la hoja.
+Traction|Gino Wickman|2|3|-|=|Para empresas en las que hay muchas ideas geniales y nadie sabe quién hace qué. O sea, para empresas.
+The Hard Thing About Hard Things|Ben Horowitz|2|3|biografia|=|Los libros de empresa cuentan lo fácil; Horowitz cuenta cómo despedir a un amigo. Con citas de rap.
+High Output Management|Andrew S. Grove|2|3|problemas|=|Grove explica cómo dirigir un equipo usando un puesto de desayunos. Nunca un huevo pasado por agua enseñó tanto.
+Measure What Matters|John Doerr|2|3|estadistica|=|Objetivos claros y números que los vigilen. Úsalo con moderación: hay quien le ha puesto indicadores a su matrimonio.
+Built to Last|Jim Collins y Jerry I. Porras|2|4|historia|=|Qué tienen las empresas que duran. Algunas ya no duran, pero la pregunta sigue siendo buenísima.
+Crossing the Chasm|Geoffrey A. Moore|2|3|tecnologia|=|Entre los frikis que compran primero y la gente normal hay un precipicio. Muchos productos siguen ahí abajo.
+Playing to Win|A. G. Lafley y Roger L. Martin|2|3|-|=|Estrategia es elegir, y elegir es decir que no. Por eso casi nadie tiene una.
+Good Strategy Bad Strategy|Richard Rumelt|2|4|problemas|=|Rumelt desmonta esos planes que solo dicen «ser líderes». Tu empresa tiene uno: míralo ahora con otros ojos.
+The Personal MBA|Josh Kaufman|1|4|-|=|Un máster de empresa por el precio de un libro. Te pierdes las fiestas, pero también la deuda.
+$100M Offers|Alex Hormozi|1|1|-|=|Cómo hacer una oferta tan buena que decir que no dé vergüenza. Habla en mayúsculas incluso cuando escribe en minúsculas.
+This Is Marketing|Seth Godin|1|2|psicologia|=|Marketing sin acosar a nadie. Un concepto que tu bandeja de entrada agradecería.
+Posicionamiento: la batalla por su mente|Al Ries y Jack Trout|2|2|psicologia|Positioning: The Battle for Your Mind|En tu cabeza caben dos marcas de cada cosa. Este libro va de cómo colarse, y lleva décadas dentro de la mía.
+Las 22 leyes inmutables del marketing|Al Ries y Jack Trout|1|1|-|The 22 Immutable Laws of Marketing|Veintidós leyes que las marcas se saltan cada año con resultados previsibles. Corto, rotundo y muy citable.
+Confesiones de un publicitario|David Ogilvy|1|2|biografia|Confessions of an Advertising Man|Ogilvy vendía de todo con frases impecables, empezando por sí mismo. «Mad Men», pero con consejos útiles.
+¡Crear o morir!|Andrés Oppenheimer|1|3|tecnologia|-|¿Por qué no sale un Steve Jobs de cada barrio? Oppenheimer se va de viaje a preguntarlo. El título no deja mucha elección.
+El libro negro del emprendedor|Fernando Trías de Bes|1|2|-|-|Todos cuentan cómo triunfar; este cuenta por qué se fracasa. Bastante más útil, y mucho más frecuente.
+La buena suerte|Álex Rovira y Fernando Trías de Bes|1|1|desarrollo-personal|Good Luck|Un cuento de caballeros y tréboles para decirte que la suerte se prepara. Se lee en un trayecto de tren con retraso normal.
+¿Quién se ha llevado mi queso?|Spencer Johnson|1|1|desarrollo-personal|Who Moved My Cheese?|Dos ratones y dos hombrecillos ante la falta de queso. Al Stilton de esta web le ha tocado la fibra.
+Creatividad, S. A.|Ed Catmull|1|3|arte|Creativity, Inc.|Cómo Pixar hace películas maravillosas a base de reconocer que al principio son horribles. Consuela a cualquiera con un proyecto a medias.
+Radical Candor|Kim Scott|1|3|psicologia|=|Cómo decir las cosas claras sin ser un borde ni un felpudo. Hay jefes que llevan años esperándolo sin saberlo.
+The Five Dysfunctions of a Team|Patrick Lencioni|1|1|psicologia|=|Una fábula sobre un equipo que no se aguanta. Reconocerás a todos los personajes, incluido tú.
+Turn the Ship Around!|L. David Marquet|1|2|-|=|Un capitán de submarino deja de dar órdenes y todo mejora. Prueba a imaginarlo en tu oficina.
+The Everything Store|Brad Stone|1|3|biografia|=|Cómo una librería por internet acabó vendiéndote hasta el papel higiénico. Probablemente ya sabes dónde vas a comprarlo.
+The Mom Test|Rob Fitzpatrick|1|1|problemas|=|Tu madre dirá que tu idea es genial. Aprende a preguntar de forma que ni ella pueda mentirte.

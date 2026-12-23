@@ -3,51 +3,93 @@ import type { CategoriaId } from "@/lib/tipos";
 // ─── Las preguntas del formulario ─────────────────────────────────────────────
 // Para cambiar un texto o una opción, basta con tocar este archivo.
 
-export const TEMAS: { id: CategoriaId; nombre: string }[] = [
-  { id: "historia", nombre: "Historia" },
-  { id: "filosofia", nombre: "Filosofía" },
-  { id: "psicologia", nombre: "Psicología y hábitos" },
-  { id: "politica-economia", nombre: "Política y economía" },
-  { id: "finanzas", nombre: "Dinero y negocios" },
-  { id: "ciencia", nombre: "Ciencia" },
-  { id: "tecnologia", nombre: "Tecnología" },
-  { id: "matematicas", nombre: "Matemáticas" },
-  { id: "arte", nombre: "Arte" },
-  { id: "derecho", nombre: "Derecho y justicia" },
-  { id: "biografia", nombre: "Vidas reales" },
-  { id: "literatura", nombre: "Literatura" },
-  { id: "misterio", nombre: "Misterio y suspense" },
-  { id: "ciencia-ficcion", nombre: "Ciencia ficción y fantasía" },
+type Tema = { id: CategoriaId; nombre: string };
+
+/** Los temas, agrupados como se ven en el formulario. */
+export const GRUPOS: { nombre: string; temas: Tema[] }[] = [
+  {
+    nombre: "El dinero, en serio",
+    temas: [
+      { id: "dinero", nombre: "Educación financiera" },
+      { id: "finanzas", nombre: "Finanzas técnicas" },
+      { id: "economia", nombre: "Economía" },
+      { id: "negocios", nombre: "Negocios" },
+    ],
+  },
+  {
+    nombre: "Pensar mejor",
+    temas: [
+      { id: "problemas", nombre: "Resolver problemas" },
+      { id: "matematicas", nombre: "Matemáticas" },
+      { id: "estadistica", nombre: "Estadística y datos" },
+      { id: "filosofia", nombre: "Filosofía" },
+    ],
+  },
+  {
+    nombre: "Vivir mejor",
+    temas: [
+      { id: "filosofia-practica", nombre: "Filosofía práctica" },
+      { id: "desarrollo-personal", nombre: "Hábitos y desarrollo personal" },
+      { id: "psicologia", nombre: "Psicología" },
+      { id: "biografia", nombre: "Vidas reales" },
+    ],
+  },
+  {
+    nombre: "Entender el mundo",
+    temas: [
+      { id: "historia", nombre: "Historia" },
+      { id: "politica", nombre: "Política" },
+      { id: "derecho", nombre: "Derecho y justicia" },
+      { id: "ciencia", nombre: "Ciencia" },
+      { id: "tecnologia", nombre: "Tecnología" },
+      { id: "arte", nombre: "Arte" },
+    ],
+  },
+  {
+    nombre: "Perderse en una historia",
+    temas: [
+      { id: "literatura", nombre: "Literatura" },
+      { id: "misterio", nombre: "Misterio y suspense" },
+      { id: "ciencia-ficcion", nombre: "Ciencia ficción y fantasía" },
+    ],
+  },
 ];
+export const TEMAS = GRUPOS.flatMap((g) => g.temas);
 
 export const MAX_TEMAS = 3;
 /** Temas que ya son novela: si solo se eligen estos, sobra preguntar «¿novela o no ficción?». */
 export const DE_FICCION: CategoriaId[] = ["literatura", "misterio", "ciencia-ficcion"];
 
-export const NIVELES = [
-  { id: "nada", nombre: "Casi nada", nota: "Quiero engancharme de una vez" },
-  { id: "algo", nombre: "Algún libro al año", nota: "Leo, pero poco" },
-  { id: "bastante", nombre: "Leo a menudo", nota: "Un libro al mes, más o menos" },
-  { id: "mucho", nombre: "Leo de todo", nota: "Dame libros que me exijan" },
+export const TIPOS = [
+  { id: "ensayo", nombre: "Directo al grano", nota: "No ficción: ideas, hechos y explicaciones" },
+  { id: "novela", nombre: "Con una buena historia", nota: "Novelas: aprendes sin darte cuenta" },
+  { id: "mezcla", nombre: "Un poco de todo", nota: "Hoy una idea, mañana un asesinato" },
 ] as const;
 
-export const TIPOS = [
-  { id: "ensayo", nombre: "No ficción", nota: "Ideas, hechos y explicaciones" },
-  { id: "novela", nombre: "Novelas", nota: "Aprender a través de historias" },
-  { id: "mezcla", nombre: "Un poco de cada", nota: "Que se alternen" },
+export const NIVELES = [
+  { id: "nada", nombre: "Lo último fue una etiqueta de champú", nota: "Empezamos suave y enganchando" },
+  { id: "algo", nombre: "Cae alguno al año", nota: "Normalmente en agosto y con arena" },
+  { id: "bastante", nombre: "Leo a menudo", nota: "Uno al mes, y ya tengo confianza" },
+  { id: "mucho", nombre: "Tengo un problema con los libros", nota: "Dame los difíciles, aguanto" },
 ] as const;
 
 export const TIEMPOS = [
-  { id: "poco", nombre: "Muy poco", nota: "Libros que se lean en una o dos semanas" },
-  { id: "normal", nombre: "El normal", nota: "Alguno largo, si merece la pena" },
-  { id: "mucho", nombre: "El que haga falta", nota: "No me asustan los libros gordos" },
+  { id: "poco", nombre: "Lo que dura un café", nota: "Libros de una o dos semanas" },
+  { id: "normal", nombre: "Un rato casi todos los días", nota: "Alguno largo, si se lo gana" },
+  { id: "mucho", nombre: "El que haga falta", nota: "Mil páginas no me asustan" },
+] as const;
+
+export const IDIOMAS = [
+  { id: "es", nombre: "En español", nota: "Que para pensar ya tengo bastante" },
+  { id: "ambos", nombre: "En español y en inglés", nota: "Te abre la puerta a los que no se traducen" },
+  { id: "en", nombre: "Solo en inglés", nota: "Two birds, one stone" },
 ] as const;
 
 export const TAMANOS = [
-  { id: "5", nombre: "5 libros", nota: "Para empezar" },
-  { id: "10", nombre: "10 libros", nota: "Un buen recorrido" },
-  { id: "20", nombre: "20 libros", nota: "Un año de lecturas" },
-  { id: "52", nombre: "52 libros", nota: "Uno por semana, todo el año" },
+  { id: "5", nombre: "5 libros", nota: "Una primera cita" },
+  { id: "10", nombre: "10 libros", nota: "La cosa va en serio" },
+  { id: "20", nombre: "20 libros", nota: "Dentro de un año no te reconocen" },
+  { id: "52", nombre: "52 libros", nota: "Uno por semana. Avisa a tu familia" },
 ] as const;
 
 export type Respuestas = {
@@ -55,6 +97,7 @@ export type Respuestas = {
   nivel: (typeof NIVELES)[number]["id"];
   tipo: (typeof TIPOS)[number]["id"];
   tiempo: (typeof TIEMPOS)[number]["id"];
+  idioma: (typeof IDIOMAS)[number]["id"];
   cuantos: number;
 };
 
@@ -67,12 +110,13 @@ export function leerRespuestas(p: Parametros): Respuestas | null {
   const nivel = una(NIVELES, p.nivel);
   const tipo = una(TIPOS, p.tipo);
   const tiempo = una(TIEMPOS, p.tiempo);
+  const idioma = una(IDIOMAS, p.idioma);
   const cuantos = una(TAMANOS, p.n);
-  return temas.length && nivel && tipo && tiempo && cuantos ? { temas, nivel, tipo, tiempo, cuantos: Number(cuantos) } : null;
+  return temas.length && nivel && tipo && tiempo && idioma && cuantos ? { temas, nivel, tipo, tiempo, idioma, cuantos: Number(cuantos) } : null;
 }
 
 export const comoParametros = (r: Respuestas) =>
-  new URLSearchParams({ temas: r.temas.join(","), nivel: r.nivel, tipo: r.tipo, tiempo: r.tiempo, n: String(r.cuantos) });
+  new URLSearchParams({ temas: r.temas.join(","), nivel: r.nivel, tipo: r.tipo, tiempo: r.tiempo, idioma: r.idioma, n: String(r.cuantos) });
 
 /** Título de la lista: «Filosofía, historia y ciencia». */
 export function tituloDe({ temas }: Pick<Respuestas, "temas">): string {

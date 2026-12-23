@@ -1,42 +1,49 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-Padre rico, padre pobre|Robert T. Kiyosaki|1|2|-|Dos maneras opuestas de entender el dinero.
-El hombre más rico de Babilonia|George S. Clason|1|1|-|Parábolas antiguas sobre ahorrar, invertir y no endeudarse.
-Piense y hágase rico|Napoleon Hill|1|2|psicologia|Un clásico de la motivación sobre la ambición y la constancia.
-El millonario de al lado|Thomas J. Stanley y William D. Danko|1|2|-|Cómo viven de verdad quienes acumulan patrimonio: con discreción.
-Un paso por delante de Wall Street|Peter Lynch|2|3|-|Un gestor legendario explica cómo elegir empresas que entiendes.
-Un paseo aleatorio por Wall Street|Burton G. Malkiel|3|4|matematicas|Por qué es tan difícil ganarle al mercado y qué hacer entonces.
-El pequeño libro para invertir con sentido común|John C. Bogle|1|2|-|La defensa de los fondos indexados por quien los popularizó.
-Acciones ordinarias y beneficios extraordinarios|Philip A. Fisher|3|3|-|En qué fijarse para encontrar empresas excelentes.
-Security Analysis|Benjamin Graham y David Dodd|4|10|matematicas|El manual clásico para analizar inversiones, denso y completo.
-Los ensayos de Warren Buffett|Warren E. Buffett|3|4|-|Sus cartas a los accionistas, ordenadas por temas.
-El cuadrante del flujo del dinero|Robert T. Kiyosaki|1|2|-|Empleado, autónomo, dueño o inversor: desde dónde ganas dinero.
-Invirtiendo a largo plazo|Francisco García Paramés|2|3|biografia|Un gestor español cuenta su método y su recorrido.
-Independízate de papá Estado|Carlos Galán|1|2|-|Finanzas personales en español para construir tu propio colchón.
-Antifrágil|Nassim Nicholas Taleb|3|5|filosofia|Hay cosas que mejoran con el desorden. Cómo ser una de ellas.
-¿Existe la suerte?|Nassim Nicholas Taleb|3|3|matematicas|Confundimos la suerte con el talento más de lo que creemos.
-Jugarse la piel|Nassim Nicholas Taleb|3|3|filosofia|No te fíes de quien aconseja sin arriesgar nada.
-Principios|Ray Dalio|2|5|psicologia|Las reglas de vida y trabajo de un gran inversor.
-De cero a uno|Peter Thiel|1|2|tecnologia|Crear algo nuevo vale más que copiar lo que ya existe.
-El método Lean Startup|Eric Ries|2|3|tecnologia|Probar pronto, medir y corregir antes de gastar de más.
-Empresas que sobresalen|Jim Collins|2|3|-|Qué separa a las buenas empresas de las extraordinarias.
-La estrategia del océano azul|W. Chan Kim y Renée Mauborgne|2|3|-|En vez de pelear en un mercado saturado, crea uno nuevo.
-Empieza con el porqué|Simon Sinek|1|2|psicologia|La gente no compra lo que haces, sino por qué lo haces.
-Los líderes comen al final|Simon Sinek|1|3|psicologia|Cómo se construyen equipos en los que la gente confía.
-La semana laboral de 4 horas|Timothy Ferriss|1|3|-|Trabajar menos, automatizar y vivir ahora.
-Nunca comas solo|Keith Ferrazzi|1|2|psicologia|Las relaciones como algo que se cuida, no que se usa.
-Rompe la barrera del no|Chris Voss|1|2|psicologia|Un exnegociador del FBI enseña a negociar escuchando.
-Obtenga el sí|Roger Fisher y William Ury|2|2|derecho|El método clásico para negociar sin ceder ni romper.
-La vaca púrpura|Seth Godin|1|1|-|Si no eres extraordinario, eres invisible.
-La meta|Eliyahu M. Goldratt|2|3|-|Una novela sobre una fábrica al borde del cierre que enseña a gestionar.
-El dilema de los innovadores|Clayton M. Christensen|3|3|tecnologia|Por qué empresas excelentes caen ante competidores pequeños.
-Dirección de marketing|Philip Kotler y Kevin Lane Keller|4|10|-|El manual de marketing con el que estudia medio mundo.
-Estrategia competitiva|Michael E. Porter|4|5|-|Las cinco fuerzas que deciden si un negocio es rentable.
-El ejecutivo eficaz|Peter F. Drucker|2|2|-|Cómo dedicar el tiempo a lo que de verdad cuenta.
-Reinicia|Jason Fried y David Heinemeier Hansson|1|1|tecnologia|Montar una empresa sin reuniones, sin humo y sin excusas.
-La gran apuesta|Michael Lewis|2|3|historia|Los pocos que vieron venir la crisis de 2008 y apostaron por ella.
-El póquer del mentiroso|Michael Lewis|2|3|biografia|El Wall Street salvaje de los ochenta, contado desde dentro.
-Moneyball|Michael Lewis|2|3|matematicas|Un equipo de béisbol pobre gana usando datos.
-Memorias de un operador de bolsa|Edwin Lefèvre|2|3|biografia|La vida de un especulador y las lecciones que le costaron fortunas.
-El ascenso del dinero|Niall Ferguson|2|3|historia|La historia del mundo a través de sus finanzas.
-Dinero: domina el juego|Tony Robbins|2|5|psicologia|Entrevistas a grandes inversores convertidas en un plan por pasos.
-Manías, pánicos y cracs|Charles P. Kindleberger|4|4|historia|Anatomía de las burbujas financieras a lo largo de los siglos.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Un paseo aleatorio por Wall Street|Burton G. Malkiel|3|4|estadistica|A Random Walk Down Wall Street|Según Malkiel, un mono con dardos podría competir con muchos expertos. Lo cuenta con una seriedad admirable y con todos los datos.
+Acciones ordinarias y beneficios extraordinarios|Philip A. Fisher|3|3|negocios|Common Stocks and Uncommon Profits|Fisher llamaba a proveedores, clientes y rivales antes de comprar una acción. Cotillear, pero con método y rentabilidad.
+Security Analysis|Benjamin Graham y David Dodd|4|10|-|Security Analysis|La biblia de analizar empresas, con el peso y la alegría de una biblia. Aquí empieza lo técnico de verdad: trae café.
+Los ensayos de Warren Buffett|Warren E. Buffett|3|4|negocios|The Essays of Warren Buffett|Las cartas de Buffett ordenadas por tema. Es raro reírse con la gobernanza corporativa, y aquí pasa.
+La gran apuesta|Michael Lewis|2|3|historia|The Big Short|Unos cuantos raros vieron venir la crisis de 2008 y apostaron por el desastre. Aprenderás qué es un derivado sin darte cuenta.
+El póquer del mentiroso|Michael Lewis|2|3|biografia|Liar's Poker|Lewis entró en Wall Street sin saber nada y le pagaron una fortuna. Lo escribió como denuncia, y hubo quien le pidió consejos para entrar.
+Memorias de un operador de bolsa|Edwin Lefèvre|2|3|biografia|Reminiscences of a Stock Operator|Un especulador se hace rico, se arruina y vuelve a empezar varias veces. Tiene un siglo y los errores son los mismos que en tu grupo de criptomonedas.
+El ascenso del dinero|Niall Ferguson|2|3|historia|The Ascent of Money|Ferguson cuenta la historia del dinero, desde las tablillas de barro hasta las hipotecas basura. Vamos, de deber cebada a deber la casa.
+Manías, pánicos y cracs|Charles P. Kindleberger|4|4|historia|Manias, Panics, and Crashes|Cuatro siglos de gente convencida de que esta vez era diferente. No lo era, y aquí está el catálogo.
+Principios de finanzas corporativas|Richard A. Brealey, Stewart C. Myers y Franklin Allen|4|12|-|Principles of Corporate Finance|El manual con el que han aprendido finanzas varias generaciones de corbatas. Tiene hasta chistes, escondidos entre las fórmulas.
+Finanzas corporativas|Stephen A. Ross, Randolph W. Westerfield y Jeffrey F. Jaffe|4|12|-|Corporate Finance|El rival del Brealey en todas las facultades. Elige bando, compra calculadora y despídete de tus tardes.
+Opciones, futuros y otros derivados|John C. Hull|4|12|matematicas|Options, Futures, and Other Derivatives|Para saber de verdad qué es un derivado y no solo decir la palabra con cara de susto. Le llaman «la biblia», y se reza bastante.
+Principios de inversiones|Zvi Bodie, Alex Kane y Alan J. Marcus|4|10|estadistica|Essentials of Investments|Riesgo, rentabilidad y carteras, explicado paso a paso. Después de esto, «diversificar» deja de ser una palabra de sobremesa.
+Análisis técnico de los mercados financieros|John J. Murphy|3|6|-|Technical Analysis of the Financial Markets|Hombros, cabezas y triángulos en los gráficos. Unos lo ven ciencia y otros, posos de café: conoce el argumento antes de elegir.
+Valuation: Measuring and Managing the Value of Companies|Tim Koller, Marc Goedhart y David Wessels|4|10|negocios|=|Cuánto vale una empresa, según los que cobran una fortuna por decirlo. El libro sale mucho más barato que la reunión.
+Investment Valuation|Aswath Damodaran|4|12|-|=|Damodaran valora cualquier cosa que se mueva y luego lo explica gratis en internet. Si buscas técnica de verdad, empieza a sudar aquí.
+The Little Book of Valuation|Aswath Damodaran|3|2|-|=|Damodaran en formato bolsillo, para comprobar si te gusta antes de comprarte el tocho.
+Narrative and Numbers|Aswath Damodaran|3|3|negocios|=|Detrás de cada hoja de cálculo hay un cuento, y viceversa. Reconcilia a los de letras con los de Excel.
+Investment Banking|Joshua Rosenbaum y Joshua Pearl|4|8|negocios|=|Lo que hace un analista a las tres de la mañana, paso a paso. Lee esto y decide si quieres su vida.
+Financial Statement Analysis and Security Valuation|Stephen H. Penman|4|12|-|=|Contabilidad convertida en trabajo de detective. Las cuentas hablan y Penman les aprieta.
+Financial Shenanigans|Howard M. Schilit|3|4|negocios|=|El catálogo de trampas contables más completo que existe. Para inversores desconfiados y, ay, también para inspirados.
+Financial Intelligence|Karen Berman y Joe Knight|2|3|negocios|=|Balance, resultados y caja para gente que asiente en las reuniones sin entender nada. Se acabó asentir.
+The Interpretation of Financial Statements|Benjamin Graham y Spencer B. Meredith|2|1|-|=|Graham te enseña a leer un balance en pocas páginas. Cortísimo y con más utilidad que varios cursos de fin de semana.
+Active Portfolio Management|Richard C. Grinold y Ronald N. Kahn|4|10|estadistica|=|El libro de cabecera de quienes gestionan dinero con ecuaciones. Si te suena romántico, este es tu tramo.
+Expected Returns|Antti Ilmanen|4|10|estadistica|=|¿Qué rentabilidad puedes esperar de verdad de cada activo? Menos de la que te han dicho, pero con seiscientas páginas de pruebas.
+Quantitative Equity Portfolio Management|Ludwig B. Chincarini y Daehwan Kim|4|10|estadistica|=|Construir carteras con modelos, factores y muchísima paciencia. No es para ligar; o depende de con quién.
+Advances in Financial Machine Learning|Marcos López de Prado|4|10|tecnologia|=|Un español explica por qué casi todos los algoritmos de inversión están mal hechos. Muy técnico y muy poco diplomático.
+Algorithmic Trading|Ernest P. Chan|4|5|tecnologia|=|Estrategias que ejecuta una máquina mientras tú duermes. Aprenderás sobre todo por qué la mayoría pierde dinero también dormida.
+Dynamic Hedging|Nassim Nicholas Taleb|4|10|matematicas|=|El Taleb de antes de ser famoso, cuando vivía de cubrir opciones. Igual de peleón, pero con griegas.
+Option Volatility and Pricing|Sheldon Natenberg|4|8|matematicas|=|La volatilidad explicada por alguien que se jugaba el sueldo con ella. Lo regalan en las mesas de opciones al recién llegado, con pésame incluido.
+The Handbook of Fixed Income Securities|Frank J. Fabozzi|4|14|-|=|Todo sobre los bonos, que suena aburrido hasta que recuerdas que mueven más dinero que la bolsa. Pesa como un bono a cien años.
+Fixed Income Securities|Bruce Tuckman y Angel Serrat|4|10|matematicas|=|Duración, convexidad y curvas que no son de carretera. Para cuando ya sabes qué es un bono y quieres sufrir con criterio.
+International Finance|Maurice D. Levi|4|8|economia|=|Qué pasa cuando el dinero cruza fronteras y se cambia de nombre. Bastante más que la comisión del aeropuerto.
+The Most Important Thing|Howard Marks|3|3|filosofia-practica|=|Lo más importante son unas veinte cosas, según Marks. Se lo perdonas porque todas lo son.
+Mastering the Market Cycle|Howard Marks|3|3|economia|=|No sabemos adónde vamos, pero deberíamos saber dónde estamos. Sirve para la bolsa y para los domingos por la tarde.
+Margin of Safety|Seth A. Klarman|3|4|-|=|Está descatalogado y los ejemplares se venden a precio de joya. Que un libro sobre comprar barato cueste eso tiene mucho arte.
+You Can Be a Stock Market Genius|Joel Greenblatt|3|3|-|=|Título de teletienda, contenido de profesional. Los mejores inversores lo leen con la portada tapada.
+The Little Book That Still Beats the Market|Joel Greenblatt|2|1|-|=|Una fórmula de inversión explicada para que la entiendan sus hijos. Los míos imaginarios ya van por el segundo capítulo.
+When Genius Failed|Roger Lowenstein|2|3|historia|=|Dos premios Nobel montan un fondo infalible y casi tumban el sistema. La palabra «infalible» debería cotizar aparte.
+Barbarians at the Gate|Bryan Burrough y John Helyar|2|5|negocios|=|La compra de una empresa de galletas y tabaco convertida en guerra medieval con aviones privados. Codicia con muy buen ritmo.
+Market Wizards|Jack D. Schwager|2|4|psicologia|=|Entrevistas a operadores legendarios. Todos ganan de forma distinta y todos perdieron una barbaridad antes: ahí está la lección.
+Trading in the Zone|Mark Douglas|2|3|psicologia|=|Resulta que el gráfico está bien y el que tiembla eres tú. Psicólogo para operadores, sin diván.
+Flash Boys|Michael Lewis|2|3|tecnologia|=|Gente que gasta millones para ser unos milisegundos más rápida que tú. Y tú aún esperando a que cargue la página.
+Against the Gods|Peter L. Bernstein|2|4|estadistica|=|La historia de cómo aprendimos a medir el riesgo en vez de rezar. Casi todo sale de gente que quería ganar a los dados.
+Capital Ideas|Peter L. Bernstein|3|4|historia|=|Cómo unos académicos despistados acabaron cambiando Wall Street. La venganza de los empollones, con notas a pie de página.
+Adaptive Markets|Andrew W. Lo|3|5|psicologia|=|¿Mercados racionales o manada de monos? Lo contesta que las dos cosas, según el día. Como nosotros.
+Irrational Exuberance|Robert J. Shiller|3|4|psicologia|=|Shiller avisó de dos burbujas y luego le dieron el Nobel. Ser el aguafiestas a veces sale a cuenta.
+Security Analysis and Business Valuation on Wall Street|Jeffrey C. Hooke|4|6|negocios|=|Cómo se valoran empresas en la práctica, con las trampas que no salen en clase. Muy útil y muy poco romántico.

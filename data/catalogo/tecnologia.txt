@@ -1,33 +1,47 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-Los innovadores|Walter Isaacson|2|5|historia|Las personas que inventaron el ordenador e internet, juntas y peleadas.
-El código de la vida|Walter Isaacson|2|5|ciencia|Jennifer Doudna y la herramienta que permite editar genes.
-Vida 3.0|Max Tegmark|2|4|filosofia|Qué puede pasar si creamos algo más listo que nosotros.
-Superinteligencia|Nick Bostrom|4|5|filosofia|Los riesgos de una inteligencia que nos supere.
-Nexus|Yuval Noah Harari|1|4|historia|Las redes de información, de la Edad de Piedra a la IA.
-21 lecciones para el siglo XXI|Yuval Noah Harari|1|3|politica-economia|Trabajo, libertad y verdad en un mundo que cambia muy rápido.
-Superficiales|Nicholas Carr|1|3|psicologia|Qué está haciendo internet con nuestra atención.
-El valor de la atención|Johann Hari|1|3|psicologia|Quién nos robó la concentración y cómo recuperarla.
-Minimalismo digital|Cal Newport|1|2|psicologia|Usar la tecnología a propósito, no por inercia.
-La era del capitalismo de la vigilancia|Shoshana Zuboff|4|8|politica-economia|Tus datos son la materia prima, y tú no lo sabías.
-Diez razones para borrar tus redes sociales de inmediato|Jaron Lanier|1|1|psicologia|Un pionero de internet te pide que te bajes.
-Contra el rebaño digital|Jaron Lanier|3|2|filosofia|Una crítica desde dentro a la cultura de internet.
-El enemigo conoce el sistema|Marta Peirano|1|3|politica-economia|Quién controla la red y qué sabe de ti.
-Máquinas predictivas|Ajay Agrawal, Joshua Gans y Avi Goldfarb|2|3|politica-economia|La inteligencia artificial entendida como predicción barata.
-Superpotencias de la inteligencia artificial|Kai-Fu Lee|2|3|politica-economia|China, Silicon Valley y la carrera por la IA.
-La ola que viene|Mustafa Suleyman|1|3|politica-economia|IA y biología sintética: cómo contener lo que no se puede parar.
-La guerra de los chips|Chris Miller|2|4|historia|La lucha por la pieza más importante del mundo.
-Código limpio|Robert C. Martin|3|5|-|Escribir programas que otros puedan entender.
-El programador pragmático|Andrew Hunt y David Thomas|3|4|-|Consejos que convierten a un programador en un buen profesional.
-Patrones de diseño|Erich Gamma, Richard Helm, Ralph Johnson y John Vlissides|4|6|-|Soluciones probadas a problemas que se repiten en el software.
-Inteligencia artificial: un enfoque moderno|Stuart Russell y Peter Norvig|4|12|matematicas|El manual de IA de medio mundo.
-No me hagas pensar|Steve Krug|1|1|arte|Por qué una buena web no necesita instrucciones.
-Enganchado|Nir Eyal|1|2|psicologia|Cómo se diseñan los productos que no puedes soltar.
-El mítico hombre-mes|Frederick P. Brooks|3|3|finanzas|Añadir gente a un proyecto que va tarde lo retrasa más.
-Hackers|Steven Levy|2|5|historia|Los pioneros que se enamoraron de los ordenadores.
-Vigilancia permanente|Edward Snowden|1|3|politica-economia|El hombre que reveló el espionaje masivo cuenta por qué lo hizo.
-Mala sangre|John Carreyrou|1|3|derecho|El ascenso y la caída de la mayor estafa de Silicon Valley.
-La singularidad está cerca|Ray Kurzweil|3|6|filosofia|Cuando los humanos trascendamos la biología, según un optimista.
-Homo ludens|Johan Huizinga|4|3|filosofia|El juego como origen de la cultura.
-Comprender los medios de comunicación|Marshall McLuhan|4|5|filosofia|El medio es el mensaje: cómo la tecnología nos cambia.
-Tecnópolis|Neil Postman|3|3|politica-economia|Qué pasa cuando la cultura se rinde a la tecnología.
-Divertirse hasta morir|Neil Postman|2|2|politica-economia|Cuando todo se convierte en espectáculo, también la verdad.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Hola mundo|Hannah Fry|1|2|estadistica|Hello World|Cuándo fiarse de un algoritmo y cuándo hacer caso a tu instinto. Fry lo cuenta con anécdotas tan buenas que se las robarás.
+Los innovadores|Walter Isaacson|2|5|historia|The Innovators|Internet no lo inventó un genio en un garaje, sino mucha gente discutiendo. Isaacson les pone nombre, por fin.
+El código de la vida|Walter Isaacson|2|5|ciencia|The Code Breaker|Cómo aprendimos a editar genes, y la carrera poco elegante por llegar primeros. Tiene premio Nobel y puñaladas educadas.
+Vida 3.0|Max Tegmark|2|4|filosofia|Life 3.0|Tegmark repasa los futuros posibles con inteligencia artificial. En algunos salimos bien.
+Superinteligencia|Nick Bostrom|4|5|filosofia|Superintelligence|Un filósofo piensa muy despacio en qué pasa si creamos algo más listo que nosotros. Lo del clip te quitará el sueño.
+Nexus|Yuval Noah Harari|1|4|historia|Nexus|De las tablillas de barro a la inteligencia artificial, siguiendo quién controla la información. Spoiler: cada vez es más difícil decirlo.
+21 lecciones para el siglo XXI|Yuval Noah Harari|1|3|politica|21 Lessons for the 21st Century|Veintiuna preguntas para el siglo en el que te ha tocado vivir. Son lecciones, pero nadie te pone nota.
+Superficiales|Nicholas Carr|1|3|psicologia|The Shallows|Carr notó que ya no podía leer un libro entero y escribió uno para explicarlo. Si llegas al final, le habrás ganado.
+El valor de la atención|Johann Hari|1|3|psicologia|Stolen Focus|No es que seas vago: hay equipos enteros trabajando para distraerte. Un alivio, y también un poco de rabia.
+Minimalismo digital|Cal Newport|1|2|desarrollo-personal|Digital Minimalism|Dieta para el móvil. Como todas las dietas, empieza el lunes.
+La era del capitalismo de la vigilancia|Shoshana Zuboff|4|8|politica|The Age of Surveillance Capitalism|La gran explicación de por qué lo gratis nunca lo era. Es larguísima; ellos tardaron menos en leerte a ti.
+Diez razones para borrar tus redes sociales de inmediato|Jaron Lanier|1|1|psicologia|Ten Arguments for Deleting Your Social Media Accounts Right Now|Lo dice alguien que lleva toda la vida dentro de Silicon Valley. Diez razones, y a la tercera ya estás incómodo.
+Contra el rebaño digital|Jaron Lanier|3|2|filosofia|You Are Not a Gadget|Lanier avisó pronto de que internet podía volvernos más planos. No se le hizo mucho caso; había que actualizar el estado.
+El enemigo conoce el sistema|Marta Peirano|1|3|politica|-|Cómo funciona la red por debajo y quién manda en ella, contado por una periodista sin pelos en la lengua. Taparás la cámara del portátil.
+Máquinas predictivas|Ajay Agrawal, Joshua Gans y Avi Goldfarb|2|3|economia|Prediction Machines|Tres economistas explican la IA sin robots ni apocalipsis: predecir se ha vuelto barato. De pronto encaja todo.
+Superpotencias de la inteligencia artificial|Kai-Fu Lee|2|3|economia|AI Superpowers|China contra Silicon Valley, contado por alguien que ha trabajado en los dos lados. Mejor que un partido, y con más dinero.
+La ola que viene|Mustafa Suleyman|1|3|politica|The Coming Wave|Uno de los que hacen la ola te avisa de la ola. Agradeces el detalle y te agarras a algo.
+La guerra de los chips|Chris Miller|2|4|historia|Chip War|Medio mundo depende de unas pocas fábricas en una isla. Un thriller geopolítico sobre una cosa más pequeña que un virus.
+Código limpio|Robert C. Martin|3|5|-|Clean Code|Clean Code te enseña a escribir código que otra persona pueda leer. Esa persona serás tú dentro de seis meses.
+El programador pragmático|Andrew Hunt y David Thomas|3|4|problemas|The Pragmatic Programmer|Consejos de programación que sirven para casi cualquier oficio. El de no dejar ventanas rotas vale hasta para la cocina.
+Patrones de diseño|Erich Gamma, Richard Helm, Ralph Johnson y John Vlissides|4|6|-|Design Patterns|El libro que todos los programadores tienen y pocos han leído entero. Lleva décadas arreglando discusiones y provocando otras.
+Inteligencia artificial: un enfoque moderno|Stuart Russell y Peter Norvig|4|12|estadistica|Artificial Intelligence: A Modern Approach|El manual con el que se estudia inteligencia artificial en medio mundo. Pesa como un ordenador de los de antes.
+No me hagas pensar|Steve Krug|1|1|arte|Don't Make Me Think|Si tienes que explicar el botón, el botón está mal. Cortito y claro: predica con el ejemplo.
+Enganchado|Nir Eyal|1|2|psicologia|Hooked|El manual para crear aplicaciones que no puedes soltar. Léelo como quien estudia los trucos del mago para dejar de pagar entrada.
+El mítico hombre-mes|Frederick P. Brooks|3|3|negocios|The Mythical Man-Month|Meter más gente en un proyecto que va tarde lo retrasa más. Se sabe desde 1975 y se sigue haciendo cada martes.
+Hackers|Steven Levy|2|5|historia|Hackers|Los pioneros que se colaban de noche en la universidad para programar. Hoy son leyenda; entonces eran unos pesados.
+Vigilancia permanente|Edward Snowden|1|3|politica|Permanent Record|Un informático se lleva los secretos del espionaje estadounidense y cuenta por qué. Entenderás a la gente que pone pegatinas en la cámara.
+Mala sangre|John Carreyrou|1|3|negocios|Bad Blood|Una empresa valorada en miles de millones con una máquina que no funcionaba. Un thriller en el que el malo es una presentación de PowerPoint.
+La singularidad está cerca|Ray Kurzweil|3|6|filosofia|The Singularity Is Near|Kurzweil lleva décadas poniendo fecha al futuro, y no siempre falla. Toma pastillas para llegar a verlo, no es broma.
+Comprender los medios de comunicación|Marshall McLuhan|4|5|filosofia|Understanding Media|«El medio es el mensaje» sale de aquí. Lo dijo en 1964 y parece que hablaba de TikTok.
+Tecnópolis|Neil Postman|3|3|politica|Technopoly|Postman se pregunta cuándo dejamos de usar la tecnología y empezó ella a usarnos. Hazlo con el móvil en otra habitación.
+Divertirse hasta morir|Neil Postman|2|2|politica|Amusing Ourselves to Death|Postman temía que nos matara el entretenimiento, no la censura. Escrito en 1985, cuando solo había tele. Angelito.
+Human Compatible|Stuart Russell|3|4|filosofia|=|Uno de los autores del manual de IA avisa de que quizá la estamos construyendo mal. Y lo dice quien escribió las instrucciones.
+Introduction to Algorithms|Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest y Clifford Stein|4|14|matematicas|=|Mil y pico páginas de algoritmos conocidas por las iniciales de sus autores. Se usa para aprobar entrevistas y para levantar monitores.
+Structure and Interpretation of Computer Programs|Harold Abelson y Gerald Jay Sussman|4|12|matematicas|=|El del mago en la portada. Aprender a programar con este es como aprender a nadar en alta mar, pero con filósofos.
+Code|Charles Petzold|2|5|matematicas|=|Empieza con dos niños y unas linternas y acaba construyendo un ordenador entero. Por fin sabes qué hay dentro de la caja.
+Deep Learning|Ian Goodfellow, Yoshua Bengio y Aaron Courville|4|14|estadistica|=|El manual de las redes neuronales, gratis en la web de los autores. Lo que no regalan es la aspirina.
+Designing Data-Intensive Applications|Martin Kleppmann|4|10|-|=|Cómo se guardan los datos sin que se pierdan ni se contradigan. Los informáticos lo recomiendan con los ojos brillantes.
+The Alignment Problem|Brian Christian|2|4|filosofia|=|¿Cómo le explicas a una máquina lo que quieres si no lo tienes claro ni tú? Christian investiga con calma, que ya es algo.
+Co-Intelligence|Ethan Mollick|1|2|negocios|=|Un profesor cuenta cómo trabajar con la IA sin adorarla ni esconderse debajo de la mesa. Un término medio, qué exotismo.
+The Cuckoo's Egg|Clifford Stoll|1|3|misterio|=|Un astrónomo busca un descuadre de 75 centavos y acaba persiguiendo a un espía. El mejor argumento a favor de cuadrar las cuentas.
+Countdown to Zero Day|Kim Zetter|2|4|historia|=|El virus que rompió centrifugadoras nucleares de verdad. Se lee como una novela, y ojalá no fuera un reportaje.
+The Soul of a New Machine|Tracy Kidder|2|3|historia|=|Un equipo de ingenieros sin dormir construye un ordenador en los setenta. Cambian las máquinas; las ojeras, no.
+The Art of Computer Programming|Donald E. Knuth|4|20|matematicas|=|Knuth empezó en los sesenta y sigue escribiéndolo. Tú decide si lo lees o si lo pones donde se vea.
+Refactoring|Martin Fowler|3|5|-|=|Cómo ordenar el código sin romperlo. Marie Kondo con pruebas automáticas.
+El fin del trabajo|Jeremy Rifkin|3|5|economia|The End of Work|En 1995 ya anunciaba que las máquinas se quedarían con tu empleo. Compáralo con las noticias de hoy y sonríe, si puedes.

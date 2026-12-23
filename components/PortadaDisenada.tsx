@@ -28,7 +28,7 @@ export default function PortadaDisenada({ libro, aspecto }: { libro: Libro; aspe
   const arriba = TITULO_ARRIBA.has(plantilla);
   const masLarga = Math.max(...titulo.split(/\s+/).map((p) => p.length));
   // Letra grande para títulos cortos; ninguna palabra puede salirse
-  const tam = Math.min(titulo.length < 12 ? 16 : titulo.length < 24 ? 13 : titulo.length < 42 ? 10.5 : 8.6, 142 / masLarga);
+  const tam = Math.min(titulo.length < 12 ? 16 : titulo.length < 24 ? 13 : titulo.length < 42 ? 10.5 : 8.6, 124 / masLarga);
 
   return (
     <div className="absolute inset-0 overflow-hidden" style={{ background: fondo, color: tinta, containerType: "inline-size" }}>

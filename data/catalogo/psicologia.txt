@@ -1,48 +1,44 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-Hábitos atómicos|James Clear|1|2|-|Cómo los cambios diminutos, repetidos, acaban cambiándolo todo.
-El poder de los hábitos|Charles Duhigg|1|2|finanzas|Por qué hacemos lo que hacemos en automático y cómo cambiarlo.
-Los siete hábitos de la gente altamente efectiva|Stephen R. Covey|1|3|finanzas|Principios para ordenar tu vida antes que tu agenda.
-Pensar rápido, pensar despacio|Daniel Kahneman|3|5|politica-economia|Los dos sistemas con los que piensa la mente, y sus trampas.
-Influencia|Robert B. Cialdini|2|3|finanzas|Los mecanismos por los que decimos que sí sin darnos cuenta.
-Inteligencia emocional|Daniel Goleman|2|3|-|Por qué entender las emociones pesa tanto como el cociente intelectual.
-Fluir|Mihály Csíkszentmihályi|2|3|-|Qué ocurre cuando una actividad te absorbe por completo.
-Mindset|Carol S. Dweck|1|2|-|Creer que puedes mejorar cambia lo que consigues.
-Grit|Angela Duckworth|1|2|-|La pasión y la perseverancia, frente al talento.
-Fuera de serie|Malcolm Gladwell|1|2|politica-economia|Qué hay detrás del éxito, además del mérito.
-Inteligencia intuitiva|Malcolm Gladwell|1|2|-|El poder, y los errores, de las decisiones en dos segundos.
-El arte de amar|Erich Fromm|2|1|filosofia|Amar no es una suerte: es algo que se aprende.
-El miedo a la libertad|Erich Fromm|3|3|politica-economia|Por qué tanta gente prefiere obedecer.
-¿Tener o ser?|Erich Fromm|2|2|filosofia|Dos maneras de vivir: acumular cosas o desarrollarse.
-La interpretación de los sueños|Sigmund Freud|4|8|-|El libro con el que Freud abrió la puerta del inconsciente.
-El malestar en la cultura|Sigmund Freud|3|1|filosofia|Vivir en sociedad exige renunciar, y esa renuncia duele.
-Psicopatología de la vida cotidiana|Sigmund Freud|3|2|-|Lo que revelan los olvidos y los lapsus.
-El hombre y sus símbolos|Carl Gustav Jung|3|4|arte|Los sueños y los símbolos explicados para el gran público.
-Recuerdos, sueños, pensamientos|Carl Gustav Jung|3|4|biografia|Jung cuenta su vida desde dentro.
-El hombre que confundió a su mujer con un sombrero|Oliver Sacks|1|2|ciencia|Casos reales de cerebros extraños, contados con enorme humanidad.
-Un antropólogo en Marte|Oliver Sacks|2|3|ciencia|Siete vidas que muestran de cuántas maneras se puede percibir el mundo.
-Alucinaciones|Oliver Sacks|2|3|ciencia|Qué pasa cuando el cerebro inventa lo que vemos.
-El error de Descartes|Antonio Damasio|3|3|ciencia|Sin emociones tampoco razonamos bien.
-El cuerpo lleva la cuenta|Bessel van der Kolk|2|4|ciencia|Cómo deja huella el trauma en el cuerpo y en la mente.
-La hipótesis de la felicidad|Jonathan Haidt|2|3|filosofia|La sabiduría antigua puesta a prueba por la psicología moderna.
-La mente de los justos|Jonathan Haidt|3|4|politica-economia|Por qué la política y la religión dividen a gente sensata.
-La generación ansiosa|Jonathan Haidt|1|3|tecnologia|Qué les ha hecho el móvil a los adolescentes.
-Las trampas del deseo|Dan Ariely|1|2|politica-economia|Cómo tomamos decisiones irracionales de forma muy previsible.
-Obediencia a la autoridad|Stanley Milgram|3|2|derecho|El experimento que mostró hasta dónde obedece una persona normal.
-El efecto Lucifer|Philip Zimbardo|3|5|derecho|Cómo una situación puede empujar a gente corriente a hacer el mal.
-La tabla rasa|Steven Pinker|4|6|ciencia|¿Nacemos como una hoja en blanco? Una respuesta razonada: no.
-Los ángeles que llevamos dentro|Steven Pinker|4|10|historia|La violencia ha bajado a lo largo de la historia, y por qué.
-El poder del ahora|Eckhart Tolle|1|2|-|Una invitación a salir del ruido mental y vivir el presente.
-Los cuatro acuerdos|Miguel Ruiz|1|1|-|Cuatro reglas sencillas para sufrir menos con los demás y contigo.
-El sutil arte de que (casi todo) te importe una mierda|Mark Manson|1|2|-|Elegir bien a qué le das importancia, dicho sin rodeos.
-Cómo hacer que te pasen cosas buenas|Marian Rojas Estapé|1|2|ciencia|Cómo funcionan el estrés y las emociones, y qué hacer con ellos.
-El poder de la presencia|Amy Cuddy|1|2|-|Cómo afrontar los momentos difíciles sin sentir que finges.
-El monje que vendió su Ferrari|Robin Sharma|1|1|-|Un abogado de éxito lo deja todo para aprender a vivir.
-El poder del mito|Joseph Campbell|2|2|arte|Por qué todas las culturas cuentan, en el fondo, historias parecidas.
-El héroe de las mil caras|Joseph Campbell|3|4|literatura|El viaje del héroe: el esquema que hay detrás de los mitos.
-El poder de los introvertidos|Susan Cain|1|3|-|El valor de los introvertidos en un mundo que no para de hablar.
-12 reglas para vivir|Jordan B. Peterson|2|4|filosofia|Orden, responsabilidad y sentido en doce capítulos polémicos.
-Maestría|Robert Greene|2|4|biografia|El camino que siguieron los grandes para dominar su oficio.
-Céntrate|Cal Newport|1|2|tecnologia|Trabajar sin distracciones es cada vez más raro y más valioso.
-Por qué dormimos|Matthew Walker|1|3|ciencia|Qué hace el sueño por ti y qué pasa cuando te falta.
-Sentirse bien|David D. Burns|2|3|-|Técnicas de terapia cognitiva para desmontar pensamientos que te hunden.
-Aprendiendo a aprender|Héctor Ruiz Martín|1|2|ciencia|Cómo estudiar mejor según lo que se sabe del cerebro.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Pensar rápido, pensar despacio|Daniel Kahneman|3|5|problemas|Thinking, Fast and Slow|Un Nobel te demuestra, con pruebas, que piensas bastante peor de lo que crees. Se sale más humilde y más difícil de engañar.
+Influencia|Robert B. Cialdini|2|3|negocios|Influence|El manual de cómo te convencen de comprar cosas. Se compra, claro, porque alguien te convenció. Léelo aunque solo sea como defensa.
+Inteligencia emocional|Daniel Goleman|2|3|desarrollo-personal|Emotional Intelligence|Explica por qué el listo de la clase no siempre es el que acaba bien. Consuelo garantizado para quienes no éramos el listo de la clase.
+Fluir|Mihály Csíkszentmihályi|2|3|desarrollo-personal|Flow|Ese rato en que se te olvida mirar el móvil tiene nombre y se puede provocar. El apellido del autor, en cambio, no se puede pronunciar.
+Fuera de serie|Malcolm Gladwell|1|2|estadistica|Outliers|Gladwell explica el éxito y resulta que cuenta hasta el mes en que naces. Ideal para dejar de creer en el genio hecho a sí mismo.
+Inteligencia intuitiva|Malcolm Gladwell|1|2|-|Blink|Sobre las decisiones que tomas en dos segundos: cuándo fiarte y cuándo salir corriendo. Decidí incluirlo en uno.
+El arte de amar|Erich Fromm|2|1|filosofia-practica|The Art of Loving|Fromm avisa de que amar se aprende, como tocar el piano. Y casi todos nos hemos subido al escenario sin ensayar.
+El miedo a la libertad|Erich Fromm|3|3|politica|Escape from Freedom|¿Por qué hay gente que, en cuanto es libre, busca a alguien que le mande? Escrito en 1941. Lamentablemente, no ha caducado.
+La interpretación de los sueños|Sigmund Freud|4|8|-|The Interpretation of Dreams|Freud descubre que tus sueños significan algo, y casi siempre lo mismo. Hoy se discute mucho, pero sin él no se entiende el siglo XX.
+El malestar en la cultura|Sigmund Freud|3|1|filosofia|Civilization and Its Discontents|Freud razona que vivir en sociedad consiste en aguantarse las ganas. Lo confirmarás en cualquier reunión de vecinos.
+Psicopatología de la vida cotidiana|Sigmund Freud|3|2|-|The Psychopathology of Everyday Life|Por qué olvidas nombres y dices justo lo que no querías decir. A partir de aquí, tus lapsus dejarán de parecerte inocentes.
+El hombre y sus símbolos|Carl Gustav Jung|3|4|arte|Man and His Symbols|Jung explicado para todos los públicos, con dibujos. La mejor puerta a su cabeza, que tenía muchas y algunas daban al sótano.
+Recuerdos, sueños, pensamientos|Carl Gustav Jung|3|4|biografia|Memories, Dreams, Reflections|Jung cuenta su vida y casi todo pasa por dentro. Hay más aventura en sus sueños que en mis vacaciones.
+El hombre que confundió a su mujer con un sombrero|Oliver Sacks|1|2|ciencia|The Man Who Mistook His Wife for a Hat|El título es un caso real. Sacks lo cuenta con tanta ternura que acabas maravillado de que tu cerebro distinga un sombrero.
+Un antropólogo en Marte|Oliver Sacks|2|3|ciencia|An Anthropologist on Mars|Siete personas con cerebros distintos y vidas extraordinarias. Lo elegí porque te deja mirando raro la palabra «normal».
+Alucinaciones|Oliver Sacks|2|3|ciencia|Hallucinations|Ver cosas que no están es mucho más común de lo que la gente confiesa. Sacks lo confiesa todo, incluidos sus propios experimentos.
+El error de Descartes|Antonio Damasio|3|3|ciencia|Descartes' Error|Resulta que sin emociones no decides mejor: no decides. Léelo y perdónate un poco por ser sentimental.
+El cuerpo lleva la cuenta|Bessel van der Kolk|2|4|ciencia|The Body Keeps the Score|El trauma no se queda en la cabeza: se muda al cuerpo. Es duro, no tiene ninguna gracia y ayuda a mucha gente. Por eso está.
+La hipótesis de la felicidad|Jonathan Haidt|2|3|filosofia-practica|The Happiness Hypothesis|Haidt coge los consejos de los sabios antiguos y comprueba cuáles funcionan de verdad. Buda y tu abuela salen bastante bien parados.
+La mente de los justos|Jonathan Haidt|3|4|politica|The Righteous Mind|Explica por qué tu cuñado vota lo que vota y por qué él piensa lo mismo de ti. Sirve para salvar cenas.
+La generación ansiosa|Jonathan Haidt|1|3|tecnologia|The Anxious Generation|Qué pasó cuando cambiamos el parque por la pantalla. Lo leerás en papel, con cierto sentimiento de culpa.
+Las trampas del deseo|Dan Ariely|1|2|economia|Predictably Irrational|Ariely prueba que tomamos malas decisiones, pero siempre las mismas. Al menos somos constantes en algo.
+Obediencia a la autoridad|Stanley Milgram|3|2|derecho|Obedience to Authority|Personas normales daban descargas (que creían reales) porque un señor con bata se lo pedía. Léelo antes de volver a decir «yo nunca».
+El efecto Lucifer|Philip Zimbardo|3|5|derecho|The Lucifer Effect|El experimento de la cárcel de Stanford, contado por quien lo montó. Hoy está muy criticado, y precisamente por eso conviene conocerlo.
+La tabla rasa|Steven Pinker|4|6|ciencia|The Blank Slate|Pinker defiende que no nacemos en blanco y se gana unos cuantos enemigos. Si te enfada, está funcionando.
+Los ángeles que llevamos dentro|Steven Pinker|4|10|historia|The Better Angels of Our Nature|Un tocho para demostrar que hay menos violencia que antes. También podría usarse como arma, lo que tiene su gracia.
+El poder del mito|Joseph Campbell|2|2|arte|The Power of Myth|Una conversación sobre por qué todas las culturas cuentan las mismas historias. Más entretenida que casi cualquier pódcast, y sin anuncios de colchones.
+El héroe de las mil caras|Joseph Campbell|3|4|literatura|The Hero with a Thousand Faces|Aquí está el molde de medio Hollywood. Tras leerlo, adivinarás el final de las películas y nadie querrá ir al cine contigo.
+El poder de los introvertidos|Susan Cain|1|3|-|Quiet|La defensa que los introvertidos llevaban años sin atreverse a pedir en voz alta. Ideal para leer en casa, solo, tan a gusto.
+Por qué dormimos|Matthew Walker|1|3|ciencia|Why We Sleep|Un científico te asusta con lo mal que duermes, así que no lo leas a las dos de la mañana. Algún dato se ha discutido; la almohada, no.
+El mono desnudo|Desmond Morris|1|3|ciencia|The Naked Ape|Un zoólogo describe al ser humano como a un bicho más. Hay cosas superadas, pero tu primera cita cobra mucho sentido.
+Juegos en que participamos|Eric Berne|2|3|-|Games People Play|«¿Por qué no haces...?» «Sí, pero...». Berne puso nombre a las discusiones de siempre. Verás a tu familia con marcador.
+El hombre autorrealizado|Abraham H. Maslow|3|4|filosofia-practica|Toward a Psychology of Being|El de la pirámide que has visto en mil presentaciones. Él, por cierto, nunca la dibujó así.
+El proceso de convertirse en persona|Carl R. Rogers|3|6|-|On Becoming a Person|Rogers descubrió que escuchar de verdad ya cura bastante. Parece poca cosa: intenta hacerlo cinco minutos.
+Verdugo del amor|Irvin D. Yalom|1|4|-|Love's Executioner|Diez historias de terapia contadas por un psiquiatra que reconoce sus propias manías. Es como espiar por la cerradura, pero con permiso.
+El día que Nietzsche lloró|Irvin D. Yalom|1|4|filosofia|When Nietzsche Wept|Un médico intenta curar a Nietzsche sin que se dé cuenta, y Nietzsche a él. La sesión más tensa de Viena.
+Maybe You Should Talk to Someone|Lori Gottlieb|1|4|-|=|Una terapeuta se rompe y tiene que ir a terapia. Te ríes, lloras y te planteas pedir cita: en ese orden.
+Mistakes Were Made (But Not by Me)|Carol Tavris y Elliot Aronson|1|3|politica|=|Por qué nos cuesta tanto decir «me equivoqué». El título ya es el mejor retrato que me han hecho.
+The Invisible Gorilla|Christopher Chabris y Daniel Simons|1|3|ciencia|=|Un gorila pasa por delante y la mitad no lo ve. Ahora piensa en todo lo que juras haber visto.
+Attached|Amir Levine y Rachel Heller|1|2|-|=|Ansiosos, evitativos y seguros: el mapa de tus relaciones en tres tipos. Repasarás a todos tus ex con un bolígrafo.
+The Social Animal|Elliot Aronson|2|5|-|=|«La gente que hace locuras no está necesariamente loca», dice Aronson. El manual más ameno para entender grupos, modas y cenas de empresa.
+Drive|Daniel H. Pink|1|2|negocios|=|El palo y la zanahoria funcionan con burros. Pink explica qué nos mueve a los demás, y tu jefe debería saberlo.
+Flourish|Martin E. P. Seligman|1|3|filosofia-practica|=|Un psicólogo cansado de estudiar solo lo que va mal decide estudiar lo que va bien. Y sin cristales ni incienso.

@@ -1,0 +1,37 @@
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+Piense y hágase rico|Napoleon Hill|1|2|dinero|Think and Grow Rich|Un clásico de la motivación con historias que conviene no creerse del todo. Está para que sepas de dónde ha copiado tu gurú favorito.
+Hábitos atómicos|James Clear|1|2|psicologia|Atomic Habits|El libro que más ha hecho por la gente que se compró el chándal en enero. Está aquí porque cambia el «voy a cambiar de vida» por algo que sí harás mañana.
+El poder de los hábitos|Charles Duhigg|1|2|psicologia|The Power of Habit|Descubrirás que la galleta de las cinco no es hambre, es un bucle. Entender el bucle es la mitad del trabajo; la otra mitad es soltar la galleta.
+Los siete hábitos de la gente altamente efectiva|Stephen R. Covey|1|3|negocios|The 7 Habits of Highly Effective People|Suena a curso de empresa de los noventa y lo es. Pero casi todo lo que te venden hoy sobre productividad es este libro con otra portada.
+Mindset|Carol S. Dweck|1|2|psicologia|Mindset|Una sola idea: «no se me da bien» debería acabar en «todavía». Es sencilla, pero a ver quién la cumple.
+Grit|Angela Duckworth|1|2|psicologia|Grit|Una psicóloga demuestra que aguantar importa más de lo que parece. Mala noticia para mi teoría de que lo mío era falta de talento.
+El poder del ahora|Eckhart Tolle|1|2|filosofia-practica|The Power of Now|Tolle insiste en que solo existe el ahora. Muy cierto, y muy inoportuno si lo lees cuando deberías estar trabajando.
+Los cuatro acuerdos|Miguel Ruiz|1|1|filosofia-practica|The Four Agreements|Cuatro reglas en cien páginas, y una es no tomarte nada como algo personal. Si te ofende que te lo recomiende, ya sabes por dónde empezar.
+El sutil arte de que (casi todo) te importe una mierda|Mark Manson|1|2|filosofia-practica|The Subtle Art of Not Giving a F*ck|Autoayuda para gente que odia la autoayuda. Debajo de los tacos hay una idea muy seria: elige bien de qué preocuparte.
+Cómo hacer que te pasen cosas buenas|Marian Rojas Estapé|1|2|psicologia|-|Una psiquiatra explica qué hace el estrés con tu cuerpo. Tiene más ciencia de la que promete el título, y ha pasado por casa de todas las madres de España.
+El poder de la presencia|Amy Cuddy|1|2|psicologia|Presence|Cómo entrar en una sala sin pedir perdón por existir. Algunos de sus estudios se han discutido; las ganas de ponerte recto, no.
+El monje que vendió su Ferrari|Robin Sharma|1|1|filosofia-practica|The Monk Who Sold His Ferrari|Un abogado estresado lo vende todo y se va al Himalaya. Tú puedes saltarte lo del Ferrari, sobre todo si no tienes.
+12 reglas para vivir|Jordan B. Peterson|2|4|filosofia-practica|12 Rules for Life|Empieza hablando de langostas y acaba ordenándote la habitación. Gusta mucho o irrita mucho, y las dos cosas te harán pensar.
+Maestría|Robert Greene|2|4|biografia|Mastery|Greene estudia cómo se hicieron maestros los maestros. El secreto, siento decirlo, son bastantes años.
+Céntrate|Cal Newport|1|2|problemas|Deep Work|Concentrarte una hora seguida es ya un superpoder. Newport te enseña a recuperarlo; llegar hasta el capítulo dos cuenta como práctica.
+Sentirse bien|David D. Burns|2|3|psicologia|Feeling Good|Terapia cognitiva en forma de libro: aprendes a pillar a tu cabeza exagerando. Y exagera muchísimo.
+Aprendiendo a aprender|Héctor Ruiz Martín|1|2|ciencia|-|Resulta que subrayar en amarillo no es estudiar. Llegó tarde para mi bachillerato, pero no para ti.
+Hábitos mínimos|BJ Fogg|1|2|psicologia|Tiny Habits|Empieza por limpiarte un solo diente. Es tan ridículo que no tienes excusa, y ese es el truco.
+Esencialismo|Greg McKeown|1|2|filosofia-practica|Essentialism|Hacer menos cosas y hacerlas mejor. Lo leería dos veces, pero sería contradecirlo.
+Organízate con eficacia|David Allen|2|3|negocios|Getting Things Done|Saca todo de la cabeza y ponlo en un sistema. Acabarás con un sistema precioso y, con suerte, también con las tareas hechas.
+Despierta tu gigante interior|Tony Robbins|1|5|psicologia|Awaken the Giant Within|Tony Robbins te grita por escrito, y a ratos funciona. Quinientas páginas de energía: no lo leas antes de dormir.
+La magia del orden|Marie Kondo|1|1|filosofia-practica|The Life-Changing Magic of Tidying Up|Coge cada objeto y pregúntate si te da alegría. Yo lo hice con las facturas y así me va.
+El club de las 5 de la mañana|Robin Sharma|1|3|-|The 5 AM Club|Propone levantarse a las cinco. Lo he incluido por respeto, no por experiencia.
+Los dones de la imperfección|Brené Brown|1|2|psicologia|The Gifts of Imperfection|Deja de intentar gustar a todo el mundo. Este texto lo revisé once veces antes de enseñártelo.
+El poder de ser vulnerable|Brené Brown|1|3|psicologia|Daring Greatly|Resulta que mostrarse vulnerable es de valientes. Lo digo en voz baja y mirando al suelo, pero lo digo.
+No puedes hacerme daño|David Goggins|1|3|biografia|Can't Hurt Me|Un señor que corre ultramaratones con las piernas rotas te explica que tú estás bien. Exagerado y contagioso a partes iguales.
+Armas de titanes|Timothy Ferriss|1|5|negocios|Tools of Titans|Rutinas y trucos de gente extraordinaria. Si las sigues todas, no te queda tiempo para ser extraordinario.
+Ultralearning|Scott H. Young|1|3|-|=|El autor se propuso aprender una carrera de informática en un año, por su cuenta. Tú solo necesitas un poco de su cabezonería.
+Make It Stick|Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel|2|3|psicologia|=|Releer no sirve de casi nada, y llevamos toda la vida haciéndolo. La ciencia de estudiar, con décadas de retraso para todos.
+A Mind for Numbers|Barbara Oakley|1|3|matematicas|=|La autora odiaba las matemáticas y acabó de catedrática de ingeniería. Te cuenta cómo, tomates de cocina incluidos.
+Peak|Anders Ericsson y Robert Pool|2|3|psicologia|=|El científico detrás de las famosas diez mil horas aclara que no era exactamente eso. Lo que era resulta más útil.
+La guerra del arte|Steven Pressfield|1|1|arte|The War of Art|Eso que te hace limpiar la cocina en vez de escribir tiene nombre: Resistencia. Pressfield le declara la guerra, y tu cocina lo lamentará.
+Moonwalking with Einstein|Joshua Foer|1|3|psicologia|=|Un periodista va a cubrir un campeonato de memoria y al año siguiente lo gana. Yo he olvidado dónde dejé el libro.
+How to Read a Book|Mortimer J. Adler y Charles Van Doren|2|4|-|=|Un libro que enseña a leer libros. La paradoja se resuelve sola cuando ves lo mal que leíamos.
+How to Take Smart Notes|Sönke Ahrens|2|2|tecnologia|=|El método de un sociólogo que publicó muchísimo gracias a unas cajas de fichas. Peligro: puedes acabar ordenando notas y no pensando.
+Indistractable|Nir Eyal|1|2|tecnologia|=|El mismo señor que enseñó a crear aplicaciones adictivas ahora te ayuda a soltarlas. Se llama ciclo de vida del producto.

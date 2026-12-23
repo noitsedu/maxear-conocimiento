@@ -21,7 +21,7 @@ type Props = {
   libro: Libro;
   aspecto: AspectoLibro;
   ficha: Ficha;
-  motivo?: string; // por qué está en la lista de esta persona
+  motivo?: string; // por qué está aquí este libro
   origen: Rect | null; // dónde estaba la portada en la estantería (null = sin animación)
   cerrando: boolean;
   alTerminarCierre: () => void;
@@ -114,7 +114,7 @@ export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerr
     };
   }, [alPedirCierre]);
 
-  const etiqueta = `${String(libro.n).padStart(2, "0")} · ${tramos[libro.tramo].nombre}`;
+  const etiqueta = `${String(libro.n).padStart(2, "0")} · ${tramos[libro.tramo].nombre}${libro.enIngles ? " · En inglés" : ""}`;
 
   return (
     <div role="dialog" aria-modal="true" aria-label={libro.titulo} className="fixed inset-0 z-[200]">
@@ -170,11 +170,11 @@ export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerr
               </p>
             )}
 
-            {/* En una lista a medida: por qué este libro, y por qué en este punto */}
+            {/* Por qué está aquí, con humor (data/catalogo y data/casa.json) */}
             {motivo && (
               <div data-llega className="mt-7 rounded-[20px] bg-pista px-5 py-4">
-                <p className="text-[13px] font-semibold text-tinta-2">Por qué está en tu lista</p>
-                <p className="mt-1 text-[17px] leading-snug text-pretty text-tinta">{motivo}</p>
+                <p className="text-[13px] font-semibold text-tinta-2">Por qué está aquí</p>
+                <p className="mt-1 font-serif text-[19px] leading-[1.45] text-pretty text-tinta sm:text-[21px]">{motivo}</p>
               </div>
             )}
 

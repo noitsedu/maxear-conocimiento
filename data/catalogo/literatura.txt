@@ -1,111 +1,179 @@
-# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
-El principito|Antoine de Saint-Exupéry|1|1|filosofia|Un niño llegado de otro planeta explica lo que los mayores olvidan.
-El viejo y el mar|Ernest Hemingway|1|1|-|Un pescador, un pez enorme y la dignidad de no rendirse.
-Rebelión en la granja|George Orwell|1|1|politica-economia|Los animales echan al granjero. Lo que viene después se parece mucho a la historia.
-El guardián entre el centeno|J. D. Salinger|1|2|psicologia|Tres días en Nueva York con un adolescente que no soporta la falsedad.
-Orgullo y prejuicio|Jane Austen|2|3|-|Elizabeth Bennet y el señor Darcy se equivocan mucho el uno con el otro.
-La isla del tesoro|Robert Louis Stevenson|1|2|-|Un mapa, un barco y el pirata más carismático de la literatura.
-El retrato de Dorian Gray|Oscar Wilde|2|2|filosofia|Un joven no envejece; su retrato, sí.
-Frankenstein|Mary Shelley|2|2|ciencia|Un científico crea vida y huye de su criatura.
-Drácula|Bram Stoker|2|3|-|El conde llega a Londres. Terror contado a través de cartas y diarios.
-Cumbres borrascosas|Emily Brontë|2|3|-|Una pasión destructiva que atraviesa dos generaciones.
-Jane Eyre|Charlotte Brontë|2|4|-|Una huérfana con voz propia y una casa que guarda un secreto.
-Grandes esperanzas|Charles Dickens|2|4|-|Un chico pobre recibe una fortuna de un benefactor misterioso.
-Historia de dos ciudades|Charles Dickens|3|4|historia|Londres y París durante la Revolución francesa.
-Madame Bovary|Gustave Flaubert|3|3|psicologia|Una mujer que soñaba con una vida de novela se ahoga en la suya.
-Rojo y negro|Stendhal|3|4|politica-economia|La ambición de un joven sin apellido en la Francia de la Restauración.
-Los miserables|Victor Hugo|3|10|derecho|Un hombre condenado por robar pan y el policía que no le deja en paz.
-Germinal|Émile Zola|3|4|politica-economia|Una huelga de mineros que acaba en tragedia.
-Anna Karénina|Lev Tolstói|3|7|-|Una mujer casada se enamora, y toda una sociedad la juzga.
-Guerra y paz|Lev Tolstói|4|12|historia|Varias familias rusas frente a la invasión de Napoleón.
-La muerte de Iván Ilich|Lev Tolstói|2|1|filosofia|Un hombre respetable descubre, al morir, que quizá no ha vivido.
-Los hermanos Karamázov|Fiódor Dostoievski|4|10|filosofia|Un parricidio y tres hermanos: la fe, la duda y la culpa.
-El idiota|Fiódor Dostoievski|4|7|psicologia|Un hombre bueno de verdad en una sociedad que no sabe qué hacer con él.
-Memorias del subsuelo|Fiódor Dostoievski|3|1|filosofia|El monólogo rabioso de un hombre que prefiere sufrir a ser previsible.
-Noches blancas|Fiódor Dostoievski|1|1|-|Cuatro noches, dos desconocidos y un amor imposible en San Petersburgo.
-El maestro y Margarita|Mijaíl Bulgákov|3|4|-|El diablo visita el Moscú soviético y pone la ciudad patas arriba.
-Pedro Páramo|Juan Rulfo|3|1|-|Un hombre busca a su padre en un pueblo habitado por los muertos.
-El llano en llamas|Juan Rulfo|2|1|-|Cuentos secos y perfectos del México rural.
-Ficciones|Jorge Luis Borges|3|2|filosofia|Bibliotecas infinitas, laberintos y autores inventados en cuentos perfectos.
-El Aleph|Jorge Luis Borges|3|2|filosofia|Un punto del espacio que contiene todos los demás, y otros cuentos prodigiosos.
-Rayuela|Julio Cortázar|4|5|filosofia|Una novela que puedes leer en varios órdenes, entre París y Buenos Aires.
-Bestiario|Julio Cortázar|2|1|-|Cuentos donde lo cotidiano se tuerce sin avisar.
-La ciudad y los perros|Mario Vargas Llosa|3|3|-|La violencia entre cadetes de un colegio militar en Lima.
-La fiesta del Chivo|Mario Vargas Llosa|2|4|historia|Los últimos días del dictador Trujillo.
-Conversación en La Catedral|Mario Vargas Llosa|4|6|politica-economia|¿En qué momento se jodió el Perú? Una novela total sobre el poder.
-El amor en los tiempos del cólera|Gabriel García Márquez|2|3|-|Un hombre espera más de cincuenta años por el amor de su vida.
-Crónica de una muerte anunciada|Gabriel García Márquez|1|1|misterio|Todo el pueblo sabe que van a matar a Santiago Nasar. Todos menos él.
-El coronel no tiene quien le escriba|Gabriel García Márquez|1|1|-|Un viejo coronel espera una pensión que nunca llega.
-La casa de los espíritus|Isabel Allende|2|3|historia|Una familia chilena, sus fantasmas y el siglo que les tocó vivir.
-El túnel|Ernesto Sabato|2|1|psicologia|Un pintor cuenta por qué mató a la única mujer que lo entendía.
-Los detectives salvajes|Roberto Bolaño|4|6|-|Dos poetas buscan a otra poeta por el desierto de Sonora.
-2666|Roberto Bolaño|4|10|misterio|Cinco historias que giran en torno a una ciudad de crímenes sin resolver.
-Nada|Carmen Laforet|1|2|-|Una chica llega a la Barcelona de posguerra y a una casa asfixiante.
-La colmena|Camilo José Cela|3|2|historia|Decenas de vidas cruzadas en el Madrid hambriento de 1943.
-La familia de Pascual Duarte|Camilo José Cela|2|1|psicologia|La confesión de un campesino condenado a muerte.
-El camino|Miguel Delibes|1|1|-|La última noche de un niño en su pueblo antes de irse a estudiar.
-Los santos inocentes|Miguel Delibes|2|1|politica-economia|Una familia humilde al servicio de los señoritos en Extremadura.
-Cinco horas con Mario|Miguel Delibes|3|2|psicologia|Una viuda le habla a su marido muerto durante toda la noche.
-Fortunata y Jacinta|Benito Pérez Galdós|4|10|historia|Dos mujeres y un señorito en el gran retrato del Madrid del XIX.
-La Regenta|Leopoldo Alas «Clarín»|4|9|psicologia|Una mujer sola frente a una ciudad que espera verla caer.
-Luces de bohemia|Ramón María del Valle-Inclán|3|1|-|La última noche de un poeta ciego por un Madrid absurdo y brillante.
-La casa de Bernarda Alba|Federico García Lorca|2|1|-|Cinco hijas encerradas por el luto y por su madre.
-Romancero gitano|Federico García Lorca|2|1|-|La luna, los cuchillos y el destino en los romances más famosos de Lorca.
-Campos de Castilla|Antonio Machado|2|1|-|El paisaje, el tiempo y España en los versos de Machado.
-Veinte poemas de amor y una canción desesperada|Pablo Neruda|1|1|-|Los poemas de amor que medio mundo sabe de memoria.
-Lazarillo de Tormes|Anónimo|2|1|historia|Un niño pobre aprende a sobrevivir sirviendo a amos miserables.
-La Celestina|Fernando de Rojas|3|2|-|Dos amantes, una alcahueta y un final que no perdona a nadie.
-La vida es sueño|Pedro Calderón de la Barca|3|1|filosofia|Un príncipe encerrado desde niño no sabe si vive o sueña.
-Hamlet|William Shakespeare|3|2|psicologia|Un príncipe debe vengar a su padre, y duda.
-Macbeth|William Shakespeare|2|1|politica-economia|La ambición de un matrimonio que mata para reinar.
-Romeo y Julieta|William Shakespeare|2|1|-|El amor más famoso de la literatura, entre dos familias enemigas.
-Odisea|Homero|3|4|historia|El largo regreso de Ulises a casa, entre monstruos y dioses.
-Ilíada|Homero|4|5|historia|La cólera de Aquiles y la guerra de Troya.
-Edipo rey|Sófocles|2|1|psicologia|Un rey investiga un crimen y se encuentra a sí mismo.
-Fausto|Johann Wolfgang von Goethe|4|4|filosofia|Un sabio pacta con el diablo para saberlo y vivirlo todo.
-Las penas del joven Werther|Johann Wolfgang von Goethe|2|1|psicologia|Cartas de un joven que ama sin esperanza.
-La montaña mágica|Thomas Mann|4|10|filosofia|Un joven visita un sanatorio tres semanas y se queda siete años.
-Muerte en Venecia|Thomas Mann|3|1|arte|Un escritor maduro se obsesiona con la belleza en una ciudad enferma.
-El lobo estepario|Hermann Hesse|3|2|psicologia|Un hombre dividido entre la cultura y el animal que lleva dentro.
-Demian|Hermann Hesse|2|1|psicologia|Un adolescente aprende a romper el cascarón de su mundo.
-Carta de una desconocida|Stefan Zweig|1|1|-|Una mujer confiesa por carta el amor de toda una vida.
-Novela de ajedrez|Stefan Zweig|1|1|psicologia|Una partida en un barco esconde la historia de un hombre torturado.
-La peste|Albert Camus|2|2|filosofia|Una ciudad en cuarentena y la pregunta de qué hacer ante el mal.
-Viaje al fin de la noche|Louis-Ferdinand Céline|4|5|historia|Un antihéroe cruza la guerra, las colonias y la miseria con furia.
-Por el camino de Swann|Marcel Proust|4|6|psicologia|Una magdalena mojada en té abre las puertas de la memoria.
-La señora Dalloway|Virginia Woolf|3|2|psicologia|Un día en la vida de una mujer que prepara una fiesta.
-Ulises|James Joyce|4|12|-|Un solo día en Dublín, convertido en la novela más desafiante del siglo XX.
-El gran Gatsby|F. Scott Fitzgerald|1|1|-|Fiestas, dinero y un hombre empeñado en repetir el pasado.
-Las uvas de la ira|John Steinbeck|2|4|politica-economia|Una familia expulsada de su tierra por la sequía y los bancos.
-De ratones y hombres|John Steinbeck|1|1|-|Dos jornaleros comparten un sueño demasiado frágil.
-El ruido y la furia|William Faulkner|4|4|psicologia|El derrumbe de una familia del Sur contado desde cuatro miradas.
-Moby Dick|Herman Melville|4|7|filosofia|El capitán Ahab persigue a la ballena blanca hasta el fin.
-Las aventuras de Huckleberry Finn|Mark Twain|2|3|historia|Un chico y un esclavo fugitivo bajan el Misisipi en balsa.
-Fahrenheit 451|Ray Bradbury|1|1|ciencia-ficcion|En un futuro donde se queman libros, un bombero empieza a leerlos.
-El señor de las moscas|William Golding|1|2|politica-economia|Unos niños solos en una isla descubren lo fino que es el barniz de la civilización.
-La naranja mecánica|Anthony Burgess|2|2|psicologia|¿Se puede obligar a alguien a ser bueno?
-Lolita|Vladimir Nabokov|4|3|psicologia|La confesión de un monstruo que escribe demasiado bien.
-Trilogía de Nueva York|Paul Auster|2|3|misterio|Tres historias de detectives que persiguen algo más que culpables.
-Tokio blues|Haruki Murakami|1|3|-|Amor, pérdida y música en el Tokio de los años sesenta.
-Kafka en la orilla|Haruki Murakami|2|4|-|Un chico huye de casa y un anciano habla con los gatos.
-Nunca me abandones|Kazuo Ishiguro|1|2|ciencia-ficcion|Tres amigos de un internado descubren para qué han nacido.
-Los restos del día|Kazuo Ishiguro|2|2|historia|Un mayordomo perfecto repasa lo que sacrificó por serlo.
-Ensayo sobre la ceguera|José Saramago|2|3|filosofia|Una epidemia de ceguera deja al descubierto lo que somos.
-Libro del desasosiego|Fernando Pessoa|4|5|filosofia|El diario de un oficinista que vive sobre todo por dentro.
-La insoportable levedad del ser|Milan Kundera|3|2|filosofia|Amor, sexo y política en la Praga de 1968.
-Si una noche de invierno un viajero|Italo Calvino|3|2|-|Tú eres el protagonista: un lector que nunca consigue terminar la novela.
-El barón rampante|Italo Calvino|1|2|filosofia|Un niño sube a un árbol y decide no volver a bajar.
-La conciencia de Zeno|Italo Svevo|3|4|psicologia|Un hombre intenta dejar de fumar y acaba contando su vida.
-El nombre de la rosa|Umberto Eco|3|5|misterio|Crímenes en una abadía medieval y una biblioteca prohibida.
-Memorias de Adriano|Marguerite Yourcenar|3|3|historia|Un emperador romano, al final de su vida, escribe con total lucidez.
-La carretera|Cormac McCarthy|2|2|ciencia-ficcion|Un padre y un hijo caminan por un mundo quemado.
-Meridiano de sangre|Cormac McCarthy|4|4|historia|La violencia del Oeste americano, sin épica ni consuelo.
-Beloved|Toni Morrison|3|3|historia|Una mujer que escapó de la esclavitud vive con un fantasma.
-Todo se desmorona|Chinua Achebe|2|2|historia|Un pueblo de Nigeria ante la llegada de los europeos.
-Stoner|John Williams|2|2|-|La vida discreta de un profesor, contada de forma inolvidable.
-Soldados de Salamina|Javier Cercas|1|2|historia|Un escritor busca al soldado que perdonó la vida a un enemigo.
-Patria|Fernando Aramburu|1|4|historia|Dos familias amigas separadas por el terrorismo en un pueblo vasco.
-Corazón tan blanco|Javier Marías|3|3|psicologia|Un recién casado escucha secretos que preferiría no conocer.
-La sombra del viento|Carlos Ruiz Zafón|1|4|misterio|Un niño elige un libro maldito en la Barcelona de posguerra.
-La tregua|Mario Benedetti|1|1|-|Un viudo a punto de jubilarse encuentra un amor inesperado.
-Como agua para chocolate|Laura Esquivel|1|1|-|Un amor prohibido contado a través de recetas.
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+El principito|Antoine de Saint-Exupéry|1|1|filosofia-practica|The Little Prince|Lo leíste de niño y te pareció de un zorro. Vuelve ahora, que ya eres uno de esos adultos raros de los que hablaba.
+El viejo y el mar|Ernest Hemingway|1|1|-|The Old Man and the Sea|Un viejo, un pez y muy mala suerte. En cien páginas aprendes a perder con más clase que ganando.
+Rebelión en la granja|George Orwell|1|1|politica|Animal Farm|Los animales echan al granjero y al poco los cerdos duermen en su cama. Mejor que un máster en política, y con gallinas.
+El guardián entre el centeno|J. D. Salinger|1|2|psicologia|The Catcher in the Rye|Un adolescente al que todo el mundo le parece falso. Si lo lees a los dieciséis eres él; si lo lees a los cuarenta, eres su padre.
+Orgullo y prejuicio|Jane Austen|2|3|-|Pride and Prejudice|Dos personas inteligentísimas tardan un libro entero en admitir lo evidente. Austen es más mala y más divertida de lo que te han contado.
+La isla del tesoro|Robert Louis Stevenson|1|2|-|Treasure Island|Piratas, mapa y loro. Si llegaste aquí por el Stilton, este es el original, y tampoco lleva parche en el ojo.
+El retrato de Dorian Gray|Oscar Wilde|2|2|filosofia|The Picture of Dorian Gray|Un hombre que no envejece gracias a un cuadro. Wilde inventó el filtro de belleza y ya entonces avisó de que salía mal.
+Frankenstein|Mary Shelley|2|2|ciencia-ficcion|Frankenstein|Mary Shelley lo escribió de jovencísima por una apuesta en una noche de tormenta. Y sí: Frankenstein es el doctor, dilo en todas las fiestas.
+Drácula|Bram Stoker|2|3|misterio|Dracula|Una novela contada con cartas, diarios y telegramas sobre un conde con mala cara. El grupo de WhatsApp más tenso del siglo XIX.
+Cumbres borrascosas|Emily Brontë|2|3|-|Wuthering Heights|No es una historia de amor: es un aviso con viento. Todos son insoportables y no podrás dejarlo.
+Jane Eyre|Charlotte Brontë|2|4|-|Jane Eyre|Una huérfana sin dinero ni paciencia para tonterías. Hay una mansión, un jefe raro y ruidos en el desván: qué puede salir mal.
+Grandes esperanzas|Charles Dickens|2|4|-|Great Expectations|Un chico pobre recibe una fortuna y se vuelve idiota. Dickens lo quiere igual, y tú acabas haciendo lo mismo.
+Historia de dos ciudades|Charles Dickens|3|4|historia|A Tale of Two Cities|«Era el mejor de los tiempos, era el peor de los tiempos». Con ese arranque, ya podía descansar. Pero sigue, y vaya final.
+Madame Bovary|Gustave Flaubert|3|3|psicologia|Madame Bovary|Una mujer que leyó demasiadas novelas románticas y esperó que la vida fuera así. Mira con cariño tus redes sociales.
+Rojo y negro|Stendhal|3|4|politica|The Red and the Black|Un joven pobre, listo y trepa en una sociedad que no lo quiere. Stendhal lo cuenta como si te cotilleara al oído.
+Los miserables|Victor Hugo|3|10|derecho|Les Misérables|Todo empieza por un pan robado y acaba siendo la novela más generosa que existe. Sáltate la batalla de Waterloo si quieres: no se lo diré a nadie.
+Germinal|Émile Zola|3|4|politica|Germinal|Zola se mete en una mina y te mete a ti detrás. Al terminar respiras hondo y miras tu silla de oficina con otros ojos.
+Anna Karénina|Lev Tolstói|3|7|psicologia|Anna Karenina|Empieza con la mejor frase sobre familias que se ha escrito. Las ochocientas páginas siguientes la demuestran.
+Guerra y paz|Lev Tolstói|4|12|historia|War and Peace|El libro que todo el mundo dice que leerá en verano. Tiene cientos de personajes y al final los echas de menos a todos.
+La muerte de Iván Ilich|Lev Tolstói|2|1|filosofia-practica|The Death of Ivan Ilyich|Un señor con una vida correctísima descubre, tarde, que eso no era vivir. Breve como una bofetada, y así de útil.
+Los hermanos Karamázov|Fiódor Dostoievski|4|10|filosofia|The Brothers Karamazov|Un padre insufrible, tres hermanos y la pregunta de si todo está permitido. Es una novela policiaca con Dios de testigo.
+El idiota|Fiódor Dostoievski|4|7|psicologia|The Idiot|Dostoievski suelta a un hombre completamente bueno en la alta sociedad. Imagínate cómo le va.
+Memorias del subsuelo|Fiódor Dostoievski|3|1|filosofia|Notes from Underground|El primer comentarista tóxico de la literatura, y con razones. Te reirás de él hasta que te reconozcas.
+Noches blancas|Fiódor Dostoievski|1|1|-|White Nights|Cuatro noches, dos desconocidos y una ilusión enorme. Para quien se haya montado una película entera con una conversación.
+El maestro y Margarita|Mijaíl Bulgákov|3|4|ciencia-ficcion|The Master and Margarita|El diablo visita el Moscú soviético con un gato enorme que bebe vodka. Satírica, prohibida durante años y absolutamente loca.
+Pedro Páramo|Juan Rulfo|3|1|-|Pedro Páramo|Un hijo busca a su padre en un pueblo donde pasa algo raro con los vecinos. Poco más de cien páginas que hay que leer dos veces.
+El llano en llamas|Juan Rulfo|2|1|-|The Burning Plain|Cuentos secos como la tierra que cuentan. Rulfo publicó poquísimo porque no le hacía falta más.
+Ficciones|Jorge Luis Borges|3|2|filosofia|Ficciones|Bibliotecas infinitas y libros que no existen, en diez páginas cada uno. Borges te hace sentir listo y tonto en la misma frase.
+El Aleph|Jorge Luis Borges|3|2|filosofia|The Aleph|Un punto en un sótano desde el que se ve el universo entero. Tú en el tuyo tienes la bici estática.
+Rayuela|Julio Cortázar|4|5|filosofia|Hopscotch|Una novela que puedes leer en dos órdenes, o rendirte en ambos. Está para tu época bohemia, tengas la edad que tengas.
+Bestiario|Julio Cortázar|2|1|-|Bestiary|Alguien vomita conejitos y lo cuenta con total normalidad. Si no sabes por dónde entrar a Cortázar, por el conejito.
+La ciudad y los perros|Mario Vargas Llosa|3|3|-|The Time of the Hero|Un colegio militar, un robo y muchos adolescentes jugando a ser duros. Dicen que los militares quemaron ejemplares: no hay mejor contraportada.
+La fiesta del Chivo|Mario Vargas Llosa|2|4|historia|The Feast of the Goat|Los últimos días de un dictador, contados con un pulso que da miedo. Un thriller, solo que pasó.
+Conversación en La Catedral|Mario Vargas Llosa|4|6|politica|Conversation in the Cathedral|¿En qué momento se había jodido el Perú? La pregunta abre la novela y nadie la ha contestado. Exigente y enorme.
+El amor en los tiempos del cólera|Gabriel García Márquez|2|3|-|Love in the Time of Cholera|Él espera más de cincuenta años a que ella quede libre. Romántico o para pedir una orden de alejamiento: decide tú.
+Crónica de una muerte anunciada|Gabriel García Márquez|1|1|misterio|Chronicle of a Death Foretold|Todo el pueblo sabe que lo van a matar, menos él. Lo sabes desde la primera línea y aun así te comes las uñas.
+El coronel no tiene quien le escriba|Gabriel García Márquez|1|1|-|No One Writes to the Colonel|Un hombre espera una carta que no llega y no pierde la dignidad. La última palabra es de las mejores de la literatura.
+La casa de los espíritus|Isabel Allende|2|3|historia|The House of the Spirits|Tres generaciones, fantasmas y muy mal genio. Como tu familia en Navidad, pero con mejor prosa.
+El túnel|Ernesto Sabato|2|1|psicologia|The Tunnel|El narrador te dice en la primera línea a quién ha matado. Lo demás es ver a un obsesivo razonar, y da escalofríos lo bien que razona.
+Los detectives salvajes|Roberto Bolaño|4|6|-|The Savage Detectives|Poetas sin obra persiguiendo a una poeta sin rastro. Medio siglo de gente contándolo y todos te caen regular y te encantan.
+2666|Roberto Bolaño|4|10|misterio|2666|Cinco novelas en una, y ninguna te deja tranquilo. Es larga, oscura y de esas que dividen la vida lectora en antes y después.
+Nada|Carmen Laforet|1|2|-|Nada|Una chica llega a Barcelona con ilusión y aterriza en casa de una familia de pesadilla. Laforet lo escribió con veintipocos, por si querías sentirte mal.
+La colmena|Camilo José Cela|3|2|historia|The Hive|Cientos de personajes pasando frío en el Madrid de posguerra. No hay protagonista: el protagonista es el hambre.
+La familia de Pascual Duarte|Camilo José Cela|2|1|psicologia|The Family of Pascual Duarte|«Yo, señor, no soy malo», empieza diciendo. Luego lees lo que hizo. La literatura española no se había puesto tan bestia en años.
+El camino|Miguel Delibes|1|1|-|The Path|Un niño pasa la última noche en su pueblo antes de irse a estudiar. Aunque seas de ciudad, sales con pueblo.
+Los santos inocentes|Miguel Delibes|2|1|politica|The Holy Innocents|Cómo se humilla a la gente con buenos modales. Milana bonita, y tú con ganas de entrar en la novela a decir cuatro cosas.
+Cinco horas con Mario|Miguel Delibes|3|2|psicologia|Five Hours with Mario|Una viuda le echa la bronca a su marido muerto durante toda la noche. Él ya no puede contestar, que era justo lo que ella quería.
+Fortunata y Jacinta|Benito Pérez Galdós|4|10|historia|Fortunata and Jacinta|Dos mujeres, un señorito inútil y todo Madrid mirando. Galdós escribía series de ocho temporadas antes de que existiera la tele.
+La Regenta|Leopoldo Alas «Clarín»|4|9|psicologia|La Regenta|Una ciudad de provincias entera dedicada a vigilar a una mujer. Vetusta sigue existiendo: ahora tiene grupo de Facebook.
+Luces de bohemia|Ramón María del Valle-Inclán|3|1|-|Bohemian Lights|La última noche de un poeta ciego por un Madrid absurdo. Aquí se inventó el esperpento, y España no ha dejado de practicarlo.
+La casa de Bernarda Alba|Federico García Lorca|2|1|-|The House of Bernarda Alba|Cinco hijas encerradas, ocho años de luto y un hombre al que nunca se ve. Lorca monta un volcán en un salón.
+Romancero gitano|Federico García Lorca|2|1|-|Gypsy Ballads|Lunas, navajas y verde que te quiero verde. Lorca suena bien hasta cuando no sabes qué está pasando.
+Campos de Castilla|Antonio Machado|2|1|-|Fields of Castile|Machado mira un campo seco y te explica la vida. Tú miras un campo seco y buscas gasolinera.
+Veinte poemas de amor y una canción desesperada|Pablo Neruda|1|1|-|Twenty Love Poems and a Song of Despair|Neruda tenía unos diecinueve años cuando lo escribió. Tú a esa edad mandabas emoticonos. Aprovéchalo para copiar, con discreción.
+Lazarillo de Tormes|Anónimo|2|1|historia|Lazarillo de Tormes|Un crío sobrevive a base de engañar a amos aún peores que él. El anónimo más divertido del siglo XVI, y no firmó por algo.
+La Celestina|Fernando de Rojas|3|2|-|Celestina|Dos jóvenes enamorados y una señora que cobra por arreglarlo. Hoy sería una aplicación con suscripción.
+La vida es sueño|Pedro Calderón de la Barca|3|1|filosofia|Life Is a Dream|¿Y si todo fuera un sueño? Calderón se lo preguntó siglos antes que «Matrix», y en verso.
+Hamlet|William Shakespeare|3|2|psicologia|Hamlet|Un príncipe con ansiedad tiene que tomar una decisión. Tarda cinco actos. Si alguna vez has dudado ante un menú, es tu obra.
+Macbeth|William Shakespeare|2|1|politica|Macbeth|Un matrimonio ambicioso asciende muy deprisa y duerme muy mal. El mejor curso de liderazgo en negativo.
+Romeo y Julieta|William Shakespeare|2|1|-|Romeo and Juliet|Se conocen el domingo y el jueves están muertos. No es la historia de amor ideal, es la peor semana de la literatura.
+Odisea|Homero|3|4|historia|The Odyssey|Un hombre tarda diez años en volver a casa y trae excusas maravillosas. Todas las historias de viajes salen de aquí.
+Ilíada|Homero|4|5|historia|The Iliad|Una guerra entera se tuerce porque Aquiles se enfada. Casi tres mil años y seguimos yendo a reuniones con gente así.
+Edipo rey|Sófocles|2|1|psicologia|Oedipus Rex|Un rey investiga un crimen y no le va a gustar quién es el culpable. El primer policiaco, y el más incómodo.
+Fausto|Johann Wolfgang von Goethe|4|4|filosofia|Faust|Un sabio vende su alma porque sabe de todo y no disfruta de nada. Ojo tú con esta web.
+Las penas del joven Werther|Johann Wolfgang von Goethe|2|1|psicologia|The Sorrows of Young Werther|El desamor más famoso de Alemania: media Europa se puso a vestir como él. Intenso, muy intenso.
+La montaña mágica|Thomas Mann|4|10|filosofia|The Magic Mountain|Un joven va tres semanas a visitar a su primo a un sanatorio y se queda siete años. Con la lectura te puede pasar algo parecido.
+Muerte en Venecia|Thomas Mann|3|1|arte|Death in Venice|Un escritor serísimo pierde la cabeza en una playa. Mann logra que la belleza dé más miedo que el cólera.
+El lobo estepario|Hermann Hesse|3|2|psicologia|Steppenwolf|Para quien se siente medio persona, medio lobo y un poco cansado de las dos mitades. Hesse aclaró que era una historia con esperanza.
+Demian|Hermann Hesse|2|1|psicologia|Demian|Hesse cuenta lo que cuesta llegar a ser uno mismo. Ideal a los diecisiete, y muy recomendable si a los treinta y siete sigues en ello.
+Carta de una desconocida|Stefan Zweig|1|1|-|Letter from an Unknown Woman|Ella lo amó toda la vida; él no sabe ni quién es. Se lee en una tarde y te arruina la noche.
+Novela de ajedrez|Stefan Zweig|1|1|psicologia|Chess Story|Un hombre se salva de volverse loco gracias a un libro de ajedrez, y casi se vuelve loco por el ajedrez. Cien páginas perfectas.
+La peste|Albert Camus|2|2|filosofia|The Plague|Una ciudad en cuarentena, médicos agotados y gente negando lo evidente. Escrito en 1947; tú lo leerás con experiencia de campo.
+Viaje al fin de la noche|Louis-Ferdinand Céline|4|5|historia|Journey to the End of the Night|Céline está enfadado con todo el mundo y lo escribe de maravilla. El personaje era poco recomendable; la novela, mucho.
+Por el camino de Swann|Marcel Proust|4|6|psicologia|Swann's Way|Un señor moja una magdalena y recuerda siete tomos. Este es el primero: puedes parar aquí con la cabeza alta.
+La señora Dalloway|Virginia Woolf|3|2|psicologia|Mrs Dalloway|Una mujer sale a comprar flores y en un solo día cabe una vida. Woolf entra en las cabezas sin llamar.
+Ulises|James Joyce|4|12|-|Ulysses|Un día cualquiera en Dublín, con la mayor dificultad posible. Lo he puesto para que puedas decir que lo tienes en la lista.
+El gran Gatsby|F. Scott Fitzgerald|1|1|-|The Great Gatsby|Fiestas, champán y un hombre que lo tiene todo menos lo que quería. Cortito, brillante y con resaca.
+Las uvas de la ira|John Steinbeck|2|4|politica|The Grapes of Wrath|Una familia arruinada cruza el país buscando trabajo. Steinbeck escribe con tanta rabia y cariño que te sientas a su mesa.
+De ratones y hombres|John Steinbeck|1|1|-|Of Mice and Men|Dos amigos y un sueño modestísimo: una granja con conejos. Te lo digo ya: no te encariñes. Te vas a encariñar.
+El ruido y la furia|William Faulkner|4|4|psicologia|The Sound and the Fury|El primer capítulo no lo entiende nadie a la primera, y es a propósito. Sigue: cuando encaja, es de lo mejor que leerás.
+Moby Dick|Herman Melville|4|7|filosofia|Moby-Dick|Un capitán con un problema personal con una ballena. Hay capítulos enteros de tipos de cetáceos: respira, forman parte del viaje.
+Las aventuras de Huckleberry Finn|Mark Twain|2|3|historia|Adventures of Huckleberry Finn|Un niño que se cree malo por hacer lo correcto. Twain te hace reír y, cuando bajas la guardia, te da.
+El señor de las moscas|William Golding|1|2|politica|Lord of the Flies|Unos niños naufragan sin adultos y tardan nada en montar un desastre. Lo entenderá cualquiera que haya hecho un cumpleaños.
+La naranja mecánica|Anthony Burgess|2|2|psicologia|A Clockwork Orange|¿Es mejor un malo libre que un bueno a la fuerza? La pregunta es incómoda, y la jerga inventada se te pega.
+Lolita|Vladimir Nabokov|4|3|psicologia|Lolita|Un hombre despreciable cuenta su crimen con una prosa bellísima, para que lo perdones. No lo hagas: ahí está la trampa y la lección.
+Trilogía de Nueva York|Paul Auster|2|3|misterio|The New York Trilogy|Un hombre coge una llamada que no era para él y pierde hasta el nombre. Policiaca, pero el desaparecido eres tú.
+Tokio blues|Haruki Murakami|1|3|-|Norwegian Wood|Universitarios tristes, discos y mucho paseo. Murakami sin gatos que hablan: ideal para probar.
+Kafka en la orilla|Haruki Murakami|2|4|-|Kafka on the Shore|Aquí sí hay gatos que hablan, y llueven peces. No busques la explicación; ya la buscaron otros y volvieron con hambre.
+Nunca me abandones|Kazuo Ishiguro|1|2|ciencia-ficcion|Never Let Me Go|Un internado inglés muy agradable donde nadie dice lo que pasa. Cuanto menos sepas antes de abrirlo, mejor. Yo ya me callo.
+Los restos del día|Kazuo Ishiguro|2|2|historia|The Remains of the Day|Un mayordomo tan profesional que se le pasa la vida sin quejarse. Terminas queriendo llamar a alguien y decirle algo.
+Ensayo sobre la ceguera|José Saramago|2|3|filosofia|Blindness|Todo el mundo se queda ciego y la educación dura unos tres días. Saramago puntúa como quiere, y al cabo de un rato tú también respiras así.
+Libro del desasosiego|Fernando Pessoa|4|5|filosofia|The Book of Disquiet|El diario de un contable que sueña mucho y vive poco. Ábrelo por donde quieras: siempre hay una frase que te conoce.
+La insoportable levedad del ser|Milan Kundera|3|2|filosofia|The Unbearable Lightness of Being|Amores, tanques y la duda de si algo importa si solo pasa una vez. Quedas muy interesante leyéndolo en una cafetería.
+Si una noche de invierno un viajero|Italo Calvino|3|2|-|If on a winter's night a traveler|El protagonista eres tú, intentando leer este libro sin que te dejen. Calvino se divierte muchísimo, y se contagia.
+El barón rampante|Italo Calvino|1|2|filosofia-practica|The Baron in the Trees|Un niño se enfada con su familia, se sube a un árbol y no vuelve a bajar. La rabieta más coherente de la historia.
+La conciencia de Zeno|Italo Svevo|3|4|psicologia|Zeno's Conscience|Un hombre lleva la vida entera fumándose «el último cigarrillo». La mejor novela sobre engañarse a uno mismo.
+El nombre de la rosa|Umberto Eco|3|5|misterio|The Name of the Rose|Monjes muertos en una abadía y un fraile que investiga como Sherlock. Eco puso las cien primeras páginas difíciles a propósito. Aguanta.
+Memorias de Adriano|Marguerite Yourcenar|3|3|historia|Memoirs of Hadrian|Un emperador enfermo escribe una carta y te explica el poder, el amor y el cuerpo. Parece que Yourcenar lo entrevistó.
+La carretera|Cormac McCarthy|2|2|ciencia-ficcion|The Road|Un padre y un hijo caminan por el fin del mundo. No hay chiste posible. Hay, eso sí, mucho amor.
+Meridiano de sangre|Cormac McCarthy|4|4|historia|Blood Meridian|El oeste sin héroes, con el villano más aterrador que he puesto en esta estantería. Bellísimo y brutal: no apto para la siesta.
+Beloved|Toni Morrison|3|3|historia|Beloved|Una casa encantada por algo peor que un fantasma: el pasado. Morrison escribe sobre la esclavitud y no te deja mirar a otro lado.
+Todo se desmorona|Chinua Achebe|2|2|historia|Things Fall Apart|Un hombre muy duro ve cómo su mundo se rompe con la llegada de otro. La novela que muchos lectores europeos no sabían que les faltaba.
+Stoner|John Williams|2|2|-|Stoner|La vida de un profesor al que no le pasa nada. Lo recomienda todo el que lo lee, y nadie sabe explicar por qué hace llorar.
+Soldados de Salamina|Javier Cercas|1|2|historia|Soldiers of Salamis|Un soldado encuentra a un enemigo escondido y no dispara. Cercas se obsesiona con saber por qué, y te lo pega.
+Patria|Fernando Aramburu|1|4|historia|Homeland|Dos familias amigas y lo que ETA hizo con ellas. Se devora, duele y ayuda a hablar de lo que costaba hablar.
+Corazón tan blanco|Javier Marías|3|3|psicologia|A Heart So White|Marías puede estar dos páginas en una frase y no quieres que acabe. Sobre lo que es mejor no saber de tu propia familia.
+La sombra del viento|Carlos Ruiz Zafón|1|4|misterio|The Shadow of the Wind|Un cementerio de libros olvidados, una Barcelona con niebla y un malo de los de antes. Responsable de miles de visitas guiadas.
+La tregua|Mario Benedetti|1|1|-|The Truce|Un viudo a punto de jubilarse se enamora y estrena vida. Benedetti te da ternura y luego te pasa la factura.
+Como agua para chocolate|Laura Esquivel|1|1|-|Like Water for Chocolate|Tita cocina lo que siente y los invitados lo padecen. Trae recetas: no me hago responsable de los efectos.
+Middlemarch|George Eliot|4|10|psicologia|Middlemarch|Un pueblo entero de gente que se casa mal. Eliot los entiende a todos, incluso al marido insoportable, y eso es mucho entender.
+Emma|Jane Austen|2|5|-|Emma|Emma se dedica a emparejar a sus amistades y no acierta ni una. Todos conocemos a una Emma; algunas mañanas, somos ella.
+Mujercitas|Louisa May Alcott|1|4|-|Little Women|Cuatro hermanas, poco dinero y mucho carácter. Jo sigue convirtiendo a gente en escritora sin pedir permiso.
+David Copperfield|Charles Dickens|2|9|-|David Copperfield|Huérfano, padrastro horrible y secundarios inolvidables. Dickens decía que era su hijo favorito, y no se lo ocultaba a los demás.
+Canción de Navidad|Charles Dickens|1|1|economia|A Christmas Carol|Un tacaño recibe la visita de tres fantasmas y cambia de vida en una noche. El programa de desarrollo personal más rápido que conozco.
+Las almas muertas|Nikolái Gógol|3|5|politica|Dead Souls|Un estafador compra campesinos muertos para parecer rico. Una burbuja financiera del siglo XIX con muchísima risa.
+Oblómov|Iván Goncharov|3|6|psicologia|Oblomov|Un hombre tarda más de cien páginas en levantarse de la cama. Por fin, representación.
+Padres e hijos|Iván Turguénev|2|3|politica|Fathers and Sons|El hijo vuelve de la universidad sin creer en nada y lo explica en la cena. Rusia, 1862, o tu casa el domingo pasado.
+El doctor Zhivago|Borís Pasternak|3|7|historia|Doctor Zhivago|Amor y revolución con mucha nieve. A Pasternak le dieron el Nobel y le obligaron a rechazarlo: ya da idea del éxito.
+Vida y destino|Vasili Grossman|4|12|historia|Life and Fate|El KGB no detuvo al autor: detuvo el libro. Es la «Guerra y paz» del siglo XX y no hay broma que le haga sombra.
+Suite francesa|Irène Némirovsky|2|5|historia|Suite Française|Cómo se comporta la gente elegante cuando hay que huir. Un manuscrito que durmió décadas en una maleta.
+El tambor de hojalata|Günter Grass|4|8|historia|The Tin Drum|Un niño decide no crecer y rompe cristales a gritos. Visto cómo estaban los adultos en Alemania, tenía su lógica.
+El hombre sin atributos|Robert Musil|4|16|filosofia|The Man Without Qualities|Mil y pico páginas inacabadas sobre un hombre que no se decide. Coherente hasta el final, o hasta la falta de él.
+Eneida|Virgilio|4|6|historia|The Aeneid|Un superviviente de Troya carga con su padre a la espalda y funda lo que será Roma. Virgilio pidió que la quemaran. No le hicieron caso, menos mal.
+Decamerón|Giovanni Boccaccio|3|8|historia|The Decameron|Diez jóvenes huyen de la peste y se cuentan historias picantes. El confinamiento mejor aprovechado que se recuerda.
+Los viajes de Gulliver|Jonathan Swift|2|4|politica|Gulliver's Travels|Te lo vendieron como un cuento y es un señor furioso con toda la humanidad. La guerra es por cómo se casca un huevo.
+Robinson Crusoe|Daniel Defoe|2|4|economia|Robinson Crusoe|Veintiocho años en una isla y monta contabilidad, granja y horario. El autónomo definitivo.
+Cándido|Voltaire|1|1|filosofia|Candide|A Cándido le pasa de todo mientras su maestro insiste en que vivimos en el mejor de los mundos. La respuesta más cruel al pensamiento positivo.
+Tristram Shandy|Laurence Sterne|4|8|-|Tristram Shandy|El narrador quiere contar su vida y tarda varios tomos en nacer. En 1759 ya había alguien trolleando a la novela.
+El corazón de las tinieblas|Joseph Conrad|3|2|historia|Heart of Darkness|Un viaje río arriba hacia lo peor que somos. Cien páginas densas como la selva que describen.
+Al faro|Virginia Woolf|4|4|psicologia|To the Lighthouse|Una familia planea ir a un faro. Tardan diez años y medio libro. Lo importante ocurre mientras tanto, como siempre.
+Una habitación propia|Virginia Woolf|2|2|politica|A Room of One's Own|Para escribir hacen falta dinero y una puerta que cierre. Un siglo después, el precio del alquiler le da la razón.
+Fiesta|Ernest Hemingway|2|3|-|The Sun Also Rises|Unos extranjeros se van a San Fermín a beber para olvidar. Hemingway inventó sin querer un problema turístico.
+Por quién doblan las campanas|Ernest Hemingway|2|6|historia|For Whom the Bell Tolls|Un americano, un puente y tres días de Guerra Civil. Con frases cortas. Como esta.
+Trópico de Cáncer|Henry Miller|3|4|-|Tropic of Cancer|Un americano sin un duro en París, con mucha hambre de todo. Estuvo prohibido décadas, que es la mejor campaña posible.
+En el camino|Jack Kerouac|2|4|-|On the Road|Unos amigos cruzan Estados Unidos sin plan ni GPS. A los veinte quieres irte; a los cuarenta piensas en quién paga la gasolina.
+La conjura de los necios|John Kennedy Toole|1|5|-|A Confederacy of Dunces|Ignatius es glotón, pedante e insoportable, y lo adoras. El libro más divertido de esta estantería, y lo digo sabiendo lo que me juego.
+Trampa 22|Joseph Heller|3|6|historia|Catch-22|Si pides que te declaren loco para no combatir, es que estás cuerdo. La burocracia militar explicada como lo que es: un chiste negro.
+La campana de cristal|Sylvia Plath|2|3|psicologia|The Bell Jar|Una chica brillante se va apagando y lo cuenta con una lucidez que asusta. Tiene humor, del que duele.
+Pastoral americana|Philip Roth|3|6|historia|American Pastoral|Un hombre perfecto con una vida perfecta y una hija que pone una bomba. El sueño americano, con goteras.
+Ruido de fondo|Don DeLillo|3|4|filosofia|White Noise|Un catedrático de «estudios sobre Hitler» tiene pánico a morirse y va mucho al supermercado. Te reirás en el pasillo de los cereales.
+La broma infinita|David Foster Wallace|4|16|psicologia|Infinite Jest|Mil páginas, cientos de notas y una película tan entretenida que mata. Como tu móvil, pero con tenis.
+Middlesex|Jeffrey Eugenides|2|6|historia|Middlesex|Una saga griega que empieza con un secreto de familia y acaba en Detroit. Quien la cuenta nació dos veces, y lo explica en la primera frase.
+Las correcciones|Jonathan Franzen|3|7|psicologia|The Corrections|Una madre quiere reunir a sus hijos por Navidad. Parece poca cosa, hasta que conoces a los hijos.
+La vegetariana|Han Kang|2|2|psicologia|The Vegetarian|Una mujer deja de comer carne y su familia se desmorona. No va de dietas. Ojalá fuera de dietas.
+Pachinko|Min Jin Lee|1|6|historia|Pachinko|Cuatro generaciones de una familia coreana en Japón. Quinientas páginas que se van volando y te dejan sin parientes nuevos.
+Cometas en el cielo|Khaled Hosseini|1|4|historia|The Kite Runner|Dos niños, una cometa y una culpa que dura años. Prepara pañuelos: el autor va a por ti y no lo disimula.
+La elegancia del erizo|Muriel Barbery|1|3|filosofia|The Elegance of the Hedgehog|Una portera que lee a Tolstói a escondidas para que los vecinos no se enteren. Mira bien a quien te da los buenos días.
+La amiga estupenda|Elena Ferrante|1|4|-|My Brilliant Friend|La amistad entre dos niñas de Nápoles, con su amor y su envidia. Empiezas el primero y desapareces cuatro tomos.
+El Gatopardo|Giuseppe Tomasi di Lampedusa|2|3|historia|The Leopard|«Si queremos que todo siga como está, es necesario que todo cambie». Más citada en política que leída: ponle remedio.
+Seda|Alessandro Baricco|1|1|-|Silk|Un hombre viaja a Japón a por gusanos y vuelve con un silencio. Cien páginas con más blanco que tinta, y suficientes.
+El desierto de los tártaros|Dino Buzzati|2|3|filosofia|The Tartar Steppe|Un militar espera toda la vida la gran batalla. Si llevas años esperando «el momento adecuado», léelo hoy.
+Bartleby, el escribiente|Herman Melville|1|1|filosofia|Bartleby, the Scrivener|«Preferiría no hacerlo». Un oficinista responde eso a todo y desarma al jefe. Ídolo.
+Hambre|Knut Hamsun|3|3|psicologia|Hunger|Un escritor sin comer camina por una ciudad y pierde la cabeza con mucho orgullo. Léelo después de merendar.
+Los girasoles ciegos|Alberto Méndez|2|1|historia|Blind Sunflowers|Cuatro derrotas de posguerra en poco más de cien páginas. El único libro que publicó su autor, y le bastó.
+El jinete polaco|Antonio Muñoz Molina|3|7|historia|-|Una pareja reconstruye un siglo de un pueblo de Jaén a base de fotos y cama. La memoria nunca había tenido frases tan largas.
+Tiempo de silencio|Luis Martín-Santos|4|5|politica|Time of Silence|Un científico, unos ratones y el Madrid más triste de los cuarenta. Exige, pero es un antes y un después en la novela española.
+Últimas tardes con Teresa|Juan Marsé|2|5|politica|-|Un ladrón de motos se hace pasar por obrero revolucionario ante una niña bien. Barcelona, años cincuenta: postureo político pionero.
+Réquiem por un campesino español|Ramón J. Sender|2|1|historia|Requiem for a Spanish Peasant|Un cura espera para decir una misa a la que no va casi nadie. Cien páginas sobre lo que callar cuesta.
+La verdad sobre el caso Savolta|Eduardo Mendoza|2|5|misterio|The Truth about the Savolta Case|Pistoleros, patronos y anarquistas en la Barcelona de 1917. Mendoza ya se reía, pero aún lo disimulaba.
+Sin noticias de Gurb|Eduardo Mendoza|1|1|-|No Word from Gurb|Un extraterrestre busca a su compañero en Barcelona y come churros por kilos. Prohibido leerlo en el metro si te da vergüenza reírte.
+Bomarzo|Manuel Mujica Lainez|4|8|arte|Bomarzo|Un duque jorobado del Renacimiento cuenta su vida entre monstruos de piedra. Prosa con más oro que un retablo.
+Demasiada felicidad|Alice Munro|2|4|psicologia|Too Much Happiness|Munro mete una novela entera en treinta páginas. Lees un cuento y necesitas dar un paseo.
+Catedral|Raymond Carver|2|3|-|Cathedral|Gente corriente a la que casi no le pasa nada, y te deja hecho polvo. El último cuento merece por sí solo el libro.
+Cuentos de amor de locura y de muerte|Horacio Quiroga|2|2|misterio|-|El título lo avisa todo, y se queda corto. Hay uno con una almohada: cambiarás la tuya.
+La invención de Morel|Adolfo Bioy Casares|2|1|ciencia-ficcion|The Invention of Morel|Un fugitivo en una isla se enamora de una mujer que no le hace ni caso. Hay un motivo buenísimo, y no es él.
+Boquitas pintadas|Manuel Puig|2|3|-|Heartbreak Tango|Un folletín contado con cartas, agendas y partes médicos. Cotilleo de pueblo con premio de alta literatura.
+Temporada de huracanes|Fernanda Melchor|4|3|misterio|Hurricane Season|Frases de varias páginas que te arrastran por el pelo. Violenta y magistral: avisado quedas.
+Nuestra parte de noche|Mariana Enriquez|2|8|misterio|Our Share of Night|Una secta, un padre médium y una casa que mejor no visitar. Terror argentino con dictadura al fondo, que ya daba bastante.
+Lincoln in the Bardo|George Saunders|3|4|historia|=|El presidente llora a su hijo y un cementerio entero de fantasmas opina. Rarísimo, tierno y con más de ciento cincuenta voces.
+A Little Life|Hanya Yanagihara|3|8|psicologia|=|Cuatro amigos en Nueva York y el sufrimiento a cucharadas. Hay lectores que lo adoran y lectores que piden daños y perjuicios.
+Normal People|Sally Rooney|1|2|psicologia|=|Dos personas que se quieren y no se lo dicen con claridad durante todo un libro. Austen, pero con mensajes de texto.
+The Secret History|Donna Tartt|2|6|misterio|=|Unos estudiantes de griego clásico cometen un asesinato y te lo dicen en la primera página. Demasiado latín y pocas horas de sol.
+The Goldfinch|Donna Tartt|2|9|arte|=|Un niño sale de un museo con un cuadro que no debería tener. Ochocientas páginas con el corazón en la mochila.
+White Teeth|Zadie Smith|2|6|historia|=|Dos familias, tres generaciones y todo el caos del norte de Londres. La escribió con veintipocos, por si hoy te sentías productivo.
+Never Mind|Edward St Aubyn|3|1|psicologia|=|Aristócratas crueles con diálogos brillantes. Dan ganas de reír y de llamar a los servicios sociales, a la vez.
+The Importance of Being Earnest|Oscar Wilde|1|1|-|=|Dos señoritos fingen llamarse Ernesto para ligar. Cada frase es mejor que toda tu semana.
+Three Men in a Boat|Jerome K. Jerome|1|2|-|=|Tres amigos y un perro van de excursión y no saben abrir una lata de piña. En 1889 el humor ya estaba terminado.
+Tomorrow, and Tomorrow, and Tomorrow|Gabrielle Zevin|1|4|tecnologia|=|Dos amigos crean videojuegos durante treinta años. Es de amistad, de trabajo y de no decirse las cosas a tiempo.

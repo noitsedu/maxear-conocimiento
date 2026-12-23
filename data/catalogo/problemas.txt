@@ -1,0 +1,32 @@
+# título|autor|tramo|semanas|segundo tema (o -)|título en inglés (- no hay, = el libro solo está en inglés)|por qué está aquí
+El arte de pensar|Rolf Dobelli|1|2|psicologia|The Art of Thinking Clearly|Cincuenta y dos errores de pensamiento, a uno por semana. Cometerás el del autobús antes de acabar el índice.
+Super Thinking|Gabriel Weinberg y Lauren McCann|1|3|-|=|Un cajón de herramientas mentales de todas las disciplinas. Como una navaja suiza, pero sin que te la quiten en el aeropuerto.
+The Great Mental Models|Shane Parrish y Rhiannon Beaubien|1|2|filosofia-practica|=|Modelos para pensar mejor, empezando por «el mapa no es el territorio». Dedicado a quien ha acabado en un lago siguiendo el GPS.
+Poor Charlie's Almanack|Charles T. Munger|2|4|finanzas|=|La sabiduría del socio de Buffett, que era aún más borde y más divertido. «Invierte, siempre invierte»: hablaba de darles la vuelta a los problemas.
+Seeking Wisdom|Peter Bevelin|2|3|finanzas|=|De Darwin a Munger, un catálogo de maneras de equivocarse. Muy completo: me he encontrado en casi todas.
+Thinking in Systems|Donella H. Meadows|2|3|ciencia|=|Por qué arreglas una cosa y se estropean tres. La culpa es del sistema, y ahora podrás decirlo con diagramas.
+How to Solve It: Modern Heuristics|Zbigniew Michalewicz y David B. Fogel|4|6|tecnologia|=|Pólya para la era de los ordenadores, con acertijos entre capítulos. Te engancha con el juego y te cuela los algoritmos.
+The Art and Craft of Problem Solving|Paul Zeitz|3|8|matematicas|=|Zeitz entrena a gente para las olimpiadas matemáticas y trata los problemas como montañas. Sudarás sin salir de la silla.
+Problem-Solving Strategies|Arthur Engel|4|12|matematicas|=|Más de mil problemas de olimpiada ordenados por estrategia. Para masoquistas con lápiz.
+Thinking Mathematically|John Mason, Leone Burton y Kaye Stacey|2|4|matematicas|=|Un libro que te anima a atascarte, porque ahí empieza lo bueno. El único sitio donde se felicita por no saber seguir.
+Mathematical Circles|Dmitri Fomin, Sergey Genkin e Ilia Itenberg|2|6|matematicas|=|Los problemas con los que se divertían los chavales de Leningrado por la tarde. Tú tenías extraescolares de judo.
+Solving Mathematical Problems|Terence Tao|3|3|matematicas|=|Lo escribió con quince años, y hoy tiene una medalla Fields. Explica cómo piensa, no cómo se cura el complejo de inferioridad.
+Lateral Thinking|Edward de Bono|1|2|desarrollo-personal|=|Si el agujero está mal puesto, cavar más hondo no ayuda. De aquí sale lo de «pensar de lado».
+Seis sombreros para pensar|Edward de Bono|1|1|negocios|Six Thinking Hats|Cada uno se pone un sombrero imaginario y la reunión, milagrosamente, avanza. Ridículo durante dos minutos y útil durante años.
+Bulletproof Problem Solving|Charles Conn y Robert McLean|2|3|negocios|=|El método de los consultores en siete pasos, sin pagar la factura del consultor. Los árboles lógicos crecen solos.
+The McKinsey Way|Ethan M. Rasiel|1|2|negocios|=|Cómo parte McKinsey un problema enorme en trocitos con viñetas. Incluye por qué lo resumen todo en el ascensor.
+The Pyramid Principle|Barbara Minto|3|4|negocios|=|Di primero la conclusión. El resto del libro son las razones. ¿Ves qué fácil?
+The Checklist Manifesto|Atul Gawande|1|2|ciencia|=|Una simple lista salva vidas en los quirófanos. Y tú volviendo al súper porque se te olvidó la leche.
+Decídete|Chip Heath y Dan Heath|1|3|psicologia|Decisive|La lista de pros y contras no funciona y aquí te dan algo mejor. Llevo tres semanas decidiendo si recomendarlo: sí.
+Algorithms to Live By|Brian Christian y Tom Griffiths|2|4|tecnologia|=|Cómo buscar piso, ordenar calcetines y dejar de mirar opciones, según la informática. La regla del 37 % vale la entrada.
+What If?|Randall Munroe|1|2|ciencia|=|Preguntas absurdas contestadas con física seria y monigotes. ¿Una pelota de béisbol casi a la velocidad de la luz? No queda estadio.
+Guesstimation|Lawrence Weinstein y John A. Adam|2|3|matematicas|=|Calcular lo que nadie sabe con una servilleta de bar. Al final aciertas más que el que buscó el dato mal.
+Are You Smart Enough to Work at Google?|William Poundstone|1|2|matematicas|=|Preguntas de entrevista tipo «te encogen y te meten en una batidora». Te deja listo para Google o para no querer ir.
+My Best Mathematical and Logic Puzzles|Martin Gardner|1|2|matematicas|=|Gardner puso a pensar a varias generaciones desde una revista. Prohibido mirar las soluciones hasta haber sufrido un poco.
+¡Ajá!|Martin Gardner|1|2|matematicas|aha! Insight|Problemas que parecen larguísimos hasta que se te enciende la bombilla. El título es el ruido que harás.
+What Is the Name of This Book?|Raymond Smullyan|1|3|filosofia|=|Caballeros que siempre dicen la verdad y pícaros que siempre mienten. Empiezas por un juego y acabas en Gödel sin haber firmado nada.
+Gödel, Escher, Bach|Douglas R. Hofstadter|4|14|matematicas|Gödel, Escher, Bach: An Eternal Golden Braid|Lógica, dibujos imposibles, fugas y una tortuga muy pesada. No sabrás explicar de qué va, pero querrás regalarlo.
+Piensa claro|Kiko Llaneras|1|2|estadistica|-|Ocho reglas para pensar con datos, de un periodista que hace exactamente eso. Te evitará compartir unas cuantas noticias.
+Range|David Epstein|1|3|desarrollo-personal|=|Defensa de quienes saben un poco de todo y han cambiado tres veces de plan. Mi libro favorito para excusar mi currículum.
+The Scout Mindset|Julia Galef|1|2|psicologia|=|¿Quieres tener razón o enterarte de lo que pasa? Galef te hace elegir, y lo hace con mucha amabilidad.
+Upstream|Dan Heath|1|2|negocios|=|En vez de sacar gente del río, ve a ver quién la está tirando. Prevenir da menos medallas y arregla más.
