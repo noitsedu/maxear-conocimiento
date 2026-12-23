@@ -1,36 +1,57 @@
-import { categorias } from "@/data/categorias";
+import externos from "@/data/catalogo.json";
 import { fichaDe } from "@/lib/fichas";
-import { libros } from "@/lib/libros";
-import type { Libro } from "@/lib/tipos";
+import { libros as casa } from "@/lib/libros";
+import { aspectoDe, type AspectoLibro } from "@/lib/portadas";
+import type { Ficha } from "@/lib/fichas";
+import type { CategoriaId, Libro } from "@/lib/tipos";
 
 // ─── El puente del catálogo ───────────────────────────────────────────────────
-// La máquina de listas solo habla con este archivo, nunca con libros.json directamente.
-// Hoy el catálogo son los 52 libros de la casa. El día que haya miles en una base de datos
-// externa, se escribe otro «Catalogo» con estas mismas dos funciones y se cambia la última línea.
+// Toda la web pide los libros aquí. Hoy salen de dos archivos: los 52 de la casa (con ficha larga
+// y portada real) y data/catalogo.json (cientos más, con resumen y portada diseñada).
+// Solo se usa en el servidor: al navegador llegan únicamente los libros que se van a ver.
 
-export type LibroCatalogo = Libro & {
-  tema: string; // nombre visible de la categoría
-  resumen: string; // una línea: de qué va
+export type LibroCatalogo = Libro & { resumen: string; deLaCasa: boolean };
+
+/** Un libro listo para la estantería. */
+export type Item = { libro: Libro; aspecto: AspectoLibro; ficha: Ficha; motivo?: string };
+
+// Segundo tema de algunos libros de la casa, para que aparezcan también en listas vecinas
+const TEMA2: Record<string, CategoriaId> = {
+  "el-extranjero": "filosofia",
+  siddhartha: "filosofia",
+  "la-metamorfosis": "psicologia",
+  "1984": "politica-economia",
+  "el-proceso": "derecho",
+  "matar-a-un-ruisenor": "literatura",
+  niebla: "filosofia",
+  "crimen-y-castigo": "psicologia",
+  "el-arbol-de-la-ciencia": "filosofia",
+  "momentos-estelares": "historia",
+  napoleon: "historia",
+  "prometeo-americano": "ciencia",
+  "el-cisne-negro": "finanzas",
+  "la-psicologia-del-dinero": "psicologia",
+  "el-hombre-en-busca-de-sentido": "filosofia",
+  "el-hombre-que-calculaba": "literatura",
+  "justicia": "filosofia",
+  sapiens: "ciencia",
 };
 
-export type Catalogo = {
-  /** Libros candidatos para una petición. Con un catálogo enorme, aquí se haría la búsqueda previa. */
-  candidatos(peticion: string): Promise<LibroCatalogo[]>;
-  /** Libros concretos, en el orden pedido. Los que no existen se omiten. */
-  porSlugs(slugs: string[]): Promise<LibroCatalogo[]>;
-};
+export const catalogo: LibroCatalogo[] = [
+  ...casa.map((l) => ({ ...l, tema2: TEMA2[l.slug], resumen: fichaDe(l.slug).subtitulo, deLaCasa: true })),
+  ...(externos as Omit<LibroCatalogo, "n" | "deLaCasa">[]).map((l) => ({ ...l, n: 0, deLaCasa: false })),
+];
 
-const deLaCasa: LibroCatalogo[] = libros.map((l) => ({
-  ...l,
-  tema: categorias[l.categoria].nombre,
-  resumen: fichaDe(l.slug).subtitulo,
-}));
+const indice = new Map(catalogo.map((l) => [l.slug, l]));
 
-const catalogoLocal: Catalogo = {
-  // Con 52 libros caben todos: se le enseñan enteros a la IA y elige ella
-  // (menos los que aún no tienen ficha escrita: no se recomienda lo que no se puede explicar)
-  candidatos: async () => deLaCasa.filter((l) => l.resumen),
-  porSlugs: async (slugs) => slugs.flatMap((s) => deLaCasa.find((l) => l.slug === s) ?? []),
-};
+/** Libros concretos, en el orden pedido y sin repetir. Los que no existen se omiten. */
+export const porSlugs = (slugs: string[]) => [...new Set(slugs)].flatMap((s) => indice.get(s) ?? []);
 
-export const catalogo: Catalogo = catalogoLocal;
+/** Prepara libros para la estantería. Con «numerar», el número del lomo es su posición en la lista. */
+export function aItems(libros: LibroCatalogo[], numerar = true): Item[] {
+  return libros.map(({ resumen, deLaCasa, ...libro }, i) => ({
+    libro: { ...libro, n: numerar ? i + 1 : libro.n },
+    aspecto: aspectoDe(libro),
+    ficha: deLaCasa ? fichaDe(libro.slug) : { subtitulo: resumen, texto: [] },
+  }));
+}

@@ -1,0 +1,44 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+Homo Deus|Yuval Noah Harari|1|2|tecnologia|Vencidos el hambre y las plagas, ¿qué querrá ser el ser humano?
+Breve historia del mundo|Ernst H. Gombrich|1|2|-|Toda la historia universal contada como un cuento, clara y sin fechas de más.
+Una breve historia de casi todo|Bill Bryson|1|4|ciencia|Del Big Bang a nosotros, con la curiosidad y el humor de alguien que también empezó sin saber nada.
+El infinito en un junco|Irene Vallejo|1|3|literatura|La aventura de los libros en la Antigüedad y de quienes los salvaron.
+Armas, gérmenes y acero|Jared Diamond|2|4|ciencia|Por qué unas sociedades conquistaron a otras: la respuesta empieza en la geografía.
+Colapso|Jared Diamond|3|5|ciencia|Por qué algunas civilizaciones se hundieron y otras supieron evitarlo.
+Las rutas de la seda|Peter Frankopan|3|5|politica-economia|La historia del mundo con el centro puesto en Asia.
+Los cañones de agosto|Barbara W. Tuchman|3|4|-|El primer mes de la Primera Guerra Mundial, decisión a decisión.
+Un espejo lejano|Barbara W. Tuchman|3|5|-|El siglo XIV: peste, guerra y caballeros en una Europa que se desmoronaba.
+Sonámbulos|Christopher Clark|4|6|politica-economia|Cómo Europa caminó hacia la guerra en 1914 sin que nadie la quisiera del todo.
+Stalingrado|Antony Beevor|2|4|-|La batalla que cambió la Segunda Guerra Mundial, vista desde los dos bandos.
+Berlín. La caída: 1945|Antony Beevor|2|4|-|El final del Tercer Reich entre los escombros de su capital.
+La guerra civil española|Antony Beevor|2|4|-|Un relato completo del conflicto y de sus protagonistas.
+La Segunda Guerra Mundial|Antony Beevor|3|6|-|El conflicto entero, de Asia a Europa, en un solo volumen.
+Postguerra|Tony Judt|4|8|politica-economia|Cómo Europa se levantó de las ruinas y llegó hasta hoy.
+Algo va mal|Tony Judt|2|2|politica-economia|Una defensa de lo público escrita con urgencia.
+Historia del siglo XX|Eric Hobsbawm|4|6|politica-economia|El siglo corto: de 1914 a la caída de la Unión Soviética.
+La era de la revolución|Eric Hobsbawm|4|4|politica-economia|Cómo la Revolución francesa y la industrial hicieron el mundo moderno.
+Tierras de sangre|Timothy Snyder|3|5|-|La Europa atrapada entre Hitler y Stalin, y los millones de civiles que murieron.
+Sobre la tiranía|Timothy Snyder|1|1|politica-economia|Veinte lecciones del siglo XX para defender la democracia.
+Si esto es un hombre|Primo Levi|2|2|biografia|El testimonio sobrio de un químico que sobrevivió a Auschwitz.
+Voces de Chernóbil|Svetlana Aleksiévich|2|3|ciencia|El accidente nuclear contado por quienes lo vivieron.
+La guerra no tiene rostro de mujer|Svetlana Aleksiévich|2|3|-|Las mujeres soviéticas que combatieron, por fin con voz propia.
+Koba el Temible|Martin Amis|3|3|politica-economia|Un escritor se enfrenta a los crímenes de Stalin y al silencio de los intelectuales.
+Los orígenes del totalitarismo|Hannah Arendt|4|8|politica-economia|Cómo nacieron los regímenes que quisieron controlarlo todo.
+El mundo de ayer|Stefan Zweig|2|3|biografia|La Europa culta y segura que desapareció con dos guerras, recordada por quien la perdió.
+Imperiofobia y leyenda negra|María Elvira Roca Barea|2|3|politica-economia|Una lectura polémica de la mala fama del Imperio español.
+Los enemigos del comercio|Antonio Escohotado|4|10|politica-economia|Una historia monumental de quienes vieron en la propiedad la raíz del mal.
+España invertebrada|José Ortega y Gasset|3|1|politica-economia|Por qué a España le cuesta tener un proyecto común, según Ortega.
+A sangre y fuego|Manuel Chaves Nogales|2|2|literatura|Relatos de la Guerra Civil escritos por alguien que no se casó con ningún bando.
+Los griegos y lo irracional|E. R. Dodds|4|3|filosofia|La cara oscura y mística de la cuna de la razón.
+Historia de la guerra del Peloponeso|Tucídides|4|6|politica-economia|Atenas contra Esparta: el primer gran análisis del poder y la guerra.
+Los nueve libros de la historia|Heródoto|3|6|-|Guerras, viajes y costumbres contados por el padre de la historia.
+Vidas de los doce césares|Suetonio|3|3|biografia|Los emperadores de Roma con sus virtudes, sus vicios y sus chismes.
+La guerra de las Galias|Julio César|3|3|biografia|Una campaña militar contada por el general que la ganó.
+Rubicón|Tom Holland|2|3|-|Los últimos años de la República romana, con ritmo de novela.
+El queso y los gusanos|Carlo Ginzburg|3|2|filosofia|La extraña cosmología de un molinero juzgado por la Inquisición.
+El otoño de la Edad Media|Johan Huizinga|4|4|arte|Cómo sentían, amaban y temían los europeos del siglo XV.
+La conquista de México|Hugh Thomas|3|6|-|El encuentro entre Cortés y Moctezuma, con todo detalle.
+Las venas abiertas de América Latina|Eduardo Galeano|2|3|politica-economia|Cinco siglos de saqueo contados con rabia y buena prosa.
+Verdadera historia de la conquista de la Nueva España|Bernal Díaz del Castillo|4|8|biografia|La conquista contada por un soldado que estuvo allí.
+1491. Una nueva historia de las Américas antes de Colón|Charles C. Mann|2|4|ciencia|Cómo era América antes de Colón, y era mucho más de lo que nos contaron.
+El amanecer de todo|David Graeber y David Wengrow|3|6|politica-economia|Una nueva historia de la humanidad que discute casi todo lo que creíamos.

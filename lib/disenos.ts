@@ -1,0 +1,41 @@
+import type { CategoriaId } from "@/lib/tipos";
+
+// ─── Portadas diseñadas ───────────────────────────────────────────────────────
+// Los libros sin portada real llevan una nuestra: una composición geométrica con los colores
+// de su tema. Todo se calcula a partir del nombre del libro, así que cada uno tiene siempre
+// la misma portada y nunca hay que dibujar nada a mano.
+
+export type Paleta = [fondo: string, tinta: string, color1: string, color2: string];
+
+const PALETAS: Record<CategoriaId, Paleta[]> = {
+  literatura: [["#7a1f2b", "#fbeee0", "#e8a87c", "#c94c4c"], ["#f3e9dc", "#3d1f1a", "#c0392b", "#e0a96d"], ["#2f3e46", "#f1ede2", "#e07a5f", "#81b29a"], ["#f7d9c4", "#3a1c2e", "#a63d57", "#f0997d"], ["#443850", "#f8ecdf", "#f2a65a", "#a26769"]],
+  filosofia: [["#1f2a44", "#f2ede1", "#d9a441", "#5c7aa8"], ["#ebe6d9", "#1d2433", "#2f4b7c", "#d08c60"], ["#26404a", "#f3efe4", "#e9c46a", "#6a9fb5"], ["#d9e0e6", "#1b263b", "#415a77", "#e09f3e"]],
+  historia: [["#955a1f", "#fff6e6", "#4a2c12", "#f0c987"], ["#efe2c6", "#3b2712", "#9c4a1a", "#c79a4b"], ["#4b3621", "#f7ead2", "#d99a3d", "#8a5a32"], ["#5b6b3f", "#f8f2df", "#dfb45b", "#2f3a22"]],
+  psicologia: [["#b0472d", "#fff4ec", "#f6bd8b", "#7a2718"], ["#f9dcc9", "#4a1d17", "#e76f51", "#f4a261"], ["#2c5f5d", "#f5efe3", "#f4a57b", "#8cc0a8"], ["#f2e3e1", "#432534", "#c1666b", "#e4b7a0"]],
+  "politica-economia": [["#38475a", "#f2f1ec", "#e0574a", "#8fa6bd"], ["#e9e7e1", "#222b36", "#c8412f", "#5d7389"], ["#8c1f28", "#fdf1e4", "#f0b67f", "#4a0f16"], ["#20343b", "#eef2ef", "#e6b34d", "#5f8a8b"]],
+  finanzas: [["#16181b", "#f1e3b8", "#c9a24a", "#5b4d2a"], ["#0f4d3a", "#f4f1de", "#d9b44a", "#2f8f6b"], ["#eef0e6", "#143528", "#1f7a55", "#d0a63c"], ["#23364f", "#f3efe2", "#caa75a", "#54749c"]],
+  ciencia: [["#0f4c75", "#eef6fb", "#5fc3e4", "#f6c667"], ["#e4f0f2", "#0b3142", "#1b8a9e", "#f28f5b"], ["#14323f", "#eaf6f3", "#4fc1a6", "#f2d06b"], ["#2a3d66", "#f0f3fa", "#f58f7c", "#7fb2e5"]],
+  matematicas: [["#1f4d3a", "#f2f3e6", "#e3b23c", "#6fae8b"], ["#eef1e4", "#17382b", "#2e7d5b", "#e07b39"], ["#203a5b", "#f1f2ea", "#f0b341", "#79a7c9"], ["#f6e7b4", "#23311f", "#d1662f", "#3f7d58"]],
+  derecho: [["#5e3b1f", "#f8eedd", "#d6a35c", "#93663a"], ["#eee4d2", "#35210f", "#8b4a22", "#c79a55"], ["#27303b", "#f3ece0", "#c78d4d", "#6b7a8a"]],
+  biografia: [["#ece1cb", "#2b221a", "#b4552f", "#8b9a7b"], ["#3f4a3c", "#f5efe0", "#dba159", "#8fa283"], ["#dcd3c6", "#262a33", "#40587c", "#c9754b"], ["#5a3042", "#f9ece2", "#e8a598", "#a65d72"]],
+  arte: [["#f4c542", "#1f1b12", "#d8402f", "#2458a5"], ["#f3efe6", "#1c1c1c", "#d8402f", "#2458a5"], ["#23427a", "#fbf3df", "#f2b632", "#e2583e"], ["#b93a24", "#fff5e8", "#fbd26a", "#27375b"]],
+  tecnologia: [["#22253a", "#eef0fb", "#6c8cff", "#3ed6b5"], ["#e8ebf3", "#1c2036", "#4059d6", "#f0705a"], ["#0f2f33", "#e6f6f2", "#36d1a2", "#f2c14e"], ["#3b2a59", "#f3eefc", "#ff8f70", "#9a83e6"]],
+  "ciencia-ficcion": [["#2c1a4d", "#f5ecff", "#ff7e6b", "#7a5cd6"], ["#0d2240", "#eaf2ff", "#ffb347", "#4a86c9"], ["#4a1942", "#ffeef3", "#ff9a5a", "#b04a8c"], ["#0e3b43", "#e9f7f4", "#f6ae5c", "#3fa39a"]],
+  misterio: [["#1b1b1d", "#f4eee2", "#c8322b", "#5a5a5e"], ["#e6e0d4", "#1a1a1c", "#a92822", "#4d5a63"], ["#2d1517", "#f7e9e0", "#d6483b", "#7a3a35"], ["#1d2b33", "#edf0ec", "#d9a13b", "#54707d"]],
+  especial: [["#f2c230", "#2a2008", "#c0392b", "#7a5a10"]],
+};
+
+export const PLANTILLAS = 8;
+
+/** Número estable (siempre el mismo) a partir de un texto. */
+export function huella(texto: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < texto.length; i++) h = Math.imul(h ^ texto.charCodeAt(i), 16777619);
+  return (h ^ (h >>> 13)) >>> 0;
+}
+
+export function disenoDe(slug: string, tema: CategoriaId) {
+  const h = huella(slug);
+  const opciones = PALETAS[tema];
+  return { paleta: opciones[h % opciones.length], plantilla: (h >>> 7) % PLANTILLAS, semilla: h };
+}

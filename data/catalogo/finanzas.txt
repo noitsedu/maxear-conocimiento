@@ -1,0 +1,42 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+Padre rico, padre pobre|Robert T. Kiyosaki|1|2|-|Dos maneras opuestas de entender el dinero.
+El hombre más rico de Babilonia|George S. Clason|1|1|-|Parábolas antiguas sobre ahorrar, invertir y no endeudarse.
+Piense y hágase rico|Napoleon Hill|1|2|psicologia|Un clásico de la motivación sobre la ambición y la constancia.
+El millonario de al lado|Thomas J. Stanley y William D. Danko|1|2|-|Cómo viven de verdad quienes acumulan patrimonio: con discreción.
+Un paso por delante de Wall Street|Peter Lynch|2|3|-|Un gestor legendario explica cómo elegir empresas que entiendes.
+Un paseo aleatorio por Wall Street|Burton G. Malkiel|3|4|matematicas|Por qué es tan difícil ganarle al mercado y qué hacer entonces.
+El pequeño libro para invertir con sentido común|John C. Bogle|1|2|-|La defensa de los fondos indexados por quien los popularizó.
+Acciones ordinarias y beneficios extraordinarios|Philip A. Fisher|3|3|-|En qué fijarse para encontrar empresas excelentes.
+Security Analysis|Benjamin Graham y David Dodd|4|10|matematicas|El manual clásico para analizar inversiones, denso y completo.
+Los ensayos de Warren Buffett|Warren E. Buffett|3|4|-|Sus cartas a los accionistas, ordenadas por temas.
+El cuadrante del flujo del dinero|Robert T. Kiyosaki|1|2|-|Empleado, autónomo, dueño o inversor: desde dónde ganas dinero.
+Invirtiendo a largo plazo|Francisco García Paramés|2|3|biografia|Un gestor español cuenta su método y su recorrido.
+Independízate de papá Estado|Carlos Galán|1|2|-|Finanzas personales en español para construir tu propio colchón.
+Antifrágil|Nassim Nicholas Taleb|3|5|filosofia|Hay cosas que mejoran con el desorden. Cómo ser una de ellas.
+¿Existe la suerte?|Nassim Nicholas Taleb|3|3|matematicas|Confundimos la suerte con el talento más de lo que creemos.
+Jugarse la piel|Nassim Nicholas Taleb|3|3|filosofia|No te fíes de quien aconseja sin arriesgar nada.
+Principios|Ray Dalio|2|5|psicologia|Las reglas de vida y trabajo de un gran inversor.
+De cero a uno|Peter Thiel|1|2|tecnologia|Crear algo nuevo vale más que copiar lo que ya existe.
+El método Lean Startup|Eric Ries|2|3|tecnologia|Probar pronto, medir y corregir antes de gastar de más.
+Empresas que sobresalen|Jim Collins|2|3|-|Qué separa a las buenas empresas de las extraordinarias.
+La estrategia del océano azul|W. Chan Kim y Renée Mauborgne|2|3|-|En vez de pelear en un mercado saturado, crea uno nuevo.
+Empieza con el porqué|Simon Sinek|1|2|psicologia|La gente no compra lo que haces, sino por qué lo haces.
+Los líderes comen al final|Simon Sinek|1|3|psicologia|Cómo se construyen equipos en los que la gente confía.
+La semana laboral de 4 horas|Timothy Ferriss|1|3|-|Trabajar menos, automatizar y vivir ahora.
+Nunca comas solo|Keith Ferrazzi|1|2|psicologia|Las relaciones como algo que se cuida, no que se usa.
+Rompe la barrera del no|Chris Voss|1|2|psicologia|Un exnegociador del FBI enseña a negociar escuchando.
+Obtenga el sí|Roger Fisher y William Ury|2|2|derecho|El método clásico para negociar sin ceder ni romper.
+La vaca púrpura|Seth Godin|1|1|-|Si no eres extraordinario, eres invisible.
+La meta|Eliyahu M. Goldratt|2|3|-|Una novela sobre una fábrica al borde del cierre que enseña a gestionar.
+El dilema de los innovadores|Clayton M. Christensen|3|3|tecnologia|Por qué empresas excelentes caen ante competidores pequeños.
+Dirección de marketing|Philip Kotler y Kevin Lane Keller|4|10|-|El manual de marketing con el que estudia medio mundo.
+Estrategia competitiva|Michael E. Porter|4|5|-|Las cinco fuerzas que deciden si un negocio es rentable.
+El ejecutivo eficaz|Peter F. Drucker|2|2|-|Cómo dedicar el tiempo a lo que de verdad cuenta.
+Reinicia|Jason Fried y David Heinemeier Hansson|1|1|tecnologia|Montar una empresa sin reuniones, sin humo y sin excusas.
+La gran apuesta|Michael Lewis|2|3|historia|Los pocos que vieron venir la crisis de 2008 y apostaron por ella.
+El póquer del mentiroso|Michael Lewis|2|3|biografia|El Wall Street salvaje de los ochenta, contado desde dentro.
+Moneyball|Michael Lewis|2|3|matematicas|Un equipo de béisbol pobre gana usando datos.
+Memorias de un operador de bolsa|Edwin Lefèvre|2|3|biografia|La vida de un especulador y las lecciones que le costaron fortunas.
+El ascenso del dinero|Niall Ferguson|2|3|historia|La historia del mundo a través de sus finanzas.
+Dinero: domina el juego|Tony Robbins|2|5|psicologia|Entrevistas a grandes inversores convertidas en un plan por pasos.
+Manías, pánicos y cracs|Charles P. Kindleberger|4|4|historia|Anatomía de las burbujas financieras a lo largo de los siglos.

@@ -1,0 +1,41 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+Economía en una lección|Henry Hazlitt|1|2|-|Mirar siempre lo que se ve y lo que no se ve: economía sin fórmulas.
+Economía básica|Thomas Sowell|2|6|-|Cómo funcionan los precios, los mercados y los incentivos, explicado para todos.
+Freakonomics|Steven D. Levitt y Stephen J. Dubner|1|2|-|Preguntas rarísimas respondidas con datos e incentivos.
+El economista camuflado|Tim Harford|1|2|-|La economía escondida en tu café y en el supermercado.
+La riqueza de las naciones|Adam Smith|4|10|historia|El libro que fundó la economía moderna.
+La teoría de los sentimientos morales|Adam Smith|4|5|filosofia|Antes que del mercado, Smith escribió sobre la simpatía entre personas.
+Teoría general de la ocupación, el interés y el dinero|John Maynard Keynes|4|7|-|Por qué hay paro y qué puede hacer un Estado para evitarlo.
+Las consecuencias económicas de la paz|John Maynard Keynes|3|2|historia|El aviso de Keynes sobre los errores del Tratado de Versalles.
+Capitalismo y libertad|Milton Friedman|3|2|filosofia|La defensa clásica del mercado libre como base de la libertad.
+Libertad de elegir|Milton Friedman y Rose Friedman|2|3|-|El caso a favor de decidir por uno mismo, con ejemplos claros.
+Capitalismo, socialismo y democracia|Joseph A. Schumpeter|4|6|historia|La destrucción creativa y el futuro del capitalismo.
+La acción humana|Ludwig von Mises|4|12|filosofia|El gran tratado de la escuela austriaca de economía.
+El manifiesto comunista|Karl Marx y Friedrich Engels|2|1|historia|El panfleto político más influyente de la historia, en pocas páginas.
+El capital en el siglo XXI|Thomas Piketty|4|8|historia|Tres siglos de datos sobre la desigualdad.
+La doctrina del shock|Naomi Klein|3|5|historia|Una tesis polémica: las crisis como oportunidad para imponer reformas.
+Repensar la pobreza|Abhijit V. Banerjee y Esther Duflo|2|3|-|Qué funciona de verdad contra la pobreza, probado sobre el terreno.
+El precio de la desigualdad|Joseph E. Stiglitz|3|4|-|Por qué la desigualdad también perjudica a la economía.
+Lo que el dinero no puede comprar|Michael J. Sandel|2|2|filosofia|¿Hay cosas que no deberían poder comprarse?
+La tiranía del mérito|Michael J. Sandel|2|3|filosofia|El lado oscuro de creer que cada uno tiene lo que se merece.
+Teoría de la justicia|John Rawls|4|8|derecho|¿Qué reglas elegirías si no supieras qué lugar te va a tocar?
+Anarquía, Estado y utopía|Robert Nozick|4|5|derecho|La respuesta liberal a Rawls: cuánto Estado es legítimo.
+El contrato social|Jean-Jacques Rousseau|3|2|derecho|El hombre nace libre y por todas partes está encadenado.
+Leviatán|Thomas Hobbes|4|7|filosofia|Sin un poder común, la vida sería una guerra de todos contra todos.
+Segundo tratado sobre el gobierno civil|John Locke|3|2|derecho|Los derechos naturales y los límites del poder.
+La democracia en América|Alexis de Tocqueville|4|8|historia|Un francés viaja a Estados Unidos y entiende el futuro.
+El fin de la historia y el último hombre|Francis Fukuyama|3|4|historia|¿Es la democracia liberal la última estación?
+El choque de civilizaciones|Samuel P. Huntington|3|4|historia|Una tesis discutida sobre los conflictos del mundo tras la Guerra Fría.
+Cómo mueren las democracias|Steven Levitsky y Daniel Ziblatt|2|3|historia|Hoy caen desde dentro, poco a poco y con votos.
+Prisioneros de la geografía|Tim Marshall|1|3|historia|Diez mapas que explican por qué los países hacen lo que hacen.
+Diplomacia|Henry Kissinger|4|10|historia|Tres siglos de equilibrio entre potencias, por uno de sus protagonistas.
+El arte de la guerra|Sun Tzu|2|1|historia|Ganar sin luchar, si es posible: estrategia en frases breves.
+Las 48 leyes del poder|Robert Greene|2|4|psicologia|Un manual sin moralina sobre cómo se consigue y se pierde el poder.
+La política en tiempos de indignación|Daniel Innerarity|3|3|filosofia|Por qué la política decepciona y por qué la seguimos necesitando.
+El hombre rebelde|Albert Camus|4|3|filosofia|De la rebeldía a la revolución, y cómo se tuerce por el camino.
+Factfulness|Hans Rosling|1|2|ciencia|Diez motivos por los que creemos que el mundo está peor de lo que está.
+Economía rosquilla|Kate Raworth|2|3|ciencia|Una economía que cubra lo básico sin cargarse el planeta.
+El Estado emprendedor|Mariana Mazzucato|3|3|tecnologia|El papel del dinero público en la innovación.
+La gran transformación|Karl Polanyi|4|5|historia|Cómo la sociedad se convirtió en un mercado y lo que costó.
+La ley|Frédéric Bastiat|2|1|derecho|Un alegato breve contra usar la ley para quitar a unos y dar a otros.
+Contra el fanatismo|Amos Oz|1|1|historia|Un escritor israelí explica cómo piensa un fanático y cómo desarmarlo.

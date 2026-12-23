@@ -12,6 +12,10 @@ export type CategoriaId =
   | "finanzas"
   | "biografia"
   | "arte"
+  | "ciencia"
+  | "tecnologia"
+  | "ciencia-ficcion"
+  | "misterio"
   | "especial";
 
 export type TramoId = 1 | 2 | 3 | 4;
@@ -25,6 +29,7 @@ export type Libro = {
   tramo: TramoId;
   categoria: CategoriaId;
   semanas: number; // tiempo de lectura orientativo
+  tema2?: CategoriaId; // segundo tema que toca el libro
 };
 
 export type Categoria = {

@@ -1,0 +1,39 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+Modos de ver|John Berger|1|1|filosofia|Mirar un cuadro, o un anuncio, nunca es inocente.
+¿Qué estás mirando?|Will Gompertz|1|4|historia|El arte moderno explicado con humor y sin miedo.
+Piensa como un artista|Will Gompertz|1|1|psicologia|Qué hacen los artistas que también te sirve a ti.
+El camino del artista|Julia Cameron|1|4|psicologia|Doce semanas de ejercicios para recuperar la creatividad.
+Roba como un artista|Austin Kleon|1|1|psicologia|Nada es del todo original, y eso es una buena noticia.
+La transfiguración del lugar común|Arthur C. Danto|4|4|filosofia|¿Por qué una caja en un museo es arte y otra igual no?
+La obra de arte en la época de su reproductibilidad técnica|Walter Benjamin|4|1|tecnologia|Qué pierde el arte cuando puede copiarse sin límite.
+De lo espiritual en el arte|Vasili Kandinsky|3|1|filosofia|El color y la forma como una música que se ve.
+Punto y línea sobre el plano|Vasili Kandinsky|3|2|-|Los elementos básicos de la pintura, uno a uno.
+Historia de la belleza|Umberto Eco|3|4|historia|Qué nos ha parecido bello en cada época.
+Historia de la fealdad|Umberto Eco|3|4|historia|La otra cara de la belleza, llena de monstruos.
+Obra abierta|Umberto Eco|4|4|filosofia|Cuando es el público quien termina la obra.
+Sobre la fotografía|Susan Sontag|3|2|filosofia|Qué hacemos con el mundo cuando lo fotografiamos.
+La cámara lúcida|Roland Barthes|3|1|filosofia|Por qué una foto te hiere y otra te deja frío.
+Interacción del color|Josef Albers|3|2|-|Un mismo color cambia según el que tiene al lado.
+Psicología del color|Eva Heller|1|3|psicologia|Qué sentimos ante cada color, y por qué.
+Las vidas de los más excelentes pintores, escultores y arquitectos|Giorgio Vasari|4|8|historia|Los artistas del Renacimiento contados por uno que los conoció.
+Arte y percepción visual|Rudolf Arnheim|4|6|psicologia|Cómo el ojo y la mente organizan una imagen.
+La deshumanización del arte|José Ortega y Gasset|3|1|filosofia|Por qué el arte nuevo no gusta a todo el mundo.
+El arte de la novela|Milan Kundera|3|2|literatura|Un novelista explica qué puede decir solo la novela.
+Cartas a un joven poeta|Rainer Maria Rilke|2|1|literatura|Consejos sobre escribir, amar y estar solo.
+Mientras escribo|Stephen King|1|3|literatura|Memorias y consejos de alguien que escribe todos los días.
+El guion|Robert McKee|3|6|literatura|Cómo se construye una historia que funciona.
+El cine según Hitchcock|François Truffaut|2|4|-|Dos directores hablan, película a película, de cómo se crea el suspense.
+Esculpir en el tiempo|Andréi Tarkovski|3|3|filosofia|El cine entendido como poesía hecha de tiempo.
+Cómo escuchar la música|Aaron Copland|2|3|-|Un compositor enseña a oír lo que suele pasar desapercibido.
+El ruido eterno|Alex Ross|3|7|historia|El siglo XX escuchado a través de su música.
+Musicofilia|Oliver Sacks|2|4|psicologia|Lo que la música le hace al cerebro.
+Saber ver la arquitectura|Bruno Zevi|3|3|-|Un edificio no se mira: se recorre.
+Hacia una arquitectura|Le Corbusier|3|2|tecnologia|La casa como máquina de vivir.
+El elogio de la sombra|Junichiro Tanizaki|2|1|filosofia|La belleza japonesa de la penumbra frente a la luz de Occidente.
+Anhelo de vivir|Irving Stone|2|5|biografia|La vida de Van Gogh convertida en novela.
+La agonía y el éxtasis|Irving Stone|2|8|biografia|Miguel Ángel, el mármol y los papas, en una novela enorme.
+La joven de la perla|Tracy Chevalier|1|2|literatura|Una criada entra en el taller de Vermeer.
+Diseñar para el mundo real|Victor Papanek|3|4|politica-economia|El diseño debería resolver problemas de verdad.
+La psicología de los objetos cotidianos|Donald A. Norman|2|3|tecnologia|Por qué empujas las puertas de las que hay que tirar.
+Los secretos de las obras de arte|Rose-Marie Hagen y Rainer Hagen|2|5|historia|Grandes cuadros leídos detalle a detalle.
+Lo bello y lo sublime|Immanuel Kant|3|1|filosofia|Un Kant joven y accesible habla de gusto y emociones.

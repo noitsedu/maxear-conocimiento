@@ -5,9 +5,8 @@ import BarraTramos from "@/components/BarraTramos";
 import FichaLibro from "@/components/FichaLibro";
 import Libro3D from "@/components/Libro3D";
 import RutasLectura, { type Ruta } from "@/components/RutasLectura";
-import type { Ficha } from "@/lib/fichas";
-import type { AspectoLibro } from "@/lib/portadas";
-import type { Libro, TramoId } from "@/lib/tipos";
+import type { Item } from "@/lib/catalogo";
+import type { TramoId } from "@/lib/tipos";
 
 // ─── Estantería 3D ────────────────────────────────────────────────────────────
 // Funciona como una cinta continua, no como diapositivas:
@@ -21,7 +20,6 @@ import type { Libro, TramoId } from "@/lib/tipos";
 //     y nunca da tirones, aunque pases muy deprisa.
 //   · Al soltar, el objetivo se redondea al libro más cercano y la cinta se asienta.
 
-export type Item = { libro: Libro; aspecto: AspectoLibro; ficha: Ficha; motivo?: string }; // motivo: por qué está en una lista a medida
 type Rect = { left: number; top: number; width: number; height: number };
 
 // Ritmo (constantes de frenado; más alto = llega antes)
@@ -46,9 +44,10 @@ type Props = {
   inicial?: number; // libro abierto al entrar directamente por /libro/<slug>
   rutas?: Ruta[]; // rutas de lectura («¿Por dónde empiezo?»); solo con los 52
   tituloPagina: string; // título de la pestaña cuando no hay ficha abierta
+  urlCierre: string; // dirección de esta estantería, al cerrar una ficha a la que se entró directamente
 };
 
-export default function Estanteria3D({ items, inicial, rutas, tituloPagina }: Props) {
+export default function Estanteria3D({ items, inicial, rutas, tituloPagina, urlCierre }: Props) {
   const total = items.length;
   const escenario = useRef<HTMLDivElement>(null);
   const libros = useRef<(HTMLButtonElement | null)[]>([]);
@@ -156,13 +155,13 @@ export default function Estanteria3D({ items, inicial, rutas, tituloPagina }: Pr
           historia.current.empujado = false;
           historia.current.saltarPop = true;
           window.history.back();
-        } else window.history.replaceState(null, "", "/");
+        } else window.history.replaceState(null, "", urlCierre);
       }
       // Si se entró directamente por la URL, la portada de origen es la del libro en la estantería
       setOrigen((o) => o ?? rectPortada(abiertoRef.current!));
       setCerrando(true);
     },
-    [],
+    [urlCierre],
   );
 
   const terminarCierre = useCallback(() => {

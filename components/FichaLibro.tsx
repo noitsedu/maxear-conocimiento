@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useLayoutEffect, useRef } from "react";
-import PortadaProvisional from "@/components/PortadaProvisional";
+import PortadaDisenada from "@/components/PortadaDisenada";
 import { tramos } from "@/data/tramos";
 import { enlacesDeCompra } from "@/lib/compra";
 import type { Ficha } from "@/lib/fichas";
@@ -146,7 +146,7 @@ export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerr
               {aspecto.portada ? (
                 <Image src={aspecto.portada} alt={`Portada de «${libro.titulo}»`} fill sizes="(min-width: 768px) 380px, 70vw" className="object-cover" priority />
               ) : (
-                <PortadaProvisional libro={libro} aspecto={aspecto} />
+                <PortadaDisenada libro={libro} aspecto={aspecto} />
               )}
               {/* Pliegue del lomo, como en un libro de verdad */}
               <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgb(0_0_0/.25),rgb(255_255_255/.14)_1.5%,rgb(0_0_0/.05)_3.5%,transparent_9%)]" />
@@ -193,9 +193,9 @@ export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerr
               ))}
             </div>
 
-            {/* Cuerpo en serif, como la página de un libro */}
+            {/* Cuerpo en serif, como la página de un libro (solo si el libro tiene ficha larga) */}
+            {ficha.texto.length > 0 && (
             <div className="mt-8 border-t border-linea pt-8 font-serif text-[19px] leading-[1.65] text-tinta/90 sm:text-[20px]">
-              {ficha.texto.length ? (
                 <>
                   {ficha.texto.map((p, i) => (
                     <p key={i} data-llega className="mb-5 text-pretty">
@@ -214,12 +214,8 @@ export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerr
                     </p>
                   )}
                 </>
-              ) : (
-                <p data-llega className="text-tinta-2 italic">
-                  Texto pendiente.
-                </p>
-              )}
             </div>
+            )}
           </div>
         </div>
       </div>

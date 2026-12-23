@@ -1,5 +1,5 @@
 import Image from "next/image";
-import PortadaProvisional from "@/components/PortadaProvisional";
+import PortadaDisenada from "@/components/PortadaDisenada";
 import Lomo from "@/components/Lomo";
 import type { AspectoLibro } from "@/lib/portadas";
 import type { Libro } from "@/lib/tipos";
@@ -41,7 +41,7 @@ export default function Libro3D({ libro, aspecto, alto, grosor, ancho }: Props) 
         {aspecto.portada ? (
           <Image src={aspecto.portada} alt={`Portada de «${libro.titulo}»`} fill sizes={`${Math.round(ancho * 2)}px`} className="object-cover" loading="eager" draggable={false} />
         ) : (
-          <PortadaProvisional libro={libro} aspecto={aspecto} />
+          <PortadaDisenada libro={libro} aspecto={aspecto} />
         )}
         {/* Pliegue junto al lomo y brillo suave, como papel impreso */}
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgb(0_0_0/.3),rgb(255_255_255/.16)_1.5%,rgb(0_0_0/.06)_3.5%,transparent_9%,transparent_88%,rgb(0_0_0/.06))]" />

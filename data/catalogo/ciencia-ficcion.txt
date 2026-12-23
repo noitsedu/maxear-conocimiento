@@ -1,0 +1,52 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+Un mundo feliz|Aldous Huxley|2|2|filosofia|Una sociedad donde todos son felices, y ese es el problema.
+Fundación|Isaac Asimov|2|2|politica-economia|Un matemático prevé la caída del Imperio y prepara un plan.
+Yo, robot|Isaac Asimov|1|2|tecnologia|Tres leyes que deberían protegernos de las máquinas.
+El fin de la eternidad|Isaac Asimov|2|2|filosofia|Unos técnicos corrigen la historia hasta que uno se enamora.
+Dune|Frank Herbert|2|6|politica-economia|Un planeta desierto, una especia y un joven convertido en mesías.
+El juego de Ender|Orson Scott Card|1|3|psicologia|Entrenan a un niño genio para una guerra que no entiende.
+La voz de los muertos|Orson Scott Card|2|3|filosofia|Ender busca redimirse en un planeta con otra inteligencia.
+Neuromante|William Gibson|3|3|tecnologia|El hacker, la matriz y el nacimiento del ciberpunk.
+¿Sueñan los androides con ovejas eléctricas?|Philip K. Dick|2|2|filosofia|Un cazador de androides ya no distingue quién es humano.
+Ubik|Philip K. Dick|3|2|filosofia|La realidad se deshace, y puede que estén todos muertos.
+El hombre en el castillo|Philip K. Dick|3|3|historia|¿Y si los nazis hubieran ganado la guerra?
+Solaris|Stanislaw Lem|3|2|filosofia|Un océano inteligente devuelve a los científicos sus recuerdos.
+Ciberíada|Stanislaw Lem|2|3|filosofia|Dos inventores robot y sus fábulas disparatadas.
+2001: Una odisea espacial|Arthur C. Clarke|2|2|ciencia|Un monolito, un viaje a los confines del sistema solar y una máquina que miente.
+Cita con Rama|Arthur C. Clarke|2|2|ciencia|Una nave alienígena vacía cruza el sistema solar.
+El fin de la infancia|Arthur C. Clarke|2|2|filosofia|Llegan los extraterrestres y traen la paz. ¿A qué precio?
+La máquina del tiempo|H. G. Wells|1|1|politica-economia|Un viajero descubre en qué se ha partido la humanidad.
+La guerra de los mundos|H. G. Wells|1|2|-|Los marcianos invaden Inglaterra.
+El hombre invisible|H. G. Wells|1|2|psicologia|Ser invisible parecía una gran idea.
+Veinte mil leguas de viaje submarino|Julio Verne|1|4|ciencia|A bordo del Nautilus con el capitán Nemo.
+Viaje al centro de la Tierra|Julio Verne|1|2|ciencia|Un profesor, su sobrino y un volcán en Islandia.
+La vuelta al mundo en ochenta días|Julio Verne|1|2|-|Una apuesta, un reloj y el viaje más famoso.
+Crónicas marcianas|Ray Bradbury|1|2|filosofia|La colonización de Marte, contada con melancolía.
+La mano izquierda de la oscuridad|Ursula K. Le Guin|3|3|politica-economia|Un enviado en un planeta donde nadie tiene sexo fijo.
+Los desposeídos|Ursula K. Le Guin|3|4|politica-economia|Un físico entre dos mundos: uno anarquista y otro capitalista.
+Un mago de Terramar|Ursula K. Le Guin|1|2|psicologia|Un aprendiz de mago desata su propia sombra.
+El problema de los tres cuerpos|Liu Cixin|2|4|ciencia|Alguien en China responde a una señal del espacio.
+El marciano|Andy Weir|1|3|ciencia|Un astronauta abandonado en Marte sobrevive a base de ciencia y chistes.
+Proyecto Hail Mary|Andy Weir|1|4|ciencia|Un hombre despierta solo en una nave sin recordar su misión.
+Hyperion|Dan Simmons|3|5|filosofia|Siete peregrinos cuentan su historia camino de un monstruo.
+Snow Crash|Neal Stephenson|3|4|tecnologia|Un virus que afecta al metaverso y a las personas.
+Guía del autoestopista galáctico|Douglas Adams|1|2|-|La Tierra es demolida para hacer una autopista. Que no cunda el pánico.
+Matadero cinco|Kurt Vonnegut|2|2|historia|Un soldado sobrevive al bombardeo de Dresde y viaja en el tiempo.
+Soy leyenda|Richard Matheson|1|1|psicologia|El último hombre en un mundo de vampiros.
+Flores para Algernon|Daniel Keyes|1|2|psicologia|Un experimento convierte en genio a un hombre con discapacidad.
+El cuento de la criada|Margaret Atwood|2|3|politica-economia|En la República de Gilead, las mujeres han perdido hasta el nombre.
+La historia interminable|Michael Ende|1|4|literatura|Un niño entra en el libro que está leyendo.
+Momo|Michael Ende|1|2|filosofia|Una niña que sabe escuchar contra los ladrones de tiempo.
+El hobbit|J. R. R. Tolkien|1|3|-|Un hobbit casero se ve metido en la aventura de su vida.
+El Señor de los Anillos|J. R. R. Tolkien|2|10|-|Un anillo que hay que destruir y un viaje inolvidable.
+El Silmarillion|J. R. R. Tolkien|4|5|-|Los mitos y las guerras antiguas de la Tierra Media.
+Juego de tronos|George R. R. Martin|2|7|politica-economia|Varias familias luchan por un trono y nadie está a salvo.
+El nombre del viento|Patrick Rothfuss|1|7|-|Una leyenda viva cuenta su propia historia.
+El imperio final|Brandon Sanderson|1|6|politica-economia|Una ladrona y un plan para derribar a un dios.
+Harry Potter y la piedra filosofal|J. K. Rowling|1|2|-|Un niño descubre que es mago y que tiene una escuela esperándole.
+Buenos presagios|Terry Pratchett y Neil Gaiman|1|3|-|Un ángel y un demonio intentan evitar el fin del mundo.
+¡Guardias! ¡Guardias!|Terry Pratchett|1|3|politica-economia|Un dragón, una conspiración y la peor guardia de la ciudad.
+American Gods|Neil Gaiman|2|5|-|Los dioses antiguos contra los nuevos, por carretera.
+Historias de tu vida|Ted Chiang|3|3|filosofia|Cuentos donde una idea científica te cambia la forma de sentir.
+Kallocaína|Karin Boye|3|2|politica-economia|Un suero de la verdad en un Estado que lo controla todo.
+Nosotros|Yevgueni Zamiatin|3|2|politica-economia|La distopía que llegó antes que 1984.

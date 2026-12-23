@@ -1,0 +1,31 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+De los delitos y las penas|Cesare Beccaria|2|1|historia|El libro que cuestionó la tortura y la pena de muerte.
+Las miserias del proceso penal|Francesco Carnelutti|2|1|filosofia|Un gran jurista recuerda que el acusado también es una persona.
+Elogio de los jueces escrito por un abogado|Piero Calamandrei|2|2|-|Escenas y reflexiones sobre jueces, abogados y justicia.
+El alma de la toga|Ángel Ossorio|2|2|filosofia|Qué significa, de verdad, ser abogado.
+Teoría pura del derecho|Hans Kelsen|4|5|filosofia|El derecho estudiado por sí mismo, sin moral ni política.
+El concepto de derecho|H. L. A. Hart|4|5|filosofia|Qué distingue una norma jurídica de una simple orden.
+Los derechos en serio|Ronald Dworkin|4|6|filosofia|Los derechos como cartas que ganan a la mayoría.
+El derecho dúctil|Gustavo Zagrebelsky|4|3|politica-economia|Cómo cambian las leyes cuando manda una constitución.
+Derecho y razón|Luigi Ferrajoli|4|10|politica-economia|La gran teoría de los límites al poder de castigar.
+El tiempo de los derechos|Norberto Bobbio|3|2|historia|De dónde salen los derechos humanos y por qué cuesta cumplirlos.
+Teoría general del derecho|Norberto Bobbio|4|4|filosofia|Qué es una norma y cómo encajan unas con otras.
+El caso de los exploradores de cavernas|Lon L. Fuller|2|1|filosofia|Cinco jueces, un crimen imposible y cinco formas de ver la ley.
+El mercader de Venecia|William Shakespeare|2|1|literatura|Un contrato por una libra de carne llega ante el tribunal.
+Antígona|Sófocles|2|1|literatura|Una mujer desobedece al rey para enterrar a su hermano.
+Doce hombres sin piedad|Reginald Rose|1|1|literatura|Un jurado va a condenar a un chico. Uno de los doce duda.
+A sangre fría|Truman Capote|2|3|misterio|Un crimen real en Kansas y los dos hombres que lo cometieron.
+Tiempo de matar|John Grisham|1|4|misterio|Un padre se toma la justicia por su mano y un joven abogado lo defiende.
+La tapadera|John Grisham|1|3|misterio|Un bufete demasiado perfecto esconde algo.
+Billy Budd, marinero|Herman Melville|3|1|literatura|Un inocente comete un crimen y un capitán debe juzgarlo.
+La balada de la cárcel de Reading|Oscar Wilde|2|1|literatura|La condena vista desde dentro de la prisión.
+El último día de un condenado|Victor Hugo|1|1|literatura|Las horas finales de un hombre, contra la pena de muerte.
+Calle Este-Oeste|Philippe Sands|2|5|historia|El origen de los términos «genocidio» y «crímenes contra la humanidad».
+Origen y fundamentos de la desigualdad entre los hombres|Jean-Jacques Rousseau|3|2|filosofia|¿Cuándo empezamos a ser desiguales?
+Del espíritu de las leyes|Montesquieu|4|8|politica-economia|La separación de poderes y mucho más.
+Curso de argumentación jurídica|Manuel Atienza|4|7|filosofia|Cómo se razona bien cuando se discute en derecho.
+Cuestión de principios|Ronald Dworkin|4|5|politica-economia|Qué deben hacer los jueces cuando la ley no lo deja claro.
+La lucha por el Derecho|Rudolf von Ihering|2|1|filosofia|Defender tus derechos es también un deber con los demás.
+Introducción al derecho|Manuel Atienza|3|3|filosofia|Qué es el derecho y para qué sirve, desde la base.
+Un juez rural|Pedro Prado|2|1|literatura|Un arquitecto metido a juez juzga con sentido común.
+Ética y derechos humanos|Carlos Santiago Nino|4|5|filosofia|Un intento de fundamentar los derechos humanos.

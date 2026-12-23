@@ -1,0 +1,41 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+Cosmos|Carl Sagan|1|4|historia|Un paseo por el universo y por la historia de quienes quisieron entenderlo.
+El mundo y sus demonios|Carl Sagan|2|4|filosofia|La ciencia como una luz frente a la superstición y el engaño.
+Un punto azul pálido|Carl Sagan|2|3|filosofia|Nuestro sitio en el espacio, y por qué deberíamos cuidarlo.
+Historia del tiempo|Stephen Hawking|2|3|-|El Big Bang, los agujeros negros y el tiempo, para no físicos.
+El universo en una cáscara de nuez|Stephen Hawking|2|2|-|Las ideas más extrañas de la física, con ilustraciones.
+Breves respuestas a las grandes preguntas|Stephen Hawking|1|2|filosofia|¿Hay un Dios? ¿Sobreviviremos? Las últimas reflexiones de Hawking.
+El gen egoísta|Richard Dawkins|2|4|filosofia|La evolución vista desde los genes, no desde los individuos.
+El relojero ciego|Richard Dawkins|3|4|filosofia|Cómo la selección natural crea complejidad sin que nadie la diseñe.
+El origen de las especies|Charles Darwin|4|6|historia|El libro que cambió nuestra idea de la vida.
+El viaje del Beagle|Charles Darwin|3|5|biografia|El diario del viaje en el que Darwin empezó a ver.
+Seis piezas fáciles|Richard P. Feynman|2|2|-|Las bases de la física, explicadas por el mejor profesor.
+¿Está usted de broma, Sr. Feynman?|Richard P. Feynman|1|3|biografia|Las aventuras de un Nobel curioso y bromista.
+Siete breves lecciones de física|Carlo Rovelli|1|1|-|La física moderna en siete capítulos breves y hermosos.
+El orden del tiempo|Carlo Rovelli|2|2|filosofia|El tiempo no es lo que parece. Quizá ni siquiera existe como creemos.
+La estructura de las revoluciones científicas|Thomas S. Kuhn|4|4|filosofia|La ciencia no avanza en línea recta: da saltos.
+La lógica de la investigación científica|Karl R. Popper|4|7|filosofia|Una teoría es científica si puede demostrarse falsa.
+La doble hélice|James D. Watson|2|2|biografia|La carrera por descubrir la forma del ADN, contada sin modestia.
+El gen: una historia personal|Siddhartha Mukherjee|3|6|historia|De los guisantes de Mendel a editar el genoma humano.
+El emperador de todos los males|Siddhartha Mukherjee|3|6|historia|Una biografía del cáncer y de quienes lo combaten.
+La vida inmortal de Henrietta Lacks|Rebecca Skloot|1|3|derecho|Unas células cambiaron la medicina. Su dueña nunca lo supo.
+Primavera silenciosa|Rachel Carson|3|3|politica-economia|El libro que despertó la conciencia ecológica.
+La sexta extinción|Elizabeth Kolbert|2|3|historia|Las grandes extinciones, y la que estamos provocando.
+La red oculta de la vida|Merlin Sheldrake|2|3|-|Los hongos: ni plantas ni animales, y en todas partes.
+La vida secreta de los árboles|Peter Wohlleben|1|2|-|Un guardabosques cuenta cómo se comunican los árboles.
+El cerebro: nuestra historia|David Eagleman|1|2|psicologia|Cómo tu cerebro construye lo que llamas realidad.
+Incógnito|David Eagleman|2|3|psicologia|Casi todo lo que haces lo decide una parte de ti que no conoces.
+Compórtate|Robert M. Sapolsky|4|8|psicologia|Por qué hacemos lo mejor y lo peor, de las neuronas a la cultura.
+¿Por qué las cebras no tienen úlcera?|Robert M. Sapolsky|3|5|psicologia|Qué le hace el estrés a tu cuerpo.
+Ser mortal|Atul Gawande|1|2|filosofia|Un médico se pregunta cómo acompañar el final de la vida.
+Recuerda que vas a morir. Vive|Paul Kalanithi|1|1|biografia|Un neurocirujano se convierte en paciente y busca sentido.
+El cuerpo humano|Bill Bryson|1|4|-|Un viaje por dentro de ti, lleno de datos sorprendentes.
+La cuchara menguante|Sam Kean|1|3|historia|Historias disparatadas de la tabla periódica.
+Eso no estaba en mi libro de historia de la química|Alejandro Navarro Yáñez|1|2|historia|Anécdotas y descubrimientos de la química poco conocidos.
+El universo elegante|Brian Greene|3|5|-|Supercuerdas y dimensiones ocultas, con ejemplos claros.
+Agujeros negros y tiempo curvo|Kip S. Thorne|4|7|-|El legado de Einstein explicado por uno de sus herederos.
+La realidad no es lo que parece|Carlo Rovelli|3|3|filosofia|De Demócrito a la gravedad cuántica: de qué está hecho el mundo.
+El tercer chimpancé|Jared Diamond|2|4|historia|Qué nos separa del resto de los simios, y qué no.
+Eva|Cat Bohannon|2|5|historia|La evolución humana contada desde el cuerpo de las mujeres.
+Inmune|Philipp Dettmer|1|3|-|El sistema inmunitario, explicado como una gran batalla.
+Diálogo sobre los dos máximos sistemas del mundo|Galileo Galilei|4|6|historia|La obra que enfrentó a Galileo con la Iglesia.

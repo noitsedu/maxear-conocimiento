@@ -1,0 +1,44 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+El mundo de Sofía|Jostein Gaarder|1|3|literatura|Una chica recibe cartas anónimas que la llevan por toda la historia de la filosofía.
+Ética para Amador|Fernando Savater|1|1|-|Un padre le explica a su hijo qué es la libertad y cómo se aprende a vivir bien.
+El mito de Sísifo|Albert Camus|3|2|-|Si la vida no tiene un sentido dado, ¿cómo vivirla? El ensayo clave sobre el absurdo.
+Cartas a Lucilio|Séneca|2|3|psicologia|Consejos de un estoico a un amigo sobre el tiempo, el miedo, la amistad y la muerte.
+Sobre la brevedad de la vida|Séneca|1|1|psicologia|La vida no es corta: la desperdiciamos. Un texto breve que cambia cómo miras tu agenda.
+Manual de vida|Epicteto|1|1|psicologia|Qué depende de ti y qué no: el resumen más práctico del estoicismo.
+El banquete|Platón|2|1|-|Varios amigos cenan, beben y discuten qué es el amor.
+Apología de Sócrates|Platón|1|1|derecho|La defensa de Sócrates ante el tribunal que lo condenó a muerte.
+Fedón|Platón|3|1|-|Las últimas horas de Sócrates, conversando sobre el alma y la muerte.
+Política|Aristóteles|4|4|politica-economia|El análisis de las formas de gobierno del que parte casi toda la teoría política.
+Confesiones|San Agustín|3|3|biografia|La búsqueda interior de un hombre que pasó de la vida desordenada a la fe.
+Ensayos|Michel de Montaigne|3|8|psicologia|Un hombre se observa a sí mismo y acaba inventando un género: el ensayo.
+Pensamientos|Blaise Pascal|3|3|-|Fragmentos sobre la fe, la razón y la fragilidad humana.
+Ética demostrada según el orden geométrico|Baruch Spinoza|4|6|-|Dios, la mente y las emociones, demostrados como si fueran geometría.
+Investigación sobre el conocimiento humano|David Hume|3|3|-|¿Cómo sabemos lo que creemos saber? Un clásico contra las falsas certezas.
+Crítica de la razón pura|Immanuel Kant|4|12|-|Los límites de lo que la razón puede conocer. Una de las cumbres más duras de la filosofía.
+Fundamentación de la metafísica de las costumbres|Immanuel Kant|4|3|derecho|De dónde nace el deber moral, según Kant.
+El mundo como voluntad y representación|Arthur Schopenhauer|4|10|-|La visión de un mundo movido por un deseo ciego que nunca se sacia.
+Aforismos sobre el arte de saber vivir|Arthur Schopenhauer|2|2|psicologia|Consejos de un pesimista para sufrir lo menos posible.
+Más allá del bien y del mal|Friedrich Nietzsche|4|3|-|Un ataque a las verdades morales que damos por sentadas.
+La genealogía de la moral|Friedrich Nietzsche|4|2|historia|De dónde salieron las ideas de bueno y malo, y a quién beneficiaron.
+Temor y temblor|Søren Kierkegaard|4|2|-|La historia de Abraham como puerta al problema de la fe y la angustia.
+El existencialismo es un humanismo|Jean-Paul Sartre|2|1|-|Estamos condenados a ser libres: el existencialismo explicado por su autor.
+La náusea|Jean-Paul Sartre|3|2|literatura|Un historiador descubre, en las cosas más corrientes, el vértigo de existir.
+El segundo sexo|Simone de Beauvoir|3|8|historia|Qué ha significado ser mujer a lo largo de la historia. Base del feminismo moderno.
+Tractatus logico-philosophicus|Ludwig Wittgenstein|4|3|matematicas|Los límites del lenguaje son los límites del mundo, en proposiciones numeradas.
+Investigaciones filosóficas|Ludwig Wittgenstein|4|5|-|El significado de las palabras está en cómo las usamos.
+Ser y tiempo|Martin Heidegger|4|12|-|Qué significa existir sabiendo que vamos a morir. Muy exigente.
+La condición humana|Hannah Arendt|4|4|politica-economia|Labor, trabajo y acción: qué hacemos cuando hacemos cosas juntos.
+Eichmann en Jerusalén|Hannah Arendt|3|3|historia|El juicio a un burócrata del Holocausto y la idea de la banalidad del mal.
+Vigilar y castigar|Michel Foucault|4|4|derecho|Cómo pasamos del castigo público a la vigilancia constante.
+La sociedad del cansancio|Byung-Chul Han|2|1|psicologia|Nos explotamos a nosotros mismos y lo llamamos éxito.
+La agonía del Eros|Byung-Chul Han|2|1|psicologia|Por qué el amor se debilita cuando todo se vuelve rendimiento.
+Meditaciones del Quijote|José Ortega y Gasset|3|2|literatura|«Yo soy yo y mi circunstancia»: el comienzo del pensamiento de Ortega.
+Del sentimiento trágico de la vida|Miguel de Unamuno|3|3|-|El choque entre la razón y el deseo de no morir.
+Las consolaciones de la filosofía|Alain de Botton|1|2|psicologia|Seis filósofos aplicados a problemas cotidianos: el dinero, el amor, el fracaso.
+Más Platón y menos Prozac|Lou Marinoff|1|2|psicologia|La filosofía usada como herramienta para los problemas de cada día.
+Zen y el arte del mantenimiento de la motocicleta|Robert M. Pirsig|3|3|literatura|Un viaje en moto entre padre e hijo que se convierte en una pregunta sobre la calidad.
+Tao Te Ching|Lao Tse|2|1|-|Ochenta y un poemas breves sobre el camino, el equilibrio y no forzar las cosas.
+Analectas|Confucio|3|2|politica-economia|Las enseñanzas de Confucio sobre el respeto, el gobierno y la virtud.
+Emilio, o De la educación|Jean-Jacques Rousseau|4|6|psicologia|Cómo educar a un niño sin estropear lo que ya es.
+Sobre la libertad|John Stuart Mill|3|2|politica-economia|Hasta dónde puede llegar el poder de la sociedad sobre cada persona.
+Walden|Henry David Thoreau|2|3|biografia|Dos años en una cabaña para averiguar qué necesitamos de verdad para vivir.

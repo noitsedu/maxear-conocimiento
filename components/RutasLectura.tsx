@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import PortadaProvisional from "@/components/PortadaProvisional";
+import PortadaDisenada from "@/components/PortadaDisenada";
 import type { AspectoLibro } from "@/lib/portadas";
 import type { Libro } from "@/lib/tipos";
 
@@ -76,7 +76,7 @@ export default function RutasLectura({ rutas, items, alAbrir }: Props) {
                         {aspecto.portada ? (
                           <Image src={aspecto.portada} alt="" fill sizes="80px" className="object-cover" />
                         ) : (
-                          <PortadaProvisional libro={libro} aspecto={aspecto} />
+                          <PortadaDisenada libro={libro} aspecto={aspecto} />
                         )}
                       </span>
                       <span className="text-center text-[11px] leading-tight font-medium text-tinta-2">

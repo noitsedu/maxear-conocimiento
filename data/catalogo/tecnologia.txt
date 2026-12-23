@@ -1,0 +1,33 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+Los innovadores|Walter Isaacson|2|5|historia|Las personas que inventaron el ordenador e internet, juntas y peleadas.
+El código de la vida|Walter Isaacson|2|5|ciencia|Jennifer Doudna y la herramienta que permite editar genes.
+Vida 3.0|Max Tegmark|2|4|filosofia|Qué puede pasar si creamos algo más listo que nosotros.
+Superinteligencia|Nick Bostrom|4|5|filosofia|Los riesgos de una inteligencia que nos supere.
+Nexus|Yuval Noah Harari|1|4|historia|Las redes de información, de la Edad de Piedra a la IA.
+21 lecciones para el siglo XXI|Yuval Noah Harari|1|3|politica-economia|Trabajo, libertad y verdad en un mundo que cambia muy rápido.
+Superficiales|Nicholas Carr|1|3|psicologia|Qué está haciendo internet con nuestra atención.
+El valor de la atención|Johann Hari|1|3|psicologia|Quién nos robó la concentración y cómo recuperarla.
+Minimalismo digital|Cal Newport|1|2|psicologia|Usar la tecnología a propósito, no por inercia.
+La era del capitalismo de la vigilancia|Shoshana Zuboff|4|8|politica-economia|Tus datos son la materia prima, y tú no lo sabías.
+Diez razones para borrar tus redes sociales de inmediato|Jaron Lanier|1|1|psicologia|Un pionero de internet te pide que te bajes.
+Contra el rebaño digital|Jaron Lanier|3|2|filosofia|Una crítica desde dentro a la cultura de internet.
+El enemigo conoce el sistema|Marta Peirano|1|3|politica-economia|Quién controla la red y qué sabe de ti.
+Máquinas predictivas|Ajay Agrawal, Joshua Gans y Avi Goldfarb|2|3|politica-economia|La inteligencia artificial entendida como predicción barata.
+Superpotencias de la inteligencia artificial|Kai-Fu Lee|2|3|politica-economia|China, Silicon Valley y la carrera por la IA.
+La ola que viene|Mustafa Suleyman|1|3|politica-economia|IA y biología sintética: cómo contener lo que no se puede parar.
+La guerra de los chips|Chris Miller|2|4|historia|La lucha por la pieza más importante del mundo.
+Código limpio|Robert C. Martin|3|5|-|Escribir programas que otros puedan entender.
+El programador pragmático|Andrew Hunt y David Thomas|3|4|-|Consejos que convierten a un programador en un buen profesional.
+Patrones de diseño|Erich Gamma, Richard Helm, Ralph Johnson y John Vlissides|4|6|-|Soluciones probadas a problemas que se repiten en el software.
+Inteligencia artificial: un enfoque moderno|Stuart Russell y Peter Norvig|4|12|matematicas|El manual de IA de medio mundo.
+No me hagas pensar|Steve Krug|1|1|arte|Por qué una buena web no necesita instrucciones.
+Enganchado|Nir Eyal|1|2|psicologia|Cómo se diseñan los productos que no puedes soltar.
+El mítico hombre-mes|Frederick P. Brooks|3|3|finanzas|Añadir gente a un proyecto que va tarde lo retrasa más.
+Hackers|Steven Levy|2|5|historia|Los pioneros que se enamoraron de los ordenadores.
+Vigilancia permanente|Edward Snowden|1|3|politica-economia|El hombre que reveló el espionaje masivo cuenta por qué lo hizo.
+Mala sangre|John Carreyrou|1|3|derecho|El ascenso y la caída de la mayor estafa de Silicon Valley.
+La singularidad está cerca|Ray Kurzweil|3|6|filosofia|Cuando los humanos trascendamos la biología, según un optimista.
+Homo ludens|Johan Huizinga|4|3|filosofia|El juego como origen de la cultura.
+Comprender los medios de comunicación|Marshall McLuhan|4|5|filosofia|El medio es el mensaje: cómo la tecnología nos cambia.
+Tecnópolis|Neil Postman|3|3|politica-economia|Qué pasa cuando la cultura se rinde a la tecnología.
+Divertirse hasta morir|Neil Postman|2|2|politica-economia|Cuando todo se convierte en espectáculo, también la verdad.

@@ -1,0 +1,49 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+Estudio en escarlata|Arthur Conan Doyle|1|1|-|El primer caso de Sherlock Holmes y el doctor Watson.
+El sabueso de los Baskerville|Arthur Conan Doyle|1|2|-|Una maldición familiar, un páramo y unas huellas enormes.
+Las aventuras de Sherlock Holmes|Arthur Conan Doyle|1|3|-|Doce casos para ver pensar al mejor detective.
+Y no quedó ninguno|Agatha Christie|1|1|psicologia|Diez desconocidos en una isla. Uno a uno, van cayendo.
+Asesinato en el Orient Express|Agatha Christie|1|1|derecho|Un tren parado por la nieve y un vagón lleno de sospechosos.
+El asesinato de Roger Ackroyd|Agatha Christie|1|2|-|El caso con la sorpresa más discutida de Agatha Christie.
+Muerte en el Nilo|Agatha Christie|1|2|-|Un crucero de lujo, una heredera y Poirot de vacaciones.
+Los crímenes de la calle Morgue|Edgar Allan Poe|1|1|-|El relato con el que nació la novela de detectives.
+Narraciones extraordinarias|Edgar Allan Poe|2|3|psicologia|Terror, culpa y locura en los cuentos de Poe.
+El halcón maltés|Dashiell Hammett|1|2|-|Sam Spade, una estatuilla y nadie de quien fiarse.
+Cosecha roja|Dashiell Hammett|2|2|politica-economia|Un detective limpia una ciudad corrupta enfrentando a todos.
+El sueño eterno|Raymond Chandler|2|2|-|Philip Marlowe se mete en una familia con demasiados secretos.
+El largo adiós|Raymond Chandler|2|3|-|Marlowe ayuda a un amigo y lo paga caro.
+El cartero siempre llama dos veces|James M. Cain|1|1|psicologia|Dos amantes, un marido y un plan que se tuerce.
+El talento de Mr. Ripley|Patricia Highsmith|1|3|psicologia|Un joven encantador quiere la vida de otro. Toda.
+Extraños en un tren|Patricia Highsmith|2|3|psicologia|Tú matas por mí y yo por ti: una propuesta en un tren.
+Rebeca|Daphne du Maurier|1|3|psicologia|La sombra de la primera esposa llena toda la mansión.
+Otra vuelta de tuerca|Henry James|3|1|psicologia|Una institutriz ve fantasmas. O cree verlos.
+El extraño caso del Dr. Jekyll y Mr. Hyde|Robert Louis Stevenson|1|1|psicologia|Un médico respetable y lo que lleva dentro.
+La piedra lunar|Wilkie Collins|2|4|-|Un diamante robado y varios testigos que se contradicen.
+La dama de blanco|Wilkie Collins|2|5|derecho|Un encuentro nocturno destapa una conspiración.
+Presunto inocente|Scott Turow|2|3|derecho|Un fiscal investiga un asesinato y acaba siendo el acusado.
+El silencio de los corderos|Thomas Harris|1|3|psicologia|Una agente novata pide ayuda a un asesino brillante.
+Los hombres que no amaban a las mujeres|Stieg Larsson|1|5|politica-economia|Un periodista y una hacker reabren una desaparición de hace décadas.
+Asesinos sin rostro|Henning Mankell|1|3|politica-economia|El primer caso del inspector Wallander.
+La verdad sobre el caso Harry Quebert|Joël Dicker|1|4|literatura|Un escritor intenta salvar a su maestro, acusado de asesinato.
+Perdida|Gillian Flynn|1|3|psicologia|Ella desaparece. Él parece culpable. Nada es lo que parece.
+La paciente silenciosa|Alex Michaelides|1|2|psicologia|Mató a su marido y no ha vuelto a hablar.
+La chica del tren|Paula Hawkins|1|2|psicologia|Lo que vio desde el tren, y lo que no logra recordar.
+El código Da Vinci|Dan Brown|1|3|arte|Un asesinato en el Louvre y pistas escondidas en cuadros.
+Los mares del Sur|Manuel Vázquez Montalbán|2|2|politica-economia|Pepe Carvalho investiga a un empresario que quería desaparecer.
+Días contados|Juan Madrid|2|2|-|Un fotógrafo se pierde en el Madrid más turbio.
+La tabla de Flandes|Arturo Pérez-Reverte|1|3|arte|Una pregunta oculta en un cuadro y una partida de ajedrez mortal.
+El club Dumas|Arturo Pérez-Reverte|1|4|literatura|Un cazador de libros persigue un manual para invocar al diablo.
+El maestro de esgrima|Arturo Pérez-Reverte|1|2|historia|Un espadachín a la antigua en un Madrid a punto de estallar.
+El guardián invisible|Dolores Redondo|1|3|-|Crímenes y leyendas en el valle del Baztán.
+La novia gitana|Carmen Mola|1|3|-|Una inspectora tras un asesino cruel en Madrid.
+Reina Roja|Juan Gómez-Jurado|1|3|psicologia|La mente más aguda de Europa vuelve a trabajar.
+Plenilunio|Antonio Muñoz Molina|3|4|psicologia|Un inspector busca en las miradas a un asesino de niñas.
+El hombre que fue Jueves|G. K. Chesterton|2|2|filosofia|Un policía se infiltra entre anarquistas y nada tiene sentido.
+El candor del padre Brown|G. K. Chesterton|1|2|filosofia|Un cura bajito entiende el crimen porque entiende a las personas.
+El espía que surgió del frío|John le Carré|2|2|historia|Un último trabajo en el Berlín del Muro.
+El topo|John le Carré|3|4|historia|Hay un traidor en lo más alto del espionaje británico.
+Chacal|Frederick Forsyth|1|4|historia|Un asesino a sueldo prepara el atentado contra De Gaulle.
+El perfume|Patrick Süskind|1|3|psicologia|Nació sin olor y mató para crear el aroma perfecto.
+It|Stephen King|2|10|psicologia|Siete amigos vuelven a enfrentarse a lo que vive bajo su pueblo.
+El resplandor|Stephen King|1|5|psicologia|Un hotel vacío, un invierno y un padre que se rompe.
+Misery|Stephen King|1|3|psicologia|Un escritor cae en manos de su mayor admiradora.

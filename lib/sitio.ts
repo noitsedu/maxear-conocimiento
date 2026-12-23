@@ -11,7 +11,7 @@ export const URL_SITIO = new URL(
 );
 
 export const TITULO = "¿Cómo maxear tu conocimiento?";
-export const DESCRIPCION = "52 libros, uno por semana. Entra por curiosidad y sal pensando distinto.";
+export const DESCRIPCION = "Responde cinco preguntas y llévate tu propia estantería: qué leer, en qué orden y por qué.";
 
 /** Tu usuario de X (con @). Vacío = no se añade la etiqueta twitter:site. */
 export const USUARIO_X = "";

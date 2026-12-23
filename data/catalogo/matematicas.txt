@@ -1,0 +1,31 @@
+# titulo|autor|tramo (1-4)|semanas|segundo tema (o -)|resumen
+El diablo de los números|Hans Magnus Enzensberger|1|1|-|Un niño que odia las mates sueña con un diablo que se las explica.
+El tío Petros y la conjetura de Goldbach|Apostolos Doxiadis|1|2|literatura|Un sobrino descubre la obsesión matemática que arruinó a su tío.
+Planilandia|Edwin A. Abbott|2|1|ciencia-ficcion|Un cuadrado que vive en dos dimensiones descubre la tercera.
+Matemática... ¿estás ahí?|Adrián Paenza|1|2|-|Problemas y curiosidades para disfrutar pensando.
+Alex en el país de los números|Alex Bellos|1|4|historia|Un viaje por el mundo buscando dónde se esconden las matemáticas.
+El poder del pensamiento matemático|Jordan Ellenberg|2|5|ciencia|Cómo las matemáticas te ayudan a no equivocarte en la vida real.
+El placer de la X|Steven Strogatz|1|3|-|Las matemáticas, del uno al infinito, contadas con cariño.
+Los códigos secretos|Simon Singh|1|4|historia|La historia de la criptografía, de los jeroglíficos a internet.
+El hombre que solo amaba los números|Paul Hoffman|1|3|biografia|La vida de Paul Erdős, genio nómada con una maleta y un cerebro.
+Una mente prodigiosa|Sylvia Nasar|2|5|biografia|John Nash: el genio, la enfermedad y el Nobel.
+El teorema del loro|Denis Guedj|1|4|historia|Una novela que recorre la historia de las matemáticas con un misterio.
+Historia de las matemáticas|Carl B. Boyer|4|8|historia|El recorrido completo, de Babilonia al siglo XX.
+¿Qué son las matemáticas?|Richard Courant y Herbert Robbins|4|8|-|Un clásico para entender las ideas, no solo hacer cuentas.
+Apología de un matemático|G. H. Hardy|2|1|biografia|Un gran matemático defiende la belleza de lo inútil.
+Los elementos|Euclides|4|10|historia|La geometría desde cinco postulados: el manual más duradero de la historia.
+Cero|Charles Seife|2|3|historia|La biografía de un número que dio miedo a media humanidad.
+La señal y el ruido|Nate Silver|3|5|politica-economia|Por qué fallan las predicciones y cómo hacerlas mejor.
+El andar del borracho|Leonard Mlodinow|2|3|psicologia|Cómo el azar gobierna tu vida mucho más de lo que crees.
+Cómo mentir con estadísticas|Darrell Huff|1|1|politica-economia|Los trucos con los que un gráfico puede engañarte.
+Armas de destrucción matemática|Cathy O'Neil|2|2|tecnologia|Algoritmos que deciden sobre ti, y se equivocan.
+Los grandes problemas matemáticos|Ian Stewart|3|4|-|Los retos que han desvelado a los matemáticos, bien explicados.
+De aquí al infinito|Ian Stewart|3|4|-|Una visita guiada por las matemáticas de hoy.
+Las matemáticas del amor|Hannah Fry|1|1|psicologia|Patrones y probabilidades aplicados a encontrar pareja.
+Hola mundo|Hannah Fry|1|2|tecnologia|Cómo ser humanos en la era de los algoritmos.
+Cálculo|Tom M. Apostol|4|12|-|Un tratado de cálculo riguroso, para ir muy en serio.
+Álgebra lineal y sus aplicaciones|David C. Lay|4|10|tecnologia|Vectores y matrices: la base de casi toda la ciencia de datos.
+La proporción áurea|Mario Livio|2|3|arte|La historia de phi, el número que aparece donde no lo esperas.
+¿Es Dios un matemático?|Mario Livio|3|3|filosofia|¿Inventamos las matemáticas o las descubrimos?
+Gödel para todos|Guillermo Martínez y Gustavo Piñeiro|3|2|filosofia|El teorema que puso límites a la razón, paso a paso.
+Los crímenes de Oxford|Guillermo Martínez|1|2|misterio|Asesinatos acompañados de símbolos lógicos en la universidad.
