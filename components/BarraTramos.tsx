@@ -8,15 +8,14 @@ import type { TramoId } from "@/lib/tipos";
 // · La píldora negra marca el tramo del libro que estás viendo y se desliza al cambiar.
 // · Al pulsar un tramo, la estantería va al primer libro de ese tramo.
 
-const IDS: TramoId[] = [1, 2, 3, 4];
-
 type Props = {
   actual: TramoId;
   alElegir: (tramo: TramoId) => void;
+  presentes: TramoId[]; // tramos que hay en la lista (en una corta pueden faltar)
   duracion: number; // ms del deslizamiento (el mismo ritmo que la estantería)
 };
 
-export default function BarraTramos({ actual, alElegir, duracion }: Props) {
+export default function BarraTramos({ actual, alElegir, presentes, duracion }: Props) {
   const botones = useRef<Record<number, HTMLButtonElement | null>>({});
   const [pildora, setPildora] = useState<{ left: number; width: number } | null>(null);
 
@@ -45,7 +44,7 @@ export default function BarraTramos({ actual, alElegir, duracion }: Props) {
             style={{ left: pildora.left, width: pildora.width, transitionDuration: `${duracion}ms` }}
           />
         )}
-        {IDS.map((id) => {
+        {presentes.map((id) => {
           const esActual = id === actual;
           return (
             <button

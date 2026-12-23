@@ -21,7 +21,7 @@ import type { Libro, TramoId } from "@/lib/tipos";
 //     y nunca da tirones, aunque pases muy deprisa.
 //   · Al soltar, el objetivo se redondea al libro más cercano y la cinta se asienta.
 
-type Item = { libro: Libro; aspecto: AspectoLibro; ficha: Ficha };
+export type Item = { libro: Libro; aspecto: AspectoLibro; ficha: Ficha; motivo?: string }; // motivo: por qué está en una lista a medida
 type Rect = { left: number; top: number; width: number; height: number };
 
 // Ritmo (constantes de frenado; más alto = llega antes)
@@ -44,10 +44,11 @@ const suave = (x: number) => x * x * (3 - 2 * x);
 type Props = {
   items: Item[];
   inicial?: number; // libro abierto al entrar directamente por /libro/<slug>
-  rutas: Ruta[]; // rutas de lectura («¿Por dónde empiezo?»)
+  rutas?: Ruta[]; // rutas de lectura («¿Por dónde empiezo?»); solo con los 52
+  tituloPagina: string; // título de la pestaña cuando no hay ficha abierta
 };
 
-export default function Estanteria3D({ items, inicial, rutas }: Props) {
+export default function Estanteria3D({ items, inicial, rutas, tituloPagina }: Props) {
   const total = items.length;
   const escenario = useRef<HTMLDivElement>(null);
   const libros = useRef<(HTMLButtonElement | null)[]>([]);
@@ -168,9 +169,9 @@ export default function Estanteria3D({ items, inicial, rutas }: Props) {
     setAbierto(null);
     setCerrando(false);
     libros.current.forEach((el) => el && (el.style.opacity = ""));
-    document.title = "¿Cómo maxear tu conocimiento?";
+    document.title = tituloPagina;
     m.current.despertar();
-  }, []);
+  }, [tituloPagina]);
 
   // Botón «atrás» / «adelante» del navegador
   useEffect(() => {
@@ -323,11 +324,20 @@ export default function Estanteria3D({ items, inicial, rutas }: Props) {
     const e = m.current;
     let asentar: ReturnType<typeof setTimeout>;
 
-    // Trackpad (dos dedos) o rueda: mueve la cinta de forma continua
+    // Trackpad (dos dedos de lado) o Mayús + rueda: mueve la cinta de forma continua.
+    // El gesto vertical se deja en paz para que la página baje con normalidad.
+    // La dirección se decide al empezar el gesto y se mantiene hasta que termina,
+    // para que un dedo algo torcido no salte de una cosa a otra.
+    let direccion: "lado" | "vertical" | null = null;
+    let finGesto: ReturnType<typeof setTimeout>;
     const rueda = (ev: WheelEvent) => {
       if (ev.ctrlKey || abiertoRef.current !== null) return; // pellizco para zoom o ficha abierta: no tocar
+      clearTimeout(finGesto);
+      finGesto = setTimeout(() => (direccion = null), ESPERA_ASENTAR);
+      direccion ??= ev.shiftKey || Math.abs(ev.deltaX) > Math.abs(ev.deltaY) ? "lado" : "vertical";
+      if (direccion === "vertical") return;
       ev.preventDefault();
-      const delta = Math.abs(ev.deltaX) > Math.abs(ev.deltaY) ? ev.deltaX : ev.deltaY;
+      const delta = ev.deltaX || (ev.shiftKey ? ev.deltaY : 0);
       e.objetivo = limitar(e.objetivo + (delta / medidas.espacioMedio) * SENSIBILIDAD_TRACKPAD);
       e.despertar();
       clearTimeout(asentar);
@@ -419,6 +429,7 @@ export default function Estanteria3D({ items, inicial, rutas }: Props) {
     window.addEventListener("keydown", tecla);
     return () => {
       clearTimeout(asentar);
+      clearTimeout(finGesto);
       el.removeEventListener("wheel", rueda);
       el.removeEventListener("pointerdown", pulsar);
       el.removeEventListener("pointerleave", salir);
@@ -431,11 +442,12 @@ export default function Estanteria3D({ items, inicial, rutas }: Props) {
   }, [medidas, limitar, ir, abrir]);
 
   const { libro } = items[activo];
+  const presentes = [...new Set(items.map((it) => it.libro.tramo))];
   const irATramo = (tramo: TramoId) => ir(items.findIndex((it) => it.libro.tramo === tramo));
 
   return (
     <section aria-label="Estantería de libros" className="flex w-full flex-col items-center">
-      <BarraTramos actual={libro.tramo} alElegir={irATramo} duracion={600} />
+      <BarraTramos actual={libro.tramo} alElegir={irATramo} presentes={presentes} duracion={600} />
 
       {/* Escenario: cada libro se coloca desde su centro */}
       <div
@@ -526,15 +538,17 @@ export default function Estanteria3D({ items, inicial, rutas }: Props) {
         <BotonFlecha direccion="siguiente" desactivado={activo === total - 1} alPulsar={() => ir(Math.round(m.current.objetivo) + 1)} />
       </div>
       {/* Rutas de lectura: al pulsar una portada, la estantería se coloca en ese libro y se abre su ficha */}
-      <RutasLectura
-        rutas={rutas}
-        items={items}
-        alAbrir={(i, desde) => {
-          m.current.objetivo = m.current.posicion = i;
-          m.current.despertar();
-          abrir(i, true, desde);
-        }}
-      />
+      {rutas && (
+        <RutasLectura
+          rutas={rutas}
+          items={items}
+          alAbrir={(i, desde) => {
+            m.current.objetivo = m.current.posicion = i;
+            m.current.despertar();
+            abrir(i, true, desde);
+          }}
+        />
+      )}
 
       {/* Ficha del libro abierto */}
       {abierto !== null && (
@@ -542,6 +556,7 @@ export default function Estanteria3D({ items, inicial, rutas }: Props) {
           libro={items[abierto].libro}
           aspecto={items[abierto].aspecto}
           ficha={items[abierto].ficha}
+          motivo={items[abierto].motivo}
           origen={origen}
           cerrando={cerrando}
           alPedirCierre={() => pedirCierre()}

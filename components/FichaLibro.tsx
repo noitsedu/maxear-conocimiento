@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useLayoutEffect, useRef } from "react";
 import PortadaProvisional from "@/components/PortadaProvisional";
 import { tramos } from "@/data/tramos";
+import { enlacesDeCompra } from "@/lib/compra";
 import type { Ficha } from "@/lib/fichas";
 import type { AspectoLibro } from "@/lib/portadas";
 import type { Libro } from "@/lib/tipos";
@@ -20,6 +21,7 @@ type Props = {
   libro: Libro;
   aspecto: AspectoLibro;
   ficha: Ficha;
+  motivo?: string; // por qué está en la lista de esta persona
   origen: Rect | null; // dónde estaba la portada en la estantería (null = sin animación)
   cerrando: boolean;
   alTerminarCierre: () => void;
@@ -40,7 +42,7 @@ function haciaOrigen(el: HTMLElement, origen: Rect) {
   return `translate(${dx}px, ${dy}px) scale(${sx}, ${sy}) rotate(-${INCLINACION}deg)`;
 }
 
-export default function FichaLibro({ libro, aspecto, ficha, origen, cerrando, alTerminarCierre, alPedirCierre, sinMovimiento }: Props) {
+export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerrando, alTerminarCierre, alPedirCierre, sinMovimiento }: Props) {
   const fondo = useRef<HTMLDivElement>(null);
   const desplazable = useRef<HTMLDivElement>(null);
   const portada = useRef<HTMLDivElement>(null);
@@ -86,7 +88,15 @@ export default function FichaLibro({ libro, aspecto, ficha, origen, cerrando, al
     p.getAnimations().forEach((a) => a.cancel());
     p.style.transformOrigin = "0 0";
     const vuelta = p.animate([{ transform: "none" }, { transform: haciaOrigen(p, origen) }], { duration: 720, easing: CURVA, fill: "both" });
-    vuelta.onfinish = alTerminarCierre;
+    // Se cierra al acabar la animación o, si el navegador la ha pausado (pestaña en segundo plano), por tiempo
+    const terminar = () => {
+      clearTimeout(seguro);
+      vuelta.onfinish = null;
+      alTerminarCierre();
+    };
+    const seguro = setTimeout(terminar, 1000);
+    vuelta.onfinish = terminar;
+    return () => clearTimeout(seguro);
   }, [cerrando]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Esc para cerrar y la página de detrás sin scroll mientras está abierta
@@ -159,6 +169,29 @@ export default function FichaLibro({ libro, aspecto, ficha, origen, cerrando, al
                 {ficha.subtitulo}
               </p>
             )}
+
+            {/* En una lista a medida: por qué este libro, y por qué en este punto */}
+            {motivo && (
+              <div data-llega className="mt-7 rounded-[20px] bg-pista px-5 py-4">
+                <p className="text-[13px] font-semibold text-tinta-2">Por qué está en tu lista</p>
+                <p className="mt-1 text-[17px] leading-snug text-pretty text-tinta">{motivo}</p>
+              </div>
+            )}
+
+            {/* Dónde comprarlo */}
+            <div data-llega className="mt-7 flex flex-wrap items-center gap-2.5">
+              {enlacesDeCompra(libro).map(({ tienda, url }) => (
+                <a
+                  key={tienda}
+                  href={url}
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="flex min-h-11 items-center rounded-full border border-linea bg-mando px-5 text-[15px] font-semibold text-tinta shadow-[0_4px_14px_-8px_rgb(0_0_0/.3)] transition outline-none hover:bg-pista focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinta active:scale-[0.97]"
+                >
+                  Buscar en {tienda}
+                </a>
+              ))}
+            </div>
 
             {/* Cuerpo en serif, como la página de un libro */}
             <div className="mt-8 border-t border-linea pt-8 font-serif text-[19px] leading-[1.65] text-tinta/90 sm:text-[20px]">
