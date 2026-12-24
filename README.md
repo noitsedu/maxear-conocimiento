@@ -42,7 +42,9 @@ Cada cambio que llega a la rama `main` se publica solo en Vercel en un par de mi
 
 Con dominio propio, añade en Vercel la variable `SITIO_URL` (por ejemplo `https://midominio.com`) para que las tarjetas al compartir usen esa dirección.
 
-## Aviso
+## Licencia
 
-Las portadas pertenecen a sus editoriales y se muestran solo para identificar cada libro.
+El código es abierto, con [licencia MIT](LICENSE): puedes usarlo y modificarlo si mantienes el aviso de autoría.
+
+La licencia **no incluye las portadas** (`public/portadas/`). Las portadas pertenecen a sus editoriales y se muestran solo para identificar cada libro.
 Si alguna editorial lo solicita, se retira la imagen.
