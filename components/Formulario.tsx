@@ -1,5 +1,6 @@
 "use client";
 
+import { TEXTOS } from "@/data/textos";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { comoParametros, DE_FICCION, GRUPOS, IDIOMAS, MAX_TEMAS, NIVELES, TAMANOS, TIEMPOS, TIPOS, type Respuestas } from "@/lib/listas/respuestas";
@@ -147,7 +148,7 @@ export default function Formulario() {
       )}
 
       <p aria-live="polite" className="mt-6 min-h-6 text-[15px] text-tinta-2">
-        {estado === "creando" ? "Quitándole el polvo a tus libros…" : estado === "error" ? "No he podido crear la lista. Comprueba tu conexión y vuelve a elegir." : ""}
+        {estado === "creando" ? TEXTOS.estados.creando : estado === "error" ? TEXTOS.estados.errorLista : ""}
       </p>
     </section>
   );

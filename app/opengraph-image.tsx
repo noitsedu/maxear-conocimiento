@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
+import { TEXTOS } from "@/data/textos";
 
 // Imagen que aparece al compartir la web en X, WhatsApp, LinkedIn…
 // 1200×628 px (proporción 1,91:1 que usa X en las tarjetas grandes).
@@ -8,7 +9,7 @@ import { ImageResponse } from "next/og";
 // Zona segura: todo lo importante va centrado y la franja inferior (≈ 130 px) queda libre,
 // porque X superpone ahí, abajo a la izquierda, el título y el dominio.
 
-export const alt = "¿Cómo maxear tu conocimiento? 52 libros, uno por semana.";
+export const alt = "¿Cómo maxear tu conocimiento? Más de 1.300 libros, cero gurús.";
 export const size = { width: 1200, height: 628 };
 export const contentType = "image/png";
 
@@ -40,7 +41,7 @@ export default async function Imagen() {
           paddingTop: 62,
         }}
       >
-        <div style={{ fontSize: 22, letterSpacing: 3, color: "#6e6e73", textTransform: "uppercase" }}>52 libros · uno por semana</div>
+        <div style={{ fontSize: 22, letterSpacing: 3, color: "#6e6e73", textTransform: "uppercase" }}>{TEXTOS.imagenAlCompartir}</div>
         <div style={{ marginTop: 14, fontSize: 64, letterSpacing: -2.5, lineHeight: 1.05, textAlign: "center" }}>
           ¿Cómo maxear tu conocimiento?
         </div>

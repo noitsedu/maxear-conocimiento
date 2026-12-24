@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useLayoutEffect, useRef } from "react";
 import PortadaDisenada from "@/components/PortadaDisenada";
+import { TEXTOS } from "@/data/textos";
 import { enlacesDeCompra } from "@/lib/compra";
 import type { AspectoLibro } from "@/lib/portadas";
 import type { Libro } from "@/lib/tipos";
@@ -20,6 +21,7 @@ type Props = {
   aspecto: AspectoLibro;
   gancho?: string; // la frase que vende el libro
   motivo?: string; // y el remate con guasa
+  puesto?: string; // por qué va el primero o el último de la lista
   origen: Rect | null; // dónde estaba la portada en la estantería (null = sin animación)
   cerrando: boolean;
   alTerminarCierre: () => void;
@@ -40,7 +42,7 @@ function haciaOrigen(el: HTMLElement, origen: Rect) {
   return `translate(${dx}px, ${dy}px) scale(${sx}, ${sy}) rotate(-${INCLINACION}deg)`;
 }
 
-export default function FichaLibro({ libro, aspecto, gancho, motivo, origen, cerrando, alTerminarCierre, alPedirCierre, sinMovimiento }: Props) {
+export default function FichaLibro({ libro, aspecto, gancho, motivo, puesto, origen, cerrando, alTerminarCierre, alPedirCierre, sinMovimiento }: Props) {
   const fondo = useRef<HTMLDivElement>(null);
   const desplazable = useRef<HTMLDivElement>(null);
   const portada = useRef<HTMLDivElement>(null);
@@ -166,9 +168,10 @@ export default function FichaLibro({ libro, aspecto, gancho, motivo, origen, cer
             {/* Por qué está aquí: el gancho en grande y el remate debajo (data/catalogo y data/casa.json) */}
             {(gancho || motivo) && (
               <div data-llega className="mt-7 rounded-[22px] bg-pista px-6 py-5 sm:px-7 sm:py-6">
-                <p className="text-[14px] font-semibold text-tinta-2">Por qué está aquí</p>
+                <p className="text-[14px] font-semibold text-tinta-2">{TEXTOS.ficha.etiqueta}</p>
                 {gancho && <p className="mt-2 font-serif text-[23px] leading-[1.32] font-medium tracking-[-0.01em] text-pretty text-tinta sm:text-[27px]">{gancho}</p>}
                 {motivo && <p className="mt-4 text-[17px] leading-[1.5] text-pretty text-tinta-2 sm:text-[18px]">{motivo}</p>}
+                {puesto && <p className="mt-4 text-[15px] font-semibold text-tinta">{puesto}</p>}
               </div>
             )}
 
@@ -182,7 +185,7 @@ export default function FichaLibro({ libro, aspecto, gancho, motivo, origen, cer
                   rel="noopener noreferrer nofollow"
                   className="flex min-h-11 items-center rounded-full border border-linea bg-mando px-5 text-[15px] font-semibold text-tinta shadow-[0_4px_14px_-8px_rgb(0_0_0/.3)] transition outline-none hover:bg-pista focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinta active:scale-[0.97]"
                 >
-                  Buscar en {tienda}
+                  {TEXTOS.ficha.tienda} {tienda}
                 </a>
               ))}
             </div>

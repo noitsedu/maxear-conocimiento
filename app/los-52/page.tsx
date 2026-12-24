@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Estanteria3D from "@/components/Estanteria3D";
 import Marco from "@/components/Marco";
 import ResumenEditorial from "@/components/ResumenEditorial";
+import { TEXTOS } from "@/data/textos";
 import rutasDatos from "@/data/rutas.json";
 import { aItems, catalogo } from "@/lib/catalogo";
 import { resumenDe } from "@/lib/listas/resumen";
@@ -9,7 +10,7 @@ import { resumenDe } from "@/lib/listas/resumen";
 // La lista de la casa: los 52 libros originales y las rutas de «¿Por dónde empiezo?».
 export const metadata: Metadata = {
   title: "La lista de la casa · ¿Cómo maxear tu conocimiento?",
-  description: "52 libros, uno por semana. Entra por curiosidad y sal pensando distinto.",
+  description: TEXTOS.listaDeLaCasa,
   alternates: { canonical: "/los-52" },
 };
 
@@ -27,10 +28,10 @@ export default function PaginaLos52() {
     <Marco>
       <header className="px-6 text-center">
         <h1 className="font-serif text-[34px] leading-[1.08] font-semibold tracking-[-0.02em] text-tinta sm:text-[46px]">La lista de la casa</h1>
-        <p className="mt-2 text-[16px] leading-snug text-balance text-tinta-2 sm:text-[19px]">52 libros, uno por semana. Entra por curiosidad y sal pensando distinto.</p>
+        <p className="mt-2 text-[16px] leading-snug text-balance text-tinta-2 sm:text-[19px]">{TEXTOS.listaDeLaCasa}</p>
       </header>
       <div className="mt-5 w-full">
-        <Estanteria3D items={items} rutas={rutas} tituloPagina={String(metadata.title)} urlCierre="/los-52" />
+        <Estanteria3D items={items} rutas={rutas} tituloPagina={String(metadata.title)} urlCierre="/los-52" esLista />
       </div>
       <ResumenEditorial {...resumenDe({ items, catalogo, deLaCasa: true })} />
     </Marco>

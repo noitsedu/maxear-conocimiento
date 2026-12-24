@@ -35,23 +35,21 @@ const PERSONAJE: Partial<Record<CategoriaId, string>> = {
   humor: "peligro en los funerales",
 };
 
-/** «Mitad lobo de Wall Street, mitad navaja suiza» */
+/** «Lobo de Wall Street, navaja suiza y, con dos vinos, hacker con abuela». Sin fracciones: los temas no van a partes iguales. */
 export function tituloGracioso({ temas }: Pick<Respuestas, "temas">): string {
-  const p = temas.map((t) => PERSONAJE[t]!);
-  if (p.length === 1) return `Camino de ser ${p[0]}`;
-  const parte = p.length === 2 ? "mitad" : "un tercio";
-  const frase = p.map((x) => `${parte} ${x}`).join(", ");
+  const [uno, dos, tres] = temas.map((t) => PERSONAJE[t]!);
+  const frase = tres ? `${uno}, ${dos} y, con dos vinos, ${tres}` : dos ? `${uno} de día, ${dos} de noche` : `aspirante a ${uno}`;
   return frase[0].toUpperCase() + frase.slice(1);
 }
 
 const REMATE: Record<Respuestas["nivel"], string> = {
-  nada: "El primero es tan fácil que te quedas sin excusas.",
-  algo: "Empiezan dándote la mano y acaban echándote un pulso.",
-  bastante: "Del aperitivo al chuletón, y sin relleno.",
-  mucho: "Los últimos muerden. Tú lo has pedido.",
+  nada: "El primero se lee casi solo. Los demás te necesitan a ti.",
+  algo: "Empiezan de cañas y acaban pidiéndote explicaciones.",
+  bastante: "Del aperitivo al chuletón.",
+  mucho: "Suben hasta donde no llegan los resúmenes.",
 };
 
-/** «20 libros de finanzas técnicas, tecnología y arte. Empiezan dándote…» */
+/** «20 libros: finanzas técnicas + tecnología + arte. Del aperitivo al chuletón.» */
 export function detalleDe({ temas, nivel }: Pick<Respuestas, "temas" | "nivel">, cuantos: number): string {
   const nombres = temas.map((t) => TEMAS.find((x) => x.id === t)!.nombre.toLowerCase());
   return `${cuantos} libros: ${nombres.join(" + ")}. ${REMATE[nivel]}`;

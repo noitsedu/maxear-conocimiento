@@ -1,3 +1,4 @@
+import { TEXTOS } from "@/data/textos";
 import { enlacesDeCompra } from "@/lib/compra";
 import { leerLista } from "@/lib/listas/leer";
 import { ALTO, ANCHO, Documento, enLineas } from "@/lib/pdf/documento";
@@ -48,7 +49,7 @@ export async function GET(req: Request) {
     ly += 3;
     for (const l of ganchoL) (doc.texto(l, TEXTO, ly, "libro", 12), (ly += 15.5));
     let x = TEXTO;
-    for (const { tienda, url } of enlacesDeCompra(libro)) x += doc.enlace(`Comprar en ${tienda}`, url, x, ly + 3, 10.5) + 18;
+    for (const { tienda, url } of enlacesDeCompra(libro)) x += doc.enlace(`${TEXTOS.ficha.tienda} ${tienda}`, url, x, ly + 3, 10.5) + 18;
     y += alto + 14;
   }
 

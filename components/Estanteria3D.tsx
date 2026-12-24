@@ -5,6 +5,7 @@ import BarraTramos from "@/components/BarraTramos";
 import FichaLibro from "@/components/FichaLibro";
 import Libro3D from "@/components/Libro3D";
 import RutasLectura, { type Ruta } from "@/components/RutasLectura";
+import { SOBRIOS, TEXTOS } from "@/data/textos";
 import type { Item } from "@/lib/catalogo";
 import { grosorDe } from "@/lib/lomo";
 import type { TramoId } from "@/lib/tipos";
@@ -45,10 +46,11 @@ type Props = {
   inicial?: number; // libro abierto al entrar directamente por /libro/<slug>
   rutas?: Ruta[]; // rutas de lectura («¿Por dónde empiezo?»); solo con los 52
   tituloPagina: string; // título de la pestaña cuando no hay ficha abierta
+  esLista?: boolean; // una lista con principio y final (en /libro/<slug> solo hay libros vecinos)
   urlCierre: string; // dirección de esta estantería, al cerrar una ficha a la que se entró directamente
 };
 
-export default function Estanteria3D({ items, inicial, rutas, tituloPagina, urlCierre }: Props) {
+export default function Estanteria3D({ items, inicial, rutas, tituloPagina, urlCierre, esLista = false }: Props) {
   const total = items.length;
   const escenario = useRef<HTMLDivElement>(null);
   const libros = useRef<(HTMLButtonElement | null)[]>([]);
@@ -557,6 +559,7 @@ export default function Estanteria3D({ items, inicial, rutas, tituloPagina, urlC
           aspecto={items[abierto].aspecto}
           gancho={items[abierto].gancho}
           motivo={items[abierto].motivo}
+          puesto={esLista ? puestoDe(items, abierto) : undefined}
           origen={origen}
           cerrando={cerrando}
           alPedirCierre={() => pedirCierre()}
@@ -566,6 +569,13 @@ export default function Estanteria3D({ items, inicial, rutas, tituloPagina, urlC
       )}
     </section>
   );
+}
+
+/** Por qué va el primero o el último. Solo si es verdad: el primero es de los fáciles y el último, de los duros. */
+function puestoDe(items: Item[], i: number): string | undefined {
+  if (items.length < 2 || SOBRIOS.has(items[i].libro.slug)) return;
+  if (i === 0 && items[i].libro.tramo === 1) return TEXTOS.ficha.primero;
+  if (i === items.length - 1 && items[i].libro.tramo >= 3) return TEXTOS.ficha.ultimo;
 }
 
 /** Botón redondo de cristal con chevron, estilo Apple. */

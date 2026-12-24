@@ -2,14 +2,12 @@
 
 import Image from "next/image";
 import PortadaDisenada from "@/components/PortadaDisenada";
+import { tramos } from "@/data/tramos";
 import type { AspectoLibro } from "@/lib/portadas";
 import type { Libro } from "@/lib/tipos";
 
 // «¿Por dónde empiezo?»: 5 rutas temáticas de 4 libros, uno de cada tramo
 // (de lo que engancha a lo que va en serio). Los datos están en data/rutas.json.
-
-// Nombre corto de cada tramo para la etiqueta bajo la portada
-const NOMBRE_CORTO = { 1: "Engancharte", 2: "Despertar", 3: "Exigirte", 4: "En serio" } as const;
 
 type Rect = { left: number; top: number; width: number; height: number };
 type Item = { libro: Libro; aspecto: AspectoLibro };
@@ -81,7 +79,7 @@ export default function RutasLectura({ rutas, items, alAbrir }: Props) {
                       </span>
                       <span className="text-center text-[11px] leading-tight font-medium text-tinta-2">
                         <span className="max-sm:hidden">{paso + 1} · </span>
-                        {NOMBRE_CORTO[libro.tramo]}
+                        {tramos[libro.tramo].nombre}
                       </span>
                     </button>
                   </div>

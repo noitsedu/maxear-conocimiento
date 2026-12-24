@@ -2,10 +2,10 @@ import type { Tramo, TramoId } from "@/lib/tipos";
 
 // Los 4 tramos del itinerario (sección 1 del brief).
 export const tramos: Record<TramoId, Tramo> = {
-  1: { id: 1, nombre: "Para engancharte", descripcion: "Libros apetecibles y fáciles; despiertan curiosidad y te ponen a buscar patrones." },
-  2: { id: 2, nombre: "Para despertar", descripcion: "Más exigentes; te hacen pensar más, pero cuestan algo más." },
-  3: { id: 3, nombre: "Para exigirte", descripcion: "Difíciles, densos, con muchas páginas." },
-  4: { id: 4, nombre: "Para los que van en serio", descripcion: "Complicados de verdad: manuales, obras magnas." },
+  1: { id: 1, nombre: "Sin excusas", descripcion: "Se leen casi solos." },
+  2: { id: 2, nombre: "Con café", descripcion: "Ya te llevan la contraria." },
+  3: { id: 3, nombre: "Con lápiz", descripcion: "Vas a subrayar. Y a releer." },
+  4: { id: 4, nombre: "Con casco", descripcion: "De los que se citan mucho y se terminan poco." },
 };
 
 /** Densidad en puntos: tramo 2 → «●●○○» */

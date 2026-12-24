@@ -18,13 +18,6 @@ export type Resumen = {
 
 type Datos = { items: Item[]; catalogo: LibroCatalogo[]; respuestas?: Respuestas | null; deLaCasa?: boolean };
 
-const FUNCION: Record<TramoId, string> = {
-  1: "Coges ritmo. Se leen casi solos.",
-  2: "Ya discuten contigo. Conviene ir más despacio.",
-  3: "Piden lápiz y alguna relectura.",
-  4: "Los que se recuerdan años. Aquí no hay prisa.",
-};
-
 const cifra = (n: number) => n.toLocaleString("es-ES", { useGrouping: "always" } as Intl.NumberFormatOptions);
 const cuantos = (n: number) => `${cifra(n)} ${n === 1 ? "libro" : "libros"}`;
 const nombreDe = (t: CategoriaId) => (TEMAS.find((x) => x.id === t)?.nombre ?? categorias[t].nombre).toLowerCase();
@@ -65,7 +58,7 @@ function seleccionDe({ items, catalogo, respuestas, deLaCasa }: Datos): Resumen[
   const falta = sinLibros.length ? ` De ${enumerar(sinLibros.map(nombreDe))} no hay ninguno que encajara con lo que pediste.` : "";
   return {
     tesis: `${partes.join("; ")}.`,
-    cobertura: `En el catálogo hay ${cuantos(candidatos)} de tus temas${idioma === "ambos" ? "" : " en el idioma que pediste"}. Aquí ${libros.length === 1 ? "está uno" : `están ${libros.length}`}${reparto.length > 1 ? `: ${enumerar(reparto)}` : libros.length > 1 ? `, todos de ${nombreDe(temas.find((t) => cuenta.get(t))!)}` : ""}.${falta}${matiz && ` ${matiz}`}`,
+    cobertura: `Había ${cuantos(candidatos).replace("libro", "candidato")}. ${libros.length === 1 ? "Ha pasado uno" : `Han pasado ${libros.length}`}${reparto.length > 1 ? `: ${enumerar(reparto)}` : libros.length > 1 ? `, todos de ${nombreDe(temas.find((t) => cuenta.get(t))!)}` : ""}.${candidatos > libros.length ? " El resto sigue en el banquillo." : ""}${falta}${matiz && ` ${matiz}`}`,
   };
 }
 
@@ -75,13 +68,13 @@ function ordenDe({ items }: Datos): Resumen["orden"] {
   const primero = libros[0].titulo;
   const ultimo = libros[libros.length - 1].titulo;
   return {
-    entrada: libros.length > 1 ? `De menos a más difícil: abres con «${primero}» y cierras con «${ultimo}».` : `Un solo libro: «${primero}». El orden está fácil.`,
+    entrada: libros.length > 1 ? `De menos a más: abres con «${primero}» y cierras con «${ultimo}». Al revés también se puede, pero se sufre.` : `Un solo libro: «${primero}». El orden está fácil.`,
     tramos: presentes.map((id) => {
       const suyos = libros.filter((l) => l.tramo === id);
       const semanas = suyos.map((l) => l.semanas);
       const [min, max] = [Math.min(...semanas), Math.max(...semanas)];
       const tiempo = min === max ? `~${min} ${min === 1 ? "semana" : "semanas"}` : `~${min} a ${max} semanas`;
-      return { id, nombre: tramos[id].nombre, funcion: FUNCION[id], medida: `${cuantos(suyos.length)}, ${tiempo}${suyos.length > 1 ? " cada uno" : ""}` };
+      return { id, nombre: tramos[id].nombre, funcion: tramos[id].descripcion, medida: `${cuantos(suyos.length)}, ${tiempo}${suyos.length > 1 ? " cada uno" : ""}` };
     }),
   };
 }
@@ -90,11 +83,11 @@ function portadasDe({ items, respuestas }: Datos): Resumen["portadas"] {
   const reales = items.filter((it) => it.aspecto.portada).length;
   const disenadas = items.length - reales;
   const color = !disenadas
-    ? "Todas las portadas son de ediciones reales, y cada lomo toma sus colores."
-    : `${reales ? `Hay ${reales} ${reales === 1 ? "portada real" : "portadas reales"} y ${disenadas} ${disenadas === 1 ? "diseñada" : "diseñadas"} aquí. En las diseñadas, el` : "El"} color y el dibujo salen del tema: cuentan el género, no el argumento.`;
+    ? "Las portadas son de ediciones reales, y cada lomo les copia los colores."
+    : `${reales ? `Hay ${reales} ${reales === 1 ? "portada real" : "portadas reales"} y ${disenadas} ${disenadas === 1 ? "diseñada" : "diseñadas"} aquí. En las diseñadas, el` : "El"} color y el dibujo salen del tema.`;
   return {
-    cambia: `El libro del centro gira y enseña la portada; los demás esperan de lomo.${respuestas ? " Al barajar cambian los libros y su número." : ""}`,
-    constante: `${color} Un mismo libro, en el mismo idioma, lleva siempre la misma portada, y un lomo más grueso significa más semanas de lectura.`,
+    cambia: `El del centro posa; los demás, de perfil.${respuestas ? " Al barajar cambian los libros, no su ropa." : ""}`,
+    constante: `${color} El lomo gordo avisa: ahí hay semanas.`,
   };
 }
 

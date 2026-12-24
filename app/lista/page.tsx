@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
 import AccionesLista from "@/components/AccionesLista";
 import Estanteria3D from "@/components/Estanteria3D";
 import Marco from "@/components/Marco";
 import ResumenEditorial from "@/components/ResumenEditorial";
+import { TEXTOS } from "@/data/textos";
 import { catalogo } from "@/lib/catalogo";
 import { leerLista } from "@/lib/listas/leer";
 import { resumenDe } from "@/lib/listas/resumen";
@@ -26,7 +28,17 @@ export async function generateMetadata(props: PageProps<"/lista">): Promise<Meta
 
 async function Lista(props: PageProps<"/lista">) {
   const { libros, items, respuestas, parametros, consulta, titulo, detalle } = leerLista(await props.searchParams);
-  if (!libros.length) redirect("/");
+  if (!libros.length) {
+    if (!(await props.searchParams).l) redirect("/"); // sin lista en la dirección: al formulario
+    return (
+      <div className="flex flex-col items-center px-6 pt-24 text-center">
+        <h1 className="font-serif text-[25px] leading-tight font-semibold text-balance text-tinta sm:text-[34px]">{TEXTOS.estados.listaVacia}</h1>
+        <Link href="/" className="mt-7 flex min-h-12 items-center rounded-full bg-tinta px-8 text-[17px] font-semibold text-fondo transition outline-none hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinta">
+          {TEXTOS.acciones.crear}
+        </Link>
+      </div>
+    );
+  }
   return (
     <>
       <header className="px-6 text-center">
@@ -36,7 +48,7 @@ async function Lista(props: PageProps<"/lista">) {
       <AccionesLista respuestas={parametros} consulta={consulta} titulo={titulo} />
       <div className="mt-4 w-full">
         {/* «key»: cada lista estrena estantería y empieza por su primer libro */}
-        <Estanteria3D key={consulta} items={items} tituloPagina={`${titulo} · ¿Cómo maxear tu conocimiento?`} urlCierre={`/lista?${consulta}`} />
+        <Estanteria3D key={consulta} items={items} tituloPagina={`${titulo} · ¿Cómo maxear tu conocimiento?`} urlCierre={`/lista?${consulta}`} esLista />
       </div>
       <ResumenEditorial {...resumenDe({ items, catalogo, respuestas })} />
     </>
@@ -46,7 +58,7 @@ async function Lista(props: PageProps<"/lista">) {
 export default function PaginaLista(props: PageProps<"/lista">) {
   return (
     <Marco>
-      <Suspense fallback={<p className="pt-24 text-[17px] text-tinta-2">Colocando tus libros…</p>}>
+      <Suspense fallback={<p className="pt-24 text-[17px] text-tinta-2">{TEXTOS.estados.colocando}</p>}>
         <Lista {...props} />
       </Suspense>
     </Marco>

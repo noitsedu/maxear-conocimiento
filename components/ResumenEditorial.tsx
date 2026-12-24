@@ -10,7 +10,7 @@ export default function ResumenEditorial({ seleccion, orden, portadas }: Resumen
   return (
     <section aria-label="Resumen editorial" className="mx-auto mt-20 grid w-full max-w-[1080px] gap-12 px-6 pb-16 md:grid-cols-3 md:gap-10">
       <div>
-        <h2 className={TITULO}>Por qué estos libros</h2>
+        <h2 className={TITULO}>Por qué estos y no otros</h2>
         <p className={`${TEXTO} text-tinta!`}>{seleccion.tesis}</p>
         <p className={TEXTO}>{seleccion.cobertura}</p>
       </div>
@@ -29,7 +29,7 @@ export default function ResumenEditorial({ seleccion, orden, portadas }: Resumen
         </dl>
       </div>
       <div>
-        <h2 className={TITULO}>Qué cambia en las portadas</h2>
+        <h2 className={TITULO}>Por qué tienen esa pinta</h2>
         <p className={`${TEXTO} text-tinta!`}>{portadas.cambia}</p>
         <p className={TEXTO}>{portadas.constante}</p>
       </div>

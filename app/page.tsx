@@ -20,7 +20,7 @@ export default function PaginaInicio() {
         href="/los-52"
         className="mt-auto flex min-h-11 items-center rounded-full px-4 text-[15px] font-medium text-tinta-2 underline decoration-tinta-3 underline-offset-4 transition outline-none hover:text-tinta focus-visible:outline-2 focus-visible:outline-tinta"
       >
-        ¿Prefieres no decidir nada? Aquí tienes 52, uno por semana
+        ¿Prefieres no decidir nada? Aquí tienes 52 ya elegidos
       </Link>
     </main>
   );
