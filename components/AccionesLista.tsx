@@ -3,48 +3,72 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
+import MenuCompartir from "@/components/MenuCompartir";
 
-// Botones de una lista: otra distinta con las mismas respuestas, compartir y volver a empezar.
+// Los tres botones de una lista, cada uno con su explicación debajo:
+// compartirla, barajar (otros libros, mismas respuestas) y empezar de nuevo.
 
-const PASTILLA =
-  "flex min-h-10 shrink-0 items-center rounded-full border border-linea bg-pista px-3 text-[13px] sm:px-4 sm:text-[14px] font-medium whitespace-nowrap text-tinta transition outline-none hover:bg-mando focus-visible:outline-2 focus-visible:outline-tinta active:scale-[0.97] disabled:opacity-50";
+const BOTON =
+  "flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-linea bg-pista px-3 text-[14px] font-semibold whitespace-nowrap text-tinta transition outline-none hover:bg-mando focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinta active:scale-[0.97] disabled:opacity-50 sm:px-5 sm:text-[15px]";
+const NOTA = "mt-1.5 px-1 text-center text-[12px] leading-[1.3] text-balance text-tinta-2 sm:text-[13px]";
 
-export default function AccionesLista({ respuestas, slugs }: { respuestas: string; slugs: string[] }) {
+const Icono = ({ d, gira }: { d: string; gira?: boolean }) => (
+  <svg aria-hidden width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className={`shrink-0 max-[419px]:hidden ${gira ? "motion-safe:animate-spin" : ""}`}>
+    <path d={d} />
+  </svg>
+);
+
+export default function AccionesLista({ respuestas, consulta, titulo }: { respuestas: string; consulta: string; titulo: string }) {
   const router = useRouter();
-  const [cambiando, cambiar] = useTransition();
-  const [copiado, setCopiado] = useState<"" | "ok" | "mal">("");
+  const [barajando, cambiar] = useTransition();
+  const [fallo, setFallo] = useState(false);
+  const [compartiendo, setCompartiendo] = useState(false);
 
-  const otra = () =>
+  // Otros libros con las mismas respuestas; «no» son los que ya se están viendo
+  const barajar = () =>
     cambiar(async () => {
-      const res = await fetch(`/api/lista?${respuestas}&no=${slugs.join(",")}`).catch(() => null);
+      const slugs = new URLSearchParams(consulta).get("l");
+      const res = await fetch(`/api/lista?${respuestas}&no=${slugs}`).catch(() => null);
       const url = res?.ok && (await res.json()).url;
+      setFallo(!url);
       if (url) router.push(url);
     });
 
-  const compartir = async () => {
-    const url = window.location.href;
-    // En el móvil, el menú de compartir; en el ordenador, se copia
-    if (navigator.share && window.matchMedia("(pointer: coarse)").matches) {
-      await navigator.share({ title: document.title, url }).catch(() => {}); // si la persona cancela, no pasa nada
-      return;
-    }
-    setCopiado(await navigator.clipboard.writeText(url).then(() => "ok" as const, () => "mal" as const));
-    setTimeout(() => setCopiado(""), 2500);
-  };
-
   return (
-    <div className="mt-4 flex max-w-full gap-1.5 overflow-x-auto px-2 sm:gap-2 pb-1 [scrollbar-width:none]">
-      <button type="button" onClick={compartir} className={PASTILLA}>
-        <span aria-live="polite">{copiado === "ok" ? "Enlace copiado" : copiado === "mal" ? "Cópialo de la barra de arriba" : "Compartir"}</span>
-      </button>
-      {respuestas && (
-        <button type="button" onClick={otra} disabled={cambiando} className={PASTILLA}>
-          {cambiando ? "Buscando otros…" : "Otros libros"}
+    <div className={`mt-5 grid w-full gap-2 px-3 sm:gap-4 ${respuestas ? "max-w-[620px] grid-cols-3" : "max-w-[420px] grid-cols-2"}`}>
+      <div>
+        <button type="button" onClick={() => setCompartiendo(true)} aria-haspopup="dialog" className={BOTON}>
+          <Icono d="M12 15V4M8 7.5L12 3.5l4 4M6 11H5v9h14v-9h-1" />
+          Compartir
         </button>
+        <p className={NOTA}>Enlace, imagen o PDF</p>
+      </div>
+      {respuestas && (
+        <div>
+          <button type="button" onClick={barajar} disabled={barajando} aria-describedby="nota-barajar" className={BOTON}>
+            <Icono d="M3 7h3.5c5 0 6 10 11 10H21M3 17h3.5c1.6 0 2.8-1 3.8-2.5M13.2 9.5C14.300 8 15.600 7 17.500 7H21M18 4l3 3-3 3M18 14l3 3-3 3" />
+            {barajando ? "Barajando…" : "Barajar"}
+          </button>
+          <p id="nota-barajar" aria-live="polite" className={NOTA}>
+            {fallo ? "Se me han caído las cartas. Prueba otra vez" : "Salen otros libros de los temas que elegiste"}
+          </p>
+        </div>
       )}
-      <Link href="/" className={PASTILLA}>
-        {respuestas ? "Cambiar respuestas" : "Crear mi lista"}
-      </Link>
+      <div>
+        <Link href="/" className={BOTON}>
+          <Icono d="M4 5v5h5M4.500 10a8 8 0 1 1-.4 4" />
+          {respuestas ? (
+            <>
+              <span className="sm:hidden">De nuevo</span>
+              <span className="max-sm:hidden">Empezar de nuevo</span>
+            </>
+          ) : (
+            "Crear mi lista"
+          )}
+        </Link>
+        <p className={NOTA}>{respuestas ? "Vuelves al formulario, sin rencores" : "Seis preguntas y es tuya"}</p>
+      </div>
+      <MenuCompartir consulta={consulta} titulo={titulo} abierto={compartiendo} alCerrar={() => setCompartiendo(false)} />
     </div>
   );
 }

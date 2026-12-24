@@ -21,7 +21,7 @@ export async function generateMetadata(props: PageProps<"/libro/[slug]">): Promi
   const [libro] = porSlugs([slug]);
   if (!libro) return {};
   const titulo = `${libro.titulo} · ¿Cómo maxear tu conocimiento?`;
-  const descripcion = libro.porque || `${libro.titulo}, de ${libro.autor}`;
+  const descripcion = libro.gancho || `${libro.titulo}, de ${libro.autor}`;
   // Al compartir un libro: su título y su frase, con la misma imagen de la web
   return {
     title: titulo,

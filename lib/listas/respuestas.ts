@@ -23,6 +23,7 @@ export const GRUPOS: { nombre: string; temas: Tema[] }[] = [
       { id: "matematicas", nombre: "Matemáticas" },
       { id: "estadistica", nombre: "Estadística y datos" },
       { id: "filosofia", nombre: "Filosofía" },
+      { id: "comunicacion", nombre: "Hablar y escribir bien" },
     ],
   },
   {
@@ -31,6 +32,7 @@ export const GRUPOS: { nombre: string; temas: Tema[] }[] = [
       { id: "filosofia-practica", nombre: "Filosofía práctica" },
       { id: "desarrollo-personal", nombre: "Hábitos y desarrollo personal" },
       { id: "psicologia", nombre: "Psicología" },
+      { id: "salud", nombre: "Salud y deporte" },
       { id: "biografia", nombre: "Vidas reales" },
     ],
   },
@@ -42,7 +44,16 @@ export const GRUPOS: { nombre: string; temas: Tema[] }[] = [
       { id: "derecho", nombre: "Derecho y justicia" },
       { id: "ciencia", nombre: "Ciencia" },
       { id: "tecnologia", nombre: "Tecnología" },
+      { id: "naturaleza", nombre: "Naturaleza y animales" },
+      { id: "mitos", nombre: "Mitos y religiones" },
+    ],
+  },
+  {
+    nombre: "Por puro gusto",
+    temas: [
       { id: "arte", nombre: "Arte" },
+      { id: "musica-cine", nombre: "Música y cine" },
+      { id: "viajes", nombre: "Viajes y aventura" },
     ],
   },
   {
@@ -51,14 +62,16 @@ export const GRUPOS: { nombre: string; temas: Tema[] }[] = [
       { id: "literatura", nombre: "Literatura" },
       { id: "misterio", nombre: "Misterio y suspense" },
       { id: "ciencia-ficcion", nombre: "Ciencia ficción y fantasía" },
+      { id: "comic", nombre: "Cómic y novela gráfica" },
+      { id: "humor", nombre: "Humor" },
     ],
   },
 ];
 export const TEMAS = GRUPOS.flatMap((g) => g.temas);
 
 export const MAX_TEMAS = 3;
-/** Temas que ya son novela: si solo se eligen estos, sobra preguntar «¿novela o no ficción?». */
-export const DE_FICCION: CategoriaId[] = ["literatura", "misterio", "ciencia-ficcion"];
+/** Temas que ya son historias: si solo se eligen estos, sobra preguntar «¿novela o no ficción?». */
+export const DE_FICCION: CategoriaId[] = ["literatura", "misterio", "ciencia-ficcion", "comic", "humor"];
 
 export const TIPOS = [
   { id: "ensayo", nombre: "Directo al grano", nota: "No ficción: ideas, hechos y explicaciones" },

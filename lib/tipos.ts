@@ -23,6 +23,14 @@ export type CategoriaId =
   | "tecnologia"
   | "ciencia-ficcion"
   | "misterio"
+  | "salud"
+  | "naturaleza"
+  | "viajes"
+  | "comunicacion"
+  | "mitos"
+  | "musica-cine"
+  | "comic"
+  | "humor"
   | "especial";
 
 export type TramoId = 1 | 2 | 3 | 4;

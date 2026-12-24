@@ -3,9 +3,7 @@
 import Image from "next/image";
 import { useEffect, useLayoutEffect, useRef } from "react";
 import PortadaDisenada from "@/components/PortadaDisenada";
-import { tramos } from "@/data/tramos";
 import { enlacesDeCompra } from "@/lib/compra";
-import type { Ficha } from "@/lib/fichas";
 import type { AspectoLibro } from "@/lib/portadas";
 import type { Libro } from "@/lib/tipos";
 
@@ -20,8 +18,8 @@ type Rect = { left: number; top: number; width: number; height: number };
 type Props = {
   libro: Libro;
   aspecto: AspectoLibro;
-  ficha: Ficha;
-  motivo?: string; // por qué está aquí este libro
+  gancho?: string; // la frase que vende el libro
+  motivo?: string; // y el remate con guasa
   origen: Rect | null; // dónde estaba la portada en la estantería (null = sin animación)
   cerrando: boolean;
   alTerminarCierre: () => void;
@@ -42,7 +40,7 @@ function haciaOrigen(el: HTMLElement, origen: Rect) {
   return `translate(${dx}px, ${dy}px) scale(${sx}, ${sy}) rotate(-${INCLINACION}deg)`;
 }
 
-export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerrando, alTerminarCierre, alPedirCierre, sinMovimiento }: Props) {
+export default function FichaLibro({ libro, aspecto, gancho, motivo, origen, cerrando, alTerminarCierre, alPedirCierre, sinMovimiento }: Props) {
   const fondo = useRef<HTMLDivElement>(null);
   const desplazable = useRef<HTMLDivElement>(null);
   const portada = useRef<HTMLDivElement>(null);
@@ -114,8 +112,6 @@ export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerr
     };
   }, [alPedirCierre]);
 
-  const etiqueta = `${String(libro.n).padStart(2, "0")} · ${tramos[libro.tramo].nombre}${libro.enIngles ? " · En inglés" : ""}`;
-
   return (
     <div role="dialog" aria-modal="true" aria-label={libro.titulo} className="fixed inset-0 z-[200]">
       {/* Fondo de la ficha */}
@@ -155,26 +151,24 @@ export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerr
 
           {/* Texto */}
           <div ref={texto} className="max-w-[620px] md:pt-4">
-            <p data-llega className="text-[13px] font-semibold tracking-[0.06em] text-tinta-2 uppercase">
-              {etiqueta}
-            </p>
-            <h1 data-llega className="mt-3 font-serif text-[36px] leading-[1.06] font-bold tracking-[-0.015em] text-balance text-tinta sm:text-[48px]">
+            {libro.enIngles && (
+              <p data-llega className="mb-3 text-[15px] font-semibold text-tinta-2">
+                En inglés
+              </p>
+            )}
+            <h1 data-llega className="font-serif text-[36px] leading-[1.06] font-bold tracking-[-0.015em] text-balance text-tinta sm:text-[48px]">
               {libro.titulo}
             </h1>
             <p data-llega className="mt-3 text-[17px] text-tinta-2 sm:text-[19px]">
               {libro.autor}
             </p>
-            {ficha.subtitulo && (
-              <p data-llega className="mt-7 text-[20px] leading-snug font-medium tracking-[-0.015em] text-balance text-tinta sm:text-[22px]">
-                {ficha.subtitulo}
-              </p>
-            )}
 
-            {/* Por qué está aquí, con humor (data/catalogo y data/casa.json) */}
-            {motivo && (
-              <div data-llega className="mt-7 rounded-[20px] bg-pista px-5 py-4">
-                <p className="text-[13px] font-semibold text-tinta-2">Por qué está aquí</p>
-                <p className="mt-1 font-serif text-[19px] leading-[1.45] text-pretty text-tinta sm:text-[21px]">{motivo}</p>
+            {/* Por qué está aquí: el gancho en grande y el remate debajo (data/catalogo y data/casa.json) */}
+            {(gancho || motivo) && (
+              <div data-llega className="mt-7 rounded-[22px] bg-pista px-6 py-5 sm:px-7 sm:py-6">
+                <p className="text-[14px] font-semibold text-tinta-2">Por qué está aquí</p>
+                {gancho && <p className="mt-2 font-serif text-[23px] leading-[1.32] font-medium tracking-[-0.01em] text-pretty text-tinta sm:text-[27px]">{gancho}</p>}
+                {motivo && <p className="mt-4 text-[17px] leading-[1.5] text-pretty text-tinta-2 sm:text-[18px]">{motivo}</p>}
               </div>
             )}
 
@@ -192,30 +186,6 @@ export default function FichaLibro({ libro, aspecto, ficha, motivo, origen, cerr
                 </a>
               ))}
             </div>
-
-            {/* Cuerpo en serif, como la página de un libro (solo si el libro tiene ficha larga) */}
-            {ficha.texto.length > 0 && (
-            <div className="mt-8 border-t border-linea pt-8 font-serif text-[19px] leading-[1.65] text-tinta/90 sm:text-[20px]">
-                <>
-                  {ficha.texto.map((p, i) => (
-                    <p key={i} data-llega className="mb-5 text-pretty">
-                      {p}
-                    </p>
-                  ))}
-                  {/* Por qué leerlo: el gancho destacado y después el texto de venta */}
-                  {ficha.gancho && (
-                    <p data-llega className="mt-9 mb-4 text-[23px] leading-[1.3] font-semibold tracking-[-0.01em] text-balance text-tinta sm:text-[26px]">
-                      {ficha.gancho}
-                    </p>
-                  )}
-                  {ficha.venta && (
-                    <p data-llega className="mb-5 text-pretty">
-                      {ficha.venta}
-                    </p>
-                  )}
-                </>
-            </div>
-            )}
           </div>
         </div>
       </div>

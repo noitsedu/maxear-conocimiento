@@ -19,7 +19,8 @@ const NOVELAS_DE_OTROS_TEMAS = new Set([
   "stilton-isla-del-tesoro", "matar-a-un-ruisenor", "el-hombre-que-calculaba", "a-sangre-fria", "tiempo-de-matar", "la-tapadera",
   "el-mundo-de-sofia", "zen-y-el-arte-del-mantenimiento-de-la-motocicleta", "la-nausea", "planilandia", "el-teorema-del-loro",
   "el-tio-petros-y-la-conjetura-de-goldbach", "el-diablo-de-los-numeros", "anhelo-de-vivir", "la-agonia-y-el-extasis",
-  "la-joven-de-la-perla", "el-dia-que-nietzsche-lloro", "la-meta",
+  "la-joven-de-la-perla", "el-dia-que-nietzsche-lloro", "la-meta", "circe", "la-cancion-de-aquiles", "leyendas",
+  "las-mil-y-una-noches", "mitos-nordicos", "metamorfosis", "el-clamor-de-los-bosques",
 ]);
 const esNovela = (l: LibroCatalogo) => DE_FICCION.includes(l.categoria) || (l.categoria === "derecho" && l.tema2 === "literatura") || NOVELAS_DE_OTROS_TEMAS.has(l.slug);
 
@@ -51,7 +52,7 @@ export function elegir(r: Respuestas, catalogo: LibroCatalogo[], excluir: string
   const coger = (de: LibroCatalogo[], cuantos: number) => {
     for (let i = 0; i < cuantos && elegidos.length < r.cuantos; i++) {
       // Entre los disponibles, primero el tema que lleva menos libros; como mucho 2 por autor
-      const libres = de.filter((l) => !elegidos.includes(l) && (porAutor.get(l.autor) ?? 0) < 2);
+      const libres = de.filter((l) => !elegidos.includes(l) && (l.autor === "Anónimo" || (porAutor.get(l.autor) ?? 0) < 2));
       if (!libres.length) return;
       const minimo = Math.min(...libres.map((l) => porTema.get(temaDe(l)) ?? 0));
       const l = libres.find((x) => (porTema.get(temaDe(x)) ?? 0) === minimo)!;

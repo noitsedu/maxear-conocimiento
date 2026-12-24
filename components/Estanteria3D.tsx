@@ -554,7 +554,7 @@ export default function Estanteria3D({ items, inicial, rutas, tituloPagina, urlC
         <FichaLibro
           libro={items[abierto].libro}
           aspecto={items[abierto].aspecto}
-          ficha={items[abierto].ficha}
+          gancho={items[abierto].gancho}
           motivo={items[abierto].motivo}
           origen={origen}
           cerrando={cerrando}

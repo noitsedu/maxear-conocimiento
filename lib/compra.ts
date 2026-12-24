@@ -4,8 +4,8 @@ import type { Libro } from "@/lib/tipos";
 // edición disponible, aunque la nuestra esté agotada.
 // Afiliados: cuando haya códigos, se añaden aquí y se aplican a toda la web.
 export function enlacesDeCompra({ titulo, autor }: Libro) {
-  const autorSimple = autor.replace(/\s*\(.*?\)\s*/g, " ").split(" y ")[0].trim();
-  const busqueda = encodeURIComponent(`${titulo.split(":")[0] === "Geronimo Stilton" ? "La isla del tesoro" : titulo.split(":")[0]} ${autorSimple}`);
+  const autorSimple = autor === "Anónimo" ? "" : autor.replace(/\s*\(.*?\)\s*/g, " ").split(" y ")[0].trim();
+  const busqueda = encodeURIComponent(`${titulo.split(":")[0] === "Geronimo Stilton" ? "La isla del tesoro" : titulo.split(":")[0]} ${autorSimple}`.trim());
   return [
     { tienda: "Casa del Libro", url: `https://www.casadellibro.com/?query=${busqueda}` },
     { tienda: "Amazon", url: `https://www.amazon.es/s?k=${busqueda}&i=stripbooks` },

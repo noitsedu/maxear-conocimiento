@@ -28,5 +28,13 @@ export const categorias: Record<CategoriaId, Categoria> = {
   tecnologia: { id: "tecnologia", nombre: "Tecnología", emoji: "💻", color: "#2b2d42", texto: "#eef0f5", acento: ORO },
   "ciencia-ficcion": { id: "ciencia-ficcion", nombre: "Ciencia ficción y fantasía", emoji: "🚀", color: "#3a1f5c", texto: "#f3eef9", acento: ORO },
   misterio: { id: "misterio", nombre: "Misterio y suspense", emoji: "🔎", color: "#1c1c1e", texto: "#f5f1e8", acento: ORO },
+  salud: { id: "salud", nombre: "Salud y deporte", emoji: "🏃", color: "#1f6f5c", texto: "#f0f7f2", acento: ORO },
+  naturaleza: { id: "naturaleza", nombre: "Naturaleza y animales", emoji: "🌿", color: "#38562f", texto: "#f2f5e8", acento: ORO },
+  viajes: { id: "viajes", nombre: "Viajes y aventura", emoji: "🧭", color: "#8a4b1f", texto: "#fff3e4", acento: ORO },
+  comunicacion: { id: "comunicacion", nombre: "Hablar y escribir bien", emoji: "🎤", color: "#8e2f4f", texto: "#fdeff3", acento: ORO },
+  mitos: { id: "mitos", nombre: "Mitos y religiones", emoji: "🏛️", color: "#3f2a5e", texto: "#f5eefc", acento: ORO },
+  "musica-cine": { id: "musica-cine", nombre: "Música y cine", emoji: "🎬", color: "#241a2e", texto: "#f6eef8", acento: ORO },
+  comic: { id: "comic", nombre: "Cómic y novela gráfica", emoji: "💬", color: "#b3322b", texto: "#fff5ee", acento: ORO },
+  humor: { id: "humor", nombre: "Humor", emoji: "😄", color: "#f0b429", texto: "#2a1c05", acento: "#7a4d08" },
   especial: { id: "especial", nombre: "Especial (Stilton)", emoji: "🧀", color: "#f2c230", texto: "#2a2008", acento: "#7a5a10" },
 };

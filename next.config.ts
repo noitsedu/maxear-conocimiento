@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
     // nunca se muestre la versión antigua guardada en caché.
     localPatterns: [{ pathname: "/portadas/**" }],
   },
+  // La imagen para compartir una lista lee las portadas del disco: hay que incluirlas al publicar
+  outputFileTracingIncludes: { "/api/imagen": ["./public/portadas/*.jpg"] },
   partialPrefetching: true,
   turbopack: {
     rules: {

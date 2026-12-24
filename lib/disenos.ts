@@ -1,4 +1,5 @@
-import type { CategoriaId } from "@/lib/tipos";
+import type { AspectoLibro } from "@/lib/portadas";
+import type { CategoriaId, Libro } from "@/lib/tipos";
 
 // ─── Portadas diseñadas ───────────────────────────────────────────────────────
 // Los libros sin portada real llevan una nuestra: una composición geométrica con los colores
@@ -29,6 +30,14 @@ const PALETAS: Record<CategoriaId, Paleta[]> = {
   tecnologia: [["#22253a", "#eef0fb", "#6c8cff", "#3ed6b5"], ["#e8ebf3", "#1c2036", "#4059d6", "#f0705a"], ["#0f2f33", "#e6f6f2", "#36d1a2", "#f2c14e"], ["#3b2a59", "#f3eefc", "#ff8f70", "#9a83e6"]],
   "ciencia-ficcion": [["#2c1a4d", "#f5ecff", "#ff7e6b", "#7a5cd6"], ["#0d2240", "#eaf2ff", "#ffb347", "#4a86c9"], ["#4a1942", "#ffeef3", "#ff9a5a", "#b04a8c"], ["#0e3b43", "#e9f7f4", "#f6ae5c", "#3fa39a"]],
   misterio: [["#1b1b1d", "#f4eee2", "#c8322b", "#5a5a5e"], ["#e6e0d4", "#1a1a1c", "#a92822", "#4d5a63"], ["#2d1517", "#f7e9e0", "#d6483b", "#7a3a35"], ["#1d2b33", "#edf0ec", "#d9a13b", "#54707d"]],
+  salud: [["#1f6f5c", "#f0f7f2", "#f7b267", "#7cc5a8"], ["#e4f1ea", "#143d33", "#e4572e", "#4fa58a"], ["#f6d6c6", "#3c1d17", "#d64933", "#2f7f6d"], ["#173f5f", "#eef6f8", "#f6a65a", "#4e9bb5"]],
+  naturaleza: [["#38562f", "#f2f5e8", "#e3b34c", "#8fb06c"], ["#ebeed9", "#26341c", "#6b8f3c", "#d07a3a"], ["#1f3d3a", "#eef5ee", "#a8c686", "#e8a55c"], ["#d8e2c4", "#22301a", "#3f6b3a", "#b8683a"]],
+  viajes: [["#8a4b1f", "#fff3e4", "#f2c078", "#3f7d8c"], ["#f4e3c4", "#38230f", "#c8562b", "#3c7f8f"], ["#1c4e63", "#f2f6f3", "#f2a65a", "#7fb6c0"], ["#6e2f2a", "#fdf0e2", "#eeb868", "#a9605a"]],
+  comunicacion: [["#8e2f4f", "#fdeff3", "#f6b26b", "#c9708d"], ["#f8dfe4", "#431727", "#c43e63", "#e8a13c"], ["#2b3a67", "#f1f3fb", "#f49d6e", "#7d8fce"], ["#fbe3a8", "#33230a", "#c0452f", "#3a5a8c"]],
+  mitos: [["#3f2a5e", "#f5eefc", "#e6b450", "#8a6bbd"], ["#ece4f1", "#2a1a3f", "#7a4fa3", "#d18f2f"], ["#6b1f2a", "#fdf0e0", "#e9b44c", "#a6505a"], ["#1f3a4d", "#f3f0e4", "#e0a83e", "#6f97ab"]],
+  "musica-cine": [["#241a2e", "#f6eef8", "#ef476f", "#6d4c91"], ["#f1e4ea", "#2d1526", "#d1345b", "#5b4b8a"], ["#5c1a33", "#fdeef0", "#ffb347", "#b0476b"], ["#132a3a", "#eef6fb", "#f25f5c", "#4a86a8"]],
+  comic: [["#a92d26", "#fff5ee", "#ffd23f", "#5c120e"], ["#ffd84a", "#241a05", "#d7263d", "#1b6ca8"], ["#164b7a", "#f0f7ff", "#ffcf40", "#e4572e"], ["#f7ebdc", "#2a1712", "#e03c31", "#2176ae"]],
+  humor: [["#f0b429", "#2a1c05", "#d1495b", "#7a4d08"], ["#fdeab8", "#33240a", "#ef6f3c", "#2a9d8f"], ["#c23b22", "#fff2e6", "#ffc857", "#7a1f10"], ["#1e6b74", "#effaf8", "#ffcb47", "#e76f51"]],
   especial: [["#f2c230", "#2a2008", "#c0392b", "#7a5a10"]],
 };
 
@@ -45,4 +54,20 @@ export function disenoDe(slug: string, tema: CategoriaId) {
   const h = huella(slug);
   const opciones = PALETAS[tema];
   return { paleta: opciones[h % opciones.length], plantilla: (h >>> 7) % PLANTILLAS, semilla: h };
+}
+
+// Plantillas que dibujan abajo y, por tanto, llevan el título arriba
+const TITULO_ARRIBA = new Set([1, 3, 5, 7]);
+
+/** Colores, dibujo y tamaño del título (en % del ancho) de una portada diseñada. */
+export function composicionDe(libro: Libro, aspecto: AspectoLibro) {
+  const { paleta, plantilla: base, semilla } = aspecto.diseno!;
+  const [fondo, tinta, c1, c2] = paleta;
+  const titulo = libro.titulo.split(": ")[0];
+  // Los textos largos necesitan más sitio: van siempre arriba, donde caben sin pisar el dibujo
+  const plantilla = titulo.length + libro.autor.length > 40 ? base | 1 : base;
+  const masLarga = Math.max(...titulo.split(/\s+/).map((p) => p.length));
+  // Letra grande para títulos cortos; ninguna palabra puede salirse
+  const tam = Math.min(titulo.length < 12 ? 16 : titulo.length < 24 ? 13 : titulo.length < 42 ? 10.5 : 8.6, 124 / masLarga);
+  return { fondo, tinta, c1, c2, plantilla, semilla, titulo, arriba: TITULO_ARRIBA.has(plantilla), tam };
 }

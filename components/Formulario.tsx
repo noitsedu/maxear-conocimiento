@@ -11,7 +11,7 @@ type Opcion = { id: string; nombre: string; nota: string };
 type Paso = { clave: "nivel" | "tipo" | "tiempo" | "idioma" | "cuantos"; pregunta: string; apunte: string; opciones: readonly Opcion[] };
 
 const PASOS: Paso[] = [
-  { clave: "tipo", pregunta: "¿Cómo quieres que te lo cuenten?", apunte: "Hay gente de ideas y gente de historias. Y luego está la gente que lo quiere todo.", opciones: TIPOS },
+  { clave: "tipo", pregunta: "¿Cómo quieres que te lo cuenten?", apunte: "Hay quien quiere el dato y hay quien quiere el cotilleo. Y luego está quien pide las dos cosas, y postre.", opciones: TIPOS },
   { clave: "nivel", pregunta: "Sinceramente, ¿cuánto lees?", apunte: "No se lo voy a contar a nadie. Es para no darte a Kant de desayuno.", opciones: NIVELES },
   { clave: "tiempo", pregunta: "¿Cuánto tiempo le vas a dedicar?", apunte: "El de verdad, no el de los propósitos de enero.", opciones: TIEMPOS },
   { clave: "idioma", pregunta: "¿En qué idioma leemos?", apunte: "Algunos de los mejores sobre finanzas y estadística solo están en inglés.", opciones: IDIOMAS },

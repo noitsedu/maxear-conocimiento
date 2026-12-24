@@ -11,7 +11,7 @@ export default function PaginaInicio() {
           Seguro que tienes una nota llena de libros que «ya leerás». Contesta a seis preguntas y te doy una lista que sí vas a leer: por dónde
           empezar, qué va después y por qué.
         </p>
-        <p className="mt-4 text-[14px] font-medium text-tinta-2 sm:text-[15px]">Más de 1.100 libros. Un minuto. Gratis.</p>
+        <p className="mt-4 text-[14px] font-medium text-tinta-2 sm:text-[15px]">Más de 1.300 libros. Un minuto. Gratis.</p>
       </header>
       <div className="mt-8 flex w-full justify-center sm:mt-12">
         <Formulario />
