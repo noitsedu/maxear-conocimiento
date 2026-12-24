@@ -34,7 +34,7 @@ for (const [slug, c] of Object.entries<any>(reales)) {
 }
 
 // ── 2. Dibujos: cada tema tiene uno para títulos largos, y los de números no salen fuera de su sitio ──
-const DE_NUMEROS = ["economia", "negocios", "dinero", "estadistica", "finanzas", "matematicas", "problemas", "ciencia", "tecnologia"];
+const DE_NUMEROS = ["economia", "negocios", "dinero", "estadistica", "finanzas", "matematicas", "problemas", "ciencia", "tecnologia", "programacion", "ia"];
 for (const [tema, d] of Object.entries(DIBUJOS)) {
   if (!d.some((x) => x % 2)) errores.push(`${tema}: le falta un dibujo impar para los títulos largos`);
   if (!DE_NUMEROS.includes(tema) && d.some((x) => x === 3 || x === 7)) errores.push(`${tema}: lleva un dibujo que parece un gráfico`);

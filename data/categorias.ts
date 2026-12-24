@@ -25,6 +25,8 @@ export const categorias: Record<CategoriaId, Categoria> = {
   biografia: { id: "biografia", nombre: "Vidas reales", emoji: "👤", color: "#ece4d3", texto: "#2a2420", acento: "#8a6a2f" },
   arte: { id: "arte", nombre: "Arte", emoji: "🎨", color: "#2f4f6f", texto: "#f1ede4", acento: ORO },
   ciencia: { id: "ciencia", nombre: "Ciencia", emoji: "🔬", color: "#12496b", texto: "#eef4f8", acento: ORO },
+  programacion: { id: "programacion", nombre: "Informática y programación", emoji: "⌨️", color: "#17324d", texto: "#eef5fb", acento: ORO },
+  ia: { id: "ia", nombre: "Inteligencia artificial", emoji: "🤖", color: "#41276b", texto: "#f4eefc", acento: ORO },
   tecnologia: { id: "tecnologia", nombre: "Tecnología", emoji: "💻", color: "#2b2d42", texto: "#eef0f5", acento: ORO },
   "ciencia-ficcion": { id: "ciencia-ficcion", nombre: "Ciencia ficción y fantasía", emoji: "🚀", color: "#3a1f5c", texto: "#f3eef9", acento: ORO },
   misterio: { id: "misterio", nombre: "Misterio y suspense", emoji: "🔎", color: "#1c1c1e", texto: "#f5f1e8", acento: ORO },

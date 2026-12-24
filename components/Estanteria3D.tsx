@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import BarraTramos from "@/components/BarraTramos";
 import FichaLibro from "@/components/FichaLibro";
 import Libro3D from "@/components/Libro3D";
+import { ABRIR_PRIMERO } from "@/components/ResumenEditorial";
 import RutasLectura, { type Ruta } from "@/components/RutasLectura";
 import { SOBRIOS, TEXTOS } from "@/data/textos";
 import type { Item } from "@/lib/catalogo";
@@ -445,6 +446,28 @@ export default function Estanteria3D({ items, inicial, rutas, tituloPagina, urlC
 
   const { libro } = items[activo];
   const presentes = [...new Set(items.map((it) => it.libro.tramo))];
+  // Botón «Empezar por el primero» del resumen: se vuelve arriba y, ya allí, se abre el primer libro
+  useEffect(() => {
+    let espera = 0;
+    const empezar = () => {
+      m.current.objetivo = m.current.posicion = 0;
+      m.current.despertar();
+      window.scrollTo({ top: 0, behavior: sinMovimiento ? "auto" : "smooth" });
+      const limite = performance.now() + 1500;
+      const mirar = () => {
+        if (window.scrollY > 4 && performance.now() < limite) espera = requestAnimationFrame(mirar);
+        else abrir(0);
+      };
+      cancelAnimationFrame(espera);
+      espera = requestAnimationFrame(() => (espera = requestAnimationFrame(mirar)));
+    };
+    window.addEventListener(ABRIR_PRIMERO, empezar);
+    return () => {
+      cancelAnimationFrame(espera);
+      window.removeEventListener(ABRIR_PRIMERO, empezar);
+    };
+  }, [abrir, sinMovimiento]);
+
   const irATramo = (tramo: TramoId) => ir(items.findIndex((it) => it.libro.tramo === tramo));
 
   return (

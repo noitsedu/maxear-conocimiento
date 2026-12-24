@@ -9,7 +9,7 @@ import { TEXTOS } from "@/data/textos";
 // Zona segura: todo lo importante va centrado y la franja inferior (≈ 130 px) queda libre,
 // porque X superpone ahí, abajo a la izquierda, el título y el dominio.
 
-export const alt = "¿Cómo maxear tu conocimiento? Más de 1.300 libros, cero gurús.";
+export const alt = "¿Cómo maxear tu conocimiento? Más de 1.400 libros, cero gurús.";
 export const size = { width: 1200, height: 628 };
 export const contentType = "image/png";
 

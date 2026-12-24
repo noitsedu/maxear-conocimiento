@@ -6,7 +6,7 @@
 export const TEXTOS = {
   fraseSuperior: "Maxear el conocimiento, sin gurús",
   listaDeLaCasa: "52 libros. El calendario lo pones tú.",
-  imagenAlCompartir: "Más de 1.300 libros · Cero gurús",
+  imagenAlCompartir: "Más de 1.400 libros · Cero gurús",
 
   acciones: {
     compartir: "Compartir",
@@ -33,6 +33,26 @@ export const TEXTOS = {
     ultimo: "Va el último porque de entrada te habría echado.",
     tienda: "Buscar en",
   },
+
+  resumen: {
+    seleccion: {
+      titulo: "Elegidos para gastarse, no para posar",
+      texto: "Hay libros que se compran para que salgan en la foto. Estos son para subrayarlos, doblarles las esquinas y mancharlos de café. Cada uno te deja algo que no cabe en un resumen de internet.",
+      prueba: "La prueba:",
+    },
+    orden: {
+      titulo: "Coge carrerilla",
+      texto: "Nadie se estrena en el gimnasio con la barra de cien kilos. Aquí tampoco: primero le coges el gusto y luego le metes peso.",
+      boton: "Empezar por el primero",
+    },
+  },
+
+  portada: {
+    sinDecidir: "Prefiero no decidir nada",
+    sinDecidirNota: "Dame los 52 de la casa",
+  },
+
+  volver: "Inicio",
 
   estados: {
     creando: "Quitándole el polvo a tus libros…",

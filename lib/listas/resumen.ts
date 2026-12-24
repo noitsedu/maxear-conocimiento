@@ -1,94 +1,63 @@
 import { APORTES } from "@/data/aportes";
 import { categorias } from "@/data/categorias";
 import { tramos } from "@/data/tramos";
-import type { Item, LibroCatalogo } from "@/lib/catalogo";
-import { matizDe } from "@/lib/listas/elegir";
+import type { Item } from "@/lib/catalogo";
 import { TEMAS, type Respuestas } from "@/lib/listas/respuestas";
-import type { CategoriaId, TramoId } from "@/lib/tipos";
+import type { CategoriaId, Libro, TramoId } from "@/lib/tipos";
 
 // ─── El Resumen Editorial ─────────────────────────────────────────────────────
-// Explica cada lista: por qué estos libros, por qué en este orden y qué cambia en las portadas.
-// Todas las cifras se cuentan sobre la lista que se está viendo: nada está escrito a mano.
+// Dos bloques al final de cada lista: qué tienen estos libros y por qué van en este orden.
+// Sin recuentos de candidatos ni de reparto: eso no le importa a quien va a leer.
 
 export type Resumen = {
-  seleccion: { tesis: string; cobertura: string };
-  orden: { entrada: string; tramos: { id: TramoId; nombre: string; funcion: string; medida: string }[] };
-  portadas: { cambia: string; constante: string };
+  seleccion: { temas: { id: CategoriaId; nombre: string; aporte: string; prueba: string }[]; aviso: string };
+  orden: { id: TramoId; nombre: string; funcion: string; medida: string }[];
 };
 
-type Datos = { items: Item[]; catalogo: LibroCatalogo[]; respuestas?: Respuestas | null; deLaCasa?: boolean };
+type Datos = { items: Item[]; respuestas?: Respuestas | null };
 
-const cifra = (n: number) => n.toLocaleString("es-ES", { useGrouping: "always" } as Intl.NumberFormatOptions);
-const cuantos = (n: number) => `${cifra(n)} ${n === 1 ? "libro" : "libros"}`;
-const nombreDe = (t: CategoriaId) => (TEMAS.find((x) => x.id === t)?.nombre ?? categorias[t].nombre).toLowerCase();
+const cuantos = (n: number) => `${n} ${n === 1 ? "libro" : "libros"}`;
+const nombreDe = (t: CategoriaId) => (TEMAS.find((x) => x.id === t)?.nombre ?? categorias[t].nombre);
 const mayuscula = (s: string) => s[0].toUpperCase() + s.slice(1);
 const enumerar = (p: string[]) => (p.length < 2 ? p.join("") : `${p.slice(0, -1).join(", ")} y ${p[p.length - 1]}`);
 
-function seleccionDe({ items, catalogo, respuestas, deLaCasa }: Datos): Resumen["seleccion"] {
+const MAX_TEMAS = 4; // en las listas sin formulario (los 52), los temas que más pesan
+
+function seleccionDe({ items, respuestas }: Datos): Resumen["seleccion"] {
   const libros = items.map((it) => it.libro);
-  const cuenta = new Map<CategoriaId, number>();
-
-  if (!respuestas) {
-    for (const l of libros) cuenta.set(l.categoria, (cuenta.get(l.categoria) ?? 0) + 1);
-    const temas = [...cuenta].sort((a, b) => b[1] - a[1]);
-    const reparto = temas.slice(0, 4).map(([t, n]) => `${nombreDe(t)} (${n})`);
-    return {
-      tesis: deLaCasa
-        ? "Volverse más culto no va de un solo tema: va de que un libro de matemáticas y una novela rusa acaben hablando entre ellos."
-        : "Esta lista llegó sin formulario: son estos libros porque alguien los juntó así.",
-      cobertura: `${cuantos(libros.length)} de los ${cifra(catalogo.length)} del catálogo. ${temas.length > 1 ? `Lo que más pesa: ${enumerar(reparto)}` : `Tema: ${nombreDe(temas[0][0])}`}.`,
-    };
-  }
-
-  const { temas, idioma } = respuestas;
-  // Cada libro cuenta una sola vez, en su tema principal si es de los elegidos
+  // Cada libro cuenta una sola vez: en su tema principal o, si no se eligió, en el segundo
+  const porTema = new Map<CategoriaId, Libro[]>();
   for (const l of libros) {
-    const t = temas.includes(l.categoria) ? l.categoria : l.tema2;
-    if (t && temas.includes(t)) cuenta.set(t, (cuenta.get(t) ?? 0) + 1);
+    const t = !respuestas || respuestas.temas.includes(l.categoria) ? l.categoria : l.tema2;
+    if (t && t !== "especial" && (!respuestas || respuestas.temas.includes(t))) porTema.set(t, [...(porTema.get(t) ?? []), l]);
   }
-  const candidatos = catalogo.filter(
-    (l) => l.porque && (temas.includes(l.categoria) || (l.tema2 && temas.includes(l.tema2))) && (idioma === "es" ? !l.soloEn : idioma === "en" ? l.en : true),
-  ).length;
-  const conLibros = temas.filter((t) => libros.some((l) => l.categoria === t || l.tema2 === t));
-  const sinLibros = temas.filter((t) => !conLibros.includes(t));
-  // Solo se habla de los temas que de verdad están en la lista
-  const partes = conLibros.map((t, i) => (i === 0 ? `${mayuscula(nombreDe(t))} pone ${APORTES[t]}` : `${nombreDe(t)}, ${APORTES[t]}`));
-  const reparto = temas.filter((t) => cuenta.get(t)).map((t) => `${cuenta.get(t)} de ${nombreDe(t)}`);
-  const matiz = matizDe(libros, respuestas);
-  const falta = sinLibros.length ? ` De ${enumerar(sinLibros.map(nombreDe))} no hay ninguno que encajara con lo que pediste.` : "";
+  const temas = respuestas
+    ? respuestas.temas.filter((t) => porTema.has(t))
+    : [...porTema.keys()].sort((a, b) => porTema.get(b)!.length - porTema.get(a)!.length).slice(0, MAX_TEMAS);
+  // El ejemplo de cada tema es uno del medio: ni el más fácil ni el más duro
+  const ejemplo = (t: CategoriaId) => porTema.get(t)![Math.floor(porTema.get(t)!.length / 2)].titulo;
+
+  const faltan = respuestas ? respuestas.temas.filter((t) => !libros.some((l) => l.categoria === t || l.tema2 === t)) : [];
+  const avisos = [
+    faltan.length ? `De ${enumerar(faltan.map((t) => nombreDe(t).toLowerCase()))} no había ninguno que encajara con lo que pediste.` : "",
+    respuestas && libros.length < respuestas.cuantos ? "Has pedido más libros de los que hay de tus temas. Añade otro y la lista crece." : "",
+  ];
   return {
-    tesis: `${partes.join("; ")}.`,
-    cobertura: `Había ${cuantos(candidatos).replace("libro", "candidato")}. ${libros.length === 1 ? "Ha pasado uno" : `Han pasado ${libros.length}`}${reparto.length > 1 ? `: ${enumerar(reparto)}` : libros.length > 1 ? `, todos de ${nombreDe(temas.find((t) => cuenta.get(t))!)}` : ""}.${candidatos > libros.length ? " El resto sigue en el banquillo." : ""}${falta}${matiz && ` ${matiz}`}`,
+    temas: temas.map((id) => ({ id, nombre: nombreDe(id), aporte: mayuscula(APORTES[id]), prueba: ejemplo(id) })),
+    aviso: avisos.filter(Boolean).join(" "),
   };
 }
 
 function ordenDe({ items }: Datos): Resumen["orden"] {
   const libros = items.map((it) => it.libro);
-  const presentes = ([1, 2, 3, 4] as TramoId[]).filter((t) => libros.some((l) => l.tramo === t));
-  const primero = libros[0].titulo;
-  const ultimo = libros[libros.length - 1].titulo;
-  return {
-    entrada: libros.length > 1 ? `De menos a más: abres con «${primero}» y cierras con «${ultimo}». Al revés también se puede, pero se sufre.` : `Un solo libro: «${primero}». El orden está fácil.`,
-    tramos: presentes.map((id) => {
-      const suyos = libros.filter((l) => l.tramo === id);
-      const semanas = suyos.map((l) => l.semanas);
-      const [min, max] = [Math.min(...semanas), Math.max(...semanas)];
-      const tiempo = min === max ? `~${min} ${min === 1 ? "semana" : "semanas"}` : `~${min} a ${max} semanas`;
-      return { id, nombre: tramos[id].nombre, funcion: tramos[id].descripcion, medida: `${cuantos(suyos.length)}, ${tiempo}${suyos.length > 1 ? " cada uno" : ""}` };
-    }),
-  };
+  return ([1, 2, 3, 4] as TramoId[]).flatMap((id) => {
+    const suyos = libros.filter((l) => l.tramo === id);
+    if (!suyos.length) return [];
+    const semanas = suyos.map((l) => l.semanas);
+    const [min, max] = [Math.min(...semanas), Math.max(...semanas)];
+    const tiempo = min === max ? `~${min} ${min === 1 ? "semana" : "semanas"}` : `~${min} a ${max} semanas`;
+    return { id, nombre: tramos[id].nombre, funcion: tramos[id].descripcion, medida: `${cuantos(suyos.length)}, ${tiempo}${suyos.length > 1 ? " cada uno" : ""}` };
+  });
 }
 
-function portadasDe({ items, respuestas }: Datos): Resumen["portadas"] {
-  const reales = items.filter((it) => it.aspecto.portada).length;
-  const disenadas = items.length - reales;
-  const color = !disenadas
-    ? "Las portadas son de ediciones reales, y cada lomo les copia los colores."
-    : `${reales ? `Hay ${reales} ${reales === 1 ? "portada real" : "portadas reales"} y ${disenadas} ${disenadas === 1 ? "diseñada" : "diseñadas"} aquí. En las diseñadas, el` : "El"} color y el dibujo salen del tema.`;
-  return {
-    cambia: `El del centro posa; los demás, de perfil.${respuestas ? " Al barajar cambian los libros, no su ropa." : ""}`,
-    constante: `${color} El lomo gordo avisa: ahí hay semanas.`,
-  };
-}
-
-export const resumenDe = (d: Datos): Resumen => ({ seleccion: seleccionDe(d), orden: ordenDe(d), portadas: portadasDe(d) });
+export const resumenDe = (d: Datos): Resumen => ({ seleccion: seleccionDe(d), orden: ordenDe(d) });

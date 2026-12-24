@@ -44,6 +44,8 @@ export const GRUPOS: { nombre: string; temas: Tema[] }[] = [
       { id: "derecho", nombre: "Derecho y justicia" },
       { id: "ciencia", nombre: "Ciencia" },
       { id: "tecnologia", nombre: "Tecnología" },
+      { id: "programacion", nombre: "Informática y programación" },
+      { id: "ia", nombre: "Inteligencia artificial" },
       { id: "naturaleza", nombre: "Naturaleza y animales" },
       { id: "mitos", nombre: "Mitos y religiones" },
     ],

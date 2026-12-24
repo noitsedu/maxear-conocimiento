@@ -21,6 +21,8 @@ export type CategoriaId =
   | "arte"
   | "ciencia"
   | "tecnologia"
+  | "programacion"
+  | "ia"
   | "ciencia-ficcion"
   | "misterio"
   | "salud"

@@ -23,6 +23,8 @@ const PERSONAJE: Partial<Record<CategoriaId, string>> = {
   derecho: "pesadilla del casero",
   ciencia: "Einstein sin peinar",
   tecnologia: "hacker con abuela",
+  programacion: "soporte técnico de la familia",
+  ia: "robot con sentimientos",
   naturaleza: "pulpo superdotado",
   mitos: "divinidad del Olimpo",
   arte: "Picasso en prácticas",

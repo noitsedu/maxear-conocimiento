@@ -7,14 +7,19 @@
 // Usa «sips», una herramienta que viene con macOS, para reducir cada imagen a 20×30 píxeles
 // y leer sus colores. No necesita instalar nada.
 
-import { execFileSync } from "node:child_process";
+import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
+import { promisify } from "node:util";
 import { join } from "node:path";
 
 const DIR = "public/portadas";
 const SALIDA = "data/colores-portadas.json";
+const sips = promisify(execFile);
+// Libros que solo se ofrecen en inglés: su portada es la inglesa
+const soloEn = new Set(JSON.parse(readFileSync("data/catalogo.json", "utf8")).filter((l) => l.soloEn).map((l) => l.slug));
+const anterior = existsSync(SALIDA) ? JSON.parse(readFileSync(SALIDA, "utf8")) : {};
 const tmp = mkdtempSync(join(tmpdir(), "portadas-"));
 
 /** Lee una imagen BMP de 24 bits (la que genera sips) y devuelve sus píxeles [r,g,b]. */
@@ -71,18 +76,22 @@ function legible(c) {
   return c;
 }
 
-for (const archivo of readdirSync(DIR).filter((f) => f.endsWith(".jpg")).sort()) {
+async function analizar(archivo) {
   const slug = archivo.replace(/\.jpg$/, "");
   const ruta = join(DIR, archivo);
+  // Huella del archivo: cambia si cambias la imagen, para que nadie vea la portada antigua en caché
+  const version = createHash("md5").update(readFileSync(ruta)).digest("hex").slice(0, 8);
+  const ingles = soloEn.has(slug) || undefined;
+  if (anterior[slug]?.version === version) return (resultado[slug] = { ...anterior[slug], ingles }); // sin cambios
 
   // Proporción original de la imagen
-  const info = execFileSync("sips", ["-g", "pixelWidth", "-g", "pixelHeight", ruta]).toString();
+  const info = (await sips("sips", ["-g", "pixelWidth", "-g", "pixelHeight", ruta])).stdout;
   const ancho = Number(info.match(/pixelWidth: (\d+)/)[1]);
   const alto = Number(info.match(/pixelHeight: (\d+)/)[1]);
 
   // Imagen reducida para analizar colores
   const bmp = join(tmp, slug + ".bmp");
-  execFileSync("sips", ["-s", "format", "bmp", "-z", "30", "20", ruta, "--out", bmp], { stdio: "ignore" });
+  await sips("sips", ["-s", "format", "bmp", "-z", "30", "20", ruta, "--out", bmp]);
   const gs = grupos(leerBMP(bmp));
 
   // Fondo del lomo: el color que más ocupa en la portada
@@ -99,10 +108,14 @@ for (const archivo of readdirSync(DIR).filter((f) => f.endsWith(".jpg")).sort())
     acento: hex(acento),
     textoAcento: hex(letraPara(acento)),
     aspecto: Number((ancho / alto).toFixed(3)),
-    // Huella del archivo: cambia si cambias la imagen, para que nadie vea la portada antigua en caché
-    version: createHash("md5").update(readFileSync(ruta)).digest("hex").slice(0, 8),
+    version,
+    ingles,
   };
 }
 
-writeFileSync(SALIDA, JSON.stringify(resultado, null, 2) + "\n");
+// De cuatro en cuatro, para tardar menos sin ahogar el ordenador
+const cola = readdirSync(DIR).filter((f) => f.endsWith(".jpg")).sort();
+await Promise.all(Array.from({ length: 4 }, async () => { while (cola.length) await analizar(cola.shift()); }));
+
+writeFileSync(SALIDA, JSON.stringify(Object.fromEntries(Object.entries(resultado).sort(([a], [b]) => (a < b ? -1 : 1))), null, 2) + "\n");
 console.log(`✓ ${Object.keys(resultado).length} portadas analizadas → ${SALIDA}`);

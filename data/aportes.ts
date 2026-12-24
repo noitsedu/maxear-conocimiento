@@ -22,6 +22,8 @@ export const APORTES: Record<CategoriaId, string> = {
   derecho: "las reglas del juego y quién las escribe",
   ciencia: "el asombro con pruebas",
   tecnologia: "el aviso de lo que viene",
+  programacion: "lo que pasa detrás de la pantalla",
+  ia: "la calma para hablar de robots sin gritar",
   naturaleza: "el recordatorio de que aquí no vivimos solos",
   mitos: "las historias de las que salen todas las demás",
   arte: "los ojos para mirar despacio",

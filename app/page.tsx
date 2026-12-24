@@ -1,4 +1,4 @@
-import Link from "next/link";
+import BotonSinDecidir from "@/components/BotonSinDecidir";
 import Formulario from "@/components/Formulario";
 
 // Portada: solo el formulario. La estantería aparece al terminarlo.
@@ -11,17 +11,14 @@ export default function PaginaInicio() {
           Seguro que tienes una nota llena de libros que «ya leerás». Contesta a seis preguntas y te doy una lista que sí vas a leer: por dónde
           empezar, qué va después y por qué.
         </p>
-        <p className="mt-4 text-[14px] font-medium text-tinta-2 sm:text-[15px]">Más de 1.300 libros. Un minuto. Gratis.</p>
+        <p className="mt-4 text-[14px] font-medium text-tinta-2 sm:text-[15px]">Más de 1.400 libros. Un minuto. Gratis.</p>
       </header>
       <div className="mt-8 flex w-full justify-center sm:mt-12">
         <Formulario />
       </div>
-      <Link
-        href="/los-52"
-        className="mt-auto flex min-h-11 items-center rounded-full px-4 text-[15px] font-medium text-tinta-2 underline decoration-tinta-3 underline-offset-4 transition outline-none hover:text-tinta focus-visible:outline-2 focus-visible:outline-tinta"
-      >
-        ¿Prefieres no decidir nada? Aquí tienes 52 ya elegidos
-      </Link>
+      <div className="mt-auto flex w-full justify-center pt-14 pb-4">
+        <BotonSinDecidir />
+      </div>
     </main>
   );
 }

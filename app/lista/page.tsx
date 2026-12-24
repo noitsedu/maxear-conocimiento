@@ -7,7 +7,6 @@ import Estanteria3D from "@/components/Estanteria3D";
 import Marco from "@/components/Marco";
 import ResumenEditorial from "@/components/ResumenEditorial";
 import { TEXTOS } from "@/data/textos";
-import { catalogo } from "@/lib/catalogo";
 import { leerLista } from "@/lib/listas/leer";
 import { resumenDe } from "@/lib/listas/resumen";
 
@@ -50,7 +49,7 @@ async function Lista(props: PageProps<"/lista">) {
         {/* «key»: cada lista estrena estantería y empieza por su primer libro */}
         <Estanteria3D key={consulta} items={items} tituloPagina={`${titulo} · ¿Cómo maxear tu conocimiento?`} urlCierre={`/lista?${consulta}`} esLista />
       </div>
-      <ResumenEditorial {...resumenDe({ items, catalogo, respuestas })} />
+      <ResumenEditorial {...resumenDe({ items, respuestas })} />
     </>
   );
 }

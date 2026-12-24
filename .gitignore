@@ -48,3 +48,4 @@ next-env.d.ts
 
 # brief privado del proyecto (solo en este ordenador)
 CLAUDE.md
+public/revision-catalogo.html

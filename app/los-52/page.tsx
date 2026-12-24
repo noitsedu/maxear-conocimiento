@@ -33,7 +33,7 @@ export default function PaginaLos52() {
       <div className="mt-5 w-full">
         <Estanteria3D items={items} rutas={rutas} tituloPagina={String(metadata.title)} urlCierre="/los-52" esLista />
       </div>
-      <ResumenEditorial {...resumenDe({ items, catalogo, deLaCasa: true })} />
+      <ResumenEditorial {...resumenDe({ items })} />
     </Marco>
   );
 }

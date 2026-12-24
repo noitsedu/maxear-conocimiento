@@ -99,18 +99,3 @@ export function elegir(r: Respuestas, catalogo: LibroCatalogo[], excluir: string
 
   return elegidos.sort((a, b) => a.tramo - b.tramo || a.semanas - b.semanas);
 }
-
-/** Lo que la lista no cumple al pie de la letra, dicho con naturalidad. Sale en el Resumen Editorial. */
-export function matizDe(lista: Libro[], r: Respuestas): string {
-  const soloFiccion = r.temas.every((t) => DE_FICCION.includes(t));
-  if (lista.length < r.cuantos) return `Pediste ${r.cuantos} y de tus temas hay ${lista.length}. Añade otro y crece.`;
-  if (!soloFiccion && r.tipo !== "mezcla") {
-    const cambiados = lista.filter((l) => esNovela(l) !== (r.tipo === "novela"));
-    const temas = r.temas.filter((t) => cambiados.some((l) => (r.temas.includes(l.categoria) ? l.categoria : l.tema2) === t));
-    const nombres = temas.map((t) => TEMAS.find((x) => x.id === t)!.nombre.toLowerCase()).join(", ");
-    if (cambiados.length) return r.tipo === "novela" ? `Donde faltaban novelas (${nombres}), entra no ficción.` : `Donde faltaba no ficción (${nombres}), entran novelas.`;
-  }
-  if (lista.some((l) => !REPARTO[r.nivel][l.tramo - 1])) return "Alguno es más denso de lo que pedías. El tema es así.";
-  if (lista.some((l) => l.semanas > TOPE[r.tiempo])) return "Alguno se pasa de largo. Se lo ha ganado.";
-  return "";
-}
