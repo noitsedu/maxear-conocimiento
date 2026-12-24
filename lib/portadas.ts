@@ -1,4 +1,5 @@
 import colores from "@/data/colores-portadas.json";
+import ediciones from "@/data/ediciones.json";
 import { disenoDe } from "@/lib/disenos";
 import type { Libro } from "@/lib/tipos";
 
@@ -21,7 +22,7 @@ export function aspectoDe(libro: Pick<Libro, "slug" | "categoria" | "enIngles">)
   // Las portadas reales son ediciones en español: si se pide el libro en inglés, va la diseñada
   const c = libro.enIngles ? undefined : tabla[libro.slug];
   if (!c) {
-    const diseno = disenoDe(libro.slug, libro.categoria);
+    const diseno = disenoDe(libro.slug, libro.categoria, (ediciones as Record<string, { desde?: number }>)[libro.slug]?.desde);
     const [fondo, tinta] = diseno.paleta;
     // Bloque del número con los colores invertidos: siempre se lee
     return { portada: null, diseno, fondo, texto: tinta, acento: tinta, textoAcento: fondo, aspecto: 0.66 };

@@ -91,7 +91,7 @@ function portadasDe({ items, respuestas }: Datos): Resumen["portadas"] {
   const disenadas = items.length - reales;
   const color = !disenadas
     ? "Todas las portadas son de ediciones reales, y cada lomo toma sus colores."
-    : `${reales ? `Hay ${reales} ${reales === 1 ? "portada real" : "portadas reales"} y ${disenadas} ${disenadas === 1 ? "diseñada" : "diseñadas"} aquí. En las diseñadas, el` : "El"} color sale del tema y el dibujo es abstracto: no intenta contar el argumento.`;
+    : `${reales ? `Hay ${reales} ${reales === 1 ? "portada real" : "portadas reales"} y ${disenadas} ${disenadas === 1 ? "diseñada" : "diseñadas"} aquí. En las diseñadas, el` : "El"} color y el dibujo salen del tema: cuentan el género, no el argumento.`;
   return {
     cambia: `El libro del centro gira y enseña la portada; los demás esperan de lomo.${respuestas ? " Al barajar cambian los libros y su número." : ""}`,
     constante: `${color} Un mismo libro, en el mismo idioma, lleva siempre la misma portada, y un lomo más grueso significa más semanas de lectura.`,

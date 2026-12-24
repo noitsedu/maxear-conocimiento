@@ -6,6 +6,7 @@ import FichaLibro from "@/components/FichaLibro";
 import Libro3D from "@/components/Libro3D";
 import RutasLectura, { type Ruta } from "@/components/RutasLectura";
 import type { Item } from "@/lib/catalogo";
+import { grosorDe } from "@/lib/lomo";
 import type { TramoId } from "@/lib/tipos";
 
 // ─── Estantería 3D ────────────────────────────────────────────────────────────
@@ -97,7 +98,7 @@ export default function Estanteria3D({ items, inicial, rutas, tituloPagina, urlC
   // Medidas fijas de cada libro para este tamaño
   const medidas = useMemo(() => {
     const hueco = alto * 0.03; // separación entre lomos
-    const grosor = items.map(({ libro }) => Math.round(alto * (0.11 + 0.02 * Math.sqrt(libro.semanas))));
+    const grosor = items.map(({ libro }) => Math.round(alto * grosorDe(libro.semanas)));
     const ancho = items.map(({ aspecto }) => Math.round(alto * aspecto.aspecto));
     // Centro de cada lomo sobre la balda, como si todos estuvieran de lomo
     const centro: number[] = [];

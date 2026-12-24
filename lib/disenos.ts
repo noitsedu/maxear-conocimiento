@@ -8,7 +8,7 @@ import type { CategoriaId, Libro } from "@/lib/tipos";
 
 export type Paleta = [fondo: string, tinta: string, color1: string, color2: string];
 
-const PALETAS: Record<CategoriaId, Paleta[]> = {
+export const PALETAS: Record<CategoriaId, Paleta[]> = {
   literatura: [["#7a1f2b", "#fbeee0", "#e8a87c", "#c94c4c"], ["#f3e9dc", "#3d1f1a", "#c0392b", "#e0a96d"], ["#2f3e46", "#f1ede2", "#e07a5f", "#81b29a"], ["#f7d9c4", "#3a1c2e", "#a63d57", "#f0997d"], ["#443850", "#f8ecdf", "#f2a65a", "#a26769"]],
   filosofia: [["#1f2a44", "#f2ede1", "#d9a441", "#5c7aa8"], ["#ebe6d9", "#1d2433", "#2f4b7c", "#d08c60"], ["#26404a", "#f3efe4", "#e9c46a", "#6a9fb5"], ["#d9e0e6", "#1b263b", "#415a77", "#e09f3e"]],
   historia: [["#955a1f", "#fff6e6", "#4a2c12", "#f0c987"], ["#efe2c6", "#3b2712", "#9c4a1a", "#c79a4b"], ["#4b3621", "#f7ead2", "#d99a3d", "#8a5a32"], ["#5b6b3f", "#f8f2df", "#dfb45b", "#2f3a22"]],
@@ -41,7 +41,44 @@ const PALETAS: Record<CategoriaId, Paleta[]> = {
   especial: [["#f2c230", "#2a2008", "#c0392b", "#7a5a10"]],
 };
 
-export const PLANTILLAS = 8;
+// Qué dibujos puede llevar cada tema (los números son los de components/DibujoPortada.tsx).
+// Barras (3) y trama de puntos (7) parecen gráficos: solo para temas de números.
+// En cada tema tiene que haber al menos un impar: es donde caben los títulos largos.
+export const DIBUJOS: Record<CategoriaId, number[]> = {
+  literatura: [0, 1, 4, 5, 8, 9],
+  filosofia: [1, 4, 6, 13],
+  historia: [4, 6, 9, 13],
+  psicologia: [1, 2, 5, 6],
+  politica: [4, 6, 11, 13],
+  economia: [3, 5, 6, 7],
+  negocios: [2, 3, 6, 7],
+  dinero: [2, 3, 7, 0],
+  estadistica: [2, 3, 7, 10],
+  problemas: [2, 6, 7, 10],
+  "filosofia-practica": [0, 1, 5, 14],
+  "desarrollo-personal": [0, 1, 6, 9],
+  finanzas: [3, 5, 6, 7],
+  ciencia: [1, 2, 7, 10],
+  matematicas: [2, 6, 7, 10],
+  derecho: [4, 6, 13, 15],
+  biografia: [1, 4, 5, 6],
+  arte: [1, 2, 4, 5, 6],
+  tecnologia: [2, 6, 7, 10],
+  "ciencia-ficcion": [0, 1, 8, 9, 10],
+  misterio: [4, 6, 8, 15],
+  salud: [0, 5, 9, 14],
+  naturaleza: [0, 5, 9, 14],
+  viajes: [0, 5, 6, 9],
+  comunicacion: [2, 4, 6, 11],
+  mitos: [0, 5, 8, 13],
+  "musica-cine": [2, 5, 6, 12, 15],
+  comic: [2, 6, 11, 12],
+  humor: [0, 1, 11, 12],
+  especial: [1, 2],
+};
+// Los clásicos de letras (primera edición conocida hasta 1900) van más sobrios: inicial grande, sol, ondas o paisaje
+const CLASICO = 1900;
+const DIBUJOS_CLASICOS: Partial<Record<CategoriaId, number[]>> = { literatura: [4, 0, 5, 9], "ciencia-ficcion": [4, 8, 9], misterio: [4, 8, 15], humor: [4, 0, 1] };
 
 /** Número estable (siempre el mismo) a partir de un texto. */
 export function huella(texto: string): number {
@@ -50,24 +87,25 @@ export function huella(texto: string): number {
   return (h ^ (h >>> 13)) >>> 0;
 }
 
-export function disenoDe(slug: string, tema: CategoriaId) {
+export function disenoDe(slug: string, tema: CategoriaId, desde?: number) {
   const h = huella(slug);
   const opciones = PALETAS[tema];
-  return { paleta: opciones[h % opciones.length], plantilla: (h >>> 7) % PLANTILLAS, semilla: h };
+  const dibujos = (desde && desde <= CLASICO && DIBUJOS_CLASICOS[tema]) || DIBUJOS[tema];
+  return { paleta: opciones[h % opciones.length], dibujos, semilla: h };
 }
-
-// Plantillas que dibujan abajo y, por tanto, llevan el título arriba
-const TITULO_ARRIBA = new Set([1, 3, 5, 7]);
 
 /** Colores, dibujo y tamaño del título (en % del ancho) de una portada diseñada. */
 export function composicionDe(libro: Libro, aspecto: AspectoLibro) {
-  const { paleta, plantilla: base, semilla } = aspecto.diseno!;
+  const { paleta, dibujos, semilla } = aspecto.diseno!;
   const [fondo, tinta, c1, c2] = paleta;
   const titulo = libro.titulo.split(": ")[0];
   // Los textos largos necesitan más sitio: van siempre arriba, donde caben sin pisar el dibujo
-  const plantilla = titulo.length + libro.autor.length > 40 ? base | 1 : base;
-  const masLarga = Math.max(...titulo.split(/\s+/).map((p) => p.length));
+  const largo = titulo.length + libro.autor.length > 40;
+  const posibles = largo ? dibujos.filter((d) => d % 2) : dibujos;
+  const plantilla = posibles[(semilla >>> 7) % posibles.length];
+  // Las mayúsculas y la «m» y la «w» ocupan más que las demás
+  const masLarga = Math.max(...titulo.split(/\s+/).map((p) => [...p].reduce((n, x) => n + (/[mwMW]/.test(x) ? 1.6 : /\p{Lu}/u.test(x) ? 1.3 : 1), 0)));
   // Letra grande para títulos cortos; ninguna palabra puede salirse
-  const tam = Math.min(titulo.length < 12 ? 16 : titulo.length < 24 ? 13 : titulo.length < 42 ? 10.5 : 8.6, 124 / masLarga);
-  return { fondo, tinta, c1, c2, plantilla, semilla, titulo, arriba: TITULO_ARRIBA.has(plantilla), tam };
+  const tam = Math.min(titulo.length < 12 ? 16 : titulo.length < 22 ? 13 : titulo.length < 42 ? 10.5 : 8.6, 124 / masLarga);
+  return { fondo, tinta, c1, c2, plantilla, semilla, titulo, arriba: plantilla % 2 === 1, tam };
 }

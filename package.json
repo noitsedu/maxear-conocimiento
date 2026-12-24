@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "comprobar": "NODE_NO_WARNINGS=1 node scripts/comprobar-portadas.mts"
   },
   "dependencies": {
     "next": "16.4.6",

@@ -4,7 +4,7 @@ import type { AspectoLibro } from "@/lib/portadas";
 import type { Libro } from "@/lib/tipos";
 
 // Portada diseñada en código para los libros sin portada real (ver lib/disenos.ts).
-// Ocho composiciones; el dibujo ocupa una mitad y el texto la otra, para que siempre se lea bien.
+// El dibujo depende del género; ocupa una mitad y el texto la otra, para que siempre se lea bien.
 // Las medidas del texto van en «cqw» (porcentaje del ancho de la portada): se ve igual a cualquier tamaño.
 
 export default function PortadaDisenada({ libro, aspecto }: { libro: Libro; aspecto: AspectoLibro }) {
