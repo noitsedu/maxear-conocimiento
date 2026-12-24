@@ -32,6 +32,14 @@
     "aspecto": 0.65,
     "version": "44188df3"
   },
+  "1491-una-nueva-historia-de-las-americas-antes-de-colon": {
+    "fondo": "#20201d",
+    "texto": "#f7f4ee",
+    "acento": "#dbca96",
+    "textoAcento": "#181614",
+    "aspecto": 0.641,
+    "version": "8fc1cad1"
+  },
   "2001-una-odisea-espacial": {
     "fondo": "#060504",
     "texto": "#f7f4ee",
@@ -47,6 +55,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.636,
     "version": "73040431"
+  },
+  "23-cosas-que-no-te-cuentan-sobre-el-capitalismo": {
+    "fondo": "#fefdfd",
+    "texto": "#181614",
+    "acento": "#b5b5b3",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "29c9f0a2"
   },
   "a-civil-action": {
     "fondo": "#202625",
@@ -145,6 +161,14 @@
     "version": "ce05f901",
     "ingles": true
   },
+  "acciones-ordinarias-y-beneficios-extraordinarios": {
+    "fondo": "#262221",
+    "texto": "#f7f4ee",
+    "acento": "#788860",
+    "textoAcento": "#181614",
+    "aspecto": 0.708,
+    "version": "7e51c60c"
+  },
   "active-portfolio-management": {
     "fondo": "#033388",
     "texto": "#f7f4ee",
@@ -171,6 +195,14 @@
     "aspecto": 0.662,
     "version": "ffdc69af",
     "ingles": true
+  },
+  "aforismos-sobre-el-arte-de-saber-vivir": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#574d38",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "3bba3e14"
   },
   "against-the-gods": {
     "fondo": "#201e13",
@@ -215,6 +247,14 @@
     "aspecto": 0.794,
     "version": "c13137eb"
   },
+  "akira": {
+    "fondo": "#3e3e3e",
+    "texto": "#f7f4ee",
+    "acento": "#ead096",
+    "textoAcento": "#181614",
+    "aspecto": 0.711,
+    "version": "8997634a"
+  },
   "al-faro": {
     "fondo": "#fdfced",
     "texto": "#181614",
@@ -231,6 +271,30 @@
     "aspecto": 0.64,
     "version": "8250c812"
   },
+  "alan-turing": {
+    "fondo": "#050f1e",
+    "texto": "#f7f4ee",
+    "acento": "#6a5756",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.645,
+    "version": "30ed6552"
+  },
+  "alejandro-magno": {
+    "fondo": "#574d42",
+    "texto": "#f7f4ee",
+    "acento": "#ee3e32",
+    "textoAcento": "#181614",
+    "aspecto": 0.641,
+    "version": "a6e2ec53"
+  },
+  "alex-en-el-pais-de-los-numeros": {
+    "fondo": "#4f709e",
+    "texto": "#f7f4ee",
+    "acento": "#87afcb",
+    "textoAcento": "#181614",
+    "aspecto": 0.678,
+    "version": "e66154d0"
+  },
   "alexander-hamilton": {
     "fondo": "#ddc99f",
     "texto": "#181614",
@@ -240,6 +304,14 @@
     "version": "4a5afa01",
     "ingles": true
   },
+  "algebra-lineal": {
+    "fondo": "#fbfaf8",
+    "texto": "#181614",
+    "acento": "#ccc4b7",
+    "textoAcento": "#181614",
+    "aspecto": 0.777,
+    "version": "385b1e34"
+  },
   "algebra-lineal-y-sus-aplicaciones": {
     "fondo": "#1c2456",
     "texto": "#f7f4ee",
@@ -247,6 +319,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.75,
     "version": "4d1df838"
+  },
+  "algo-va-mal": {
+    "fondo": "#ebe5e1",
+    "texto": "#181614",
+    "acento": "#b19f84",
+    "textoAcento": "#181614",
+    "aspecto": 0.611,
+    "version": "4e1faef9"
   },
   "algorithmic-trading": {
     "fondo": "#fbfbfc",
@@ -266,6 +346,14 @@
     "version": "bd2eebca",
     "ingles": true
   },
+  "algoritmos-guia-ilustrada-para-programadores-y-curiosos": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#232323",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.77,
+    "version": "5362d0c5"
+  },
   "all-of-statistics": {
     "fondo": "#af3f7b",
     "texto": "#f7f4ee",
@@ -283,6 +371,14 @@
     "aspecto": 0.614,
     "version": "392147fd",
     "ingles": true
+  },
+  "almanaque-de-un-condado-arenoso": {
+    "fondo": "#d2dee0",
+    "texto": "#181614",
+    "acento": "#676e6d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.652,
+    "version": "2a7384fa"
   },
   "alucinaciones": {
     "fondo": "#2d9a69",
@@ -326,6 +422,14 @@
     "version": "8daeba00",
     "ingles": true
   },
+  "analectas": {
+    "fondo": "#debb98",
+    "texto": "#181614",
+    "acento": "#9b816c",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "3898ccea"
+  },
   "analisis-tecnico-de-los-mercados-financieros": {
     "fondo": "#fcfcfc",
     "texto": "#181614",
@@ -334,6 +438,14 @@
     "aspecto": 0.752,
     "version": "6bf81159"
   },
+  "anarquia-estado-y-utopia": {
+    "fondo": "#f5f5f4",
+    "texto": "#181614",
+    "acento": "#b3bbbd",
+    "textoAcento": "#181614",
+    "aspecto": 0.668,
+    "version": "3d205571"
+  },
   "anatomia-de-un-instante": {
     "fondo": "#fef9e7",
     "texto": "#181614",
@@ -341,6 +453,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.585,
     "version": "c22d87da"
+  },
+  "anhelo-de-vivir": {
+    "fondo": "#cbcace",
+    "texto": "#181614",
+    "acento": "#858198",
+    "textoAcento": "#181614",
+    "aspecto": 0.668,
+    "version": "aa266a4a"
+  },
+  "anna-karenina": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#b5b5b4",
+    "textoAcento": "#181614",
+    "aspecto": 0.602,
+    "version": "d527d1f9"
   },
   "ante-todo-no-hagas-dano": {
     "fondo": "#e6e6e7",
@@ -358,6 +486,22 @@
     "aspecto": 0.652,
     "version": "f4c7740b"
   },
+  "antigona": {
+    "fondo": "#ffffff",
+    "texto": "#181614",
+    "acento": "#010102",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.661,
+    "version": "2c893adf"
+  },
+  "apologia-de-socrates": {
+    "fondo": "#416dad",
+    "texto": "#f7f4ee",
+    "acento": "#e4e2e4",
+    "textoAcento": "#181614",
+    "aspecto": 0.65,
+    "version": "8511e122"
+  },
   "apologia-de-un-matematico": {
     "fondo": "#dd050d",
     "texto": "#f7f4ee",
@@ -365,6 +509,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.728,
     "version": "4ecf004e"
+  },
+  "aprende-machine-learning-con-scikit-learn-keras-y-tensorflow": {
+    "fondo": "#fefdfd",
+    "texto": "#181614",
+    "acento": "#b3b3b2",
+    "textoAcento": "#181614",
+    "aspecto": 0.778,
+    "version": "13d5262f"
   },
   "aprender-a-vivir": {
     "fondo": "#fdfefd",
@@ -374,6 +526,22 @@
     "aspecto": 0.608,
     "version": "872f69b0"
   },
+  "aprendiendo-a-aprender": {
+    "fondo": "#fddcb5",
+    "texto": "#181614",
+    "acento": "#b29d82",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "c646ab26"
+  },
+  "archipielago-gulag": {
+    "fondo": "#e8e8e8",
+    "texto": "#181614",
+    "acento": "#9c9c9c",
+    "textoAcento": "#181614",
+    "aspecto": 0.677,
+    "version": "d2b9af70"
+  },
   "are-you-smart-enough-to-work-at-google": {
     "fondo": "#c8c2bc",
     "texto": "#181614",
@@ -382,6 +550,22 @@
     "aspecto": 0.644,
     "version": "d62698ca",
     "ingles": true
+  },
+  "armas-de-destruccion-matematica": {
+    "fondo": "#292a2c",
+    "texto": "#f7f4ee",
+    "acento": "#828384",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "aff8ef3a"
+  },
+  "armas-de-titanes": {
+    "fondo": "#282424",
+    "texto": "#f7f4ee",
+    "acento": "#806a4b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.652,
+    "version": "d64154be"
   },
   "armas-germenes-y-acero": {
     "fondo": "#6d504e",
@@ -455,6 +639,22 @@
     "aspecto": 0.653,
     "version": "41845dc1"
   },
+  "atlas-de-inteligencia-artificial": {
+    "fondo": "#bcd386",
+    "texto": "#181614",
+    "acento": "#fec92b",
+    "textoAcento": "#181614",
+    "aspecto": 0.713,
+    "version": "aed8e7be"
+  },
+  "atrapa-el-pez-dorado": {
+    "fondo": "#040404",
+    "texto": "#f7f4ee",
+    "acento": "#df6d22",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "d7e09d65"
+  },
   "attached": {
     "fondo": "#b18767",
     "texto": "#181614",
@@ -471,6 +671,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.7,
     "version": "49f52588"
+  },
+  "autobiografia-de-malcolm-x": {
+    "fondo": "#06080c",
+    "texto": "#f7f4ee",
+    "acento": "#3e5157",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.641,
+    "version": "9dd84136"
   },
   "autobiografia-historia-de-mis-experiencias-con-la-verdad": {
     "fondo": "#272423",
@@ -498,6 +706,14 @@
     "version": "766b2a17",
     "ingles": true
   },
+  "barrio-lejano": {
+    "fondo": "#f8f9fb",
+    "texto": "#181614",
+    "acento": "#6e6655",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.717,
+    "version": "d8461864"
+  },
   "bartleby-el-escribiente": {
     "fondo": "#d22324",
     "texto": "#f7f4ee",
@@ -523,6 +739,14 @@
     "version": "ee2737ca",
     "ingles": true
   },
+  "beethoven": {
+    "fondo": "#262429",
+    "texto": "#f7f4ee",
+    "acento": "#d91818",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.62,
+    "version": "ea0f281f"
+  },
   "beloved": {
     "fondo": "#e64c19",
     "texto": "#181614",
@@ -530,6 +754,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.666,
     "version": "952161b0"
+  },
+  "benjamin-franklin": {
+    "fondo": "#e2cc97",
+    "texto": "#181614",
+    "acento": "#aa5537",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.661,
+    "version": "e9db0ba9"
+  },
+  "berlin-la-caida-1945": {
+    "fondo": "#fdfdfc",
+    "texto": "#181614",
+    "acento": "#383b3c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "6cdbf53d"
   },
   "bestiario": {
     "fondo": "#f8f7f3",
@@ -546,6 +786,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.682,
     "version": "8e04f37d"
+  },
+  "billy-budd-marinero": {
+    "fondo": "#7194aa",
+    "texto": "#181614",
+    "acento": "#e9ddb5",
+    "textoAcento": "#181614",
+    "aspecto": 0.648,
+    "version": "c31b514d"
+  },
+  "black-hole": {
+    "fondo": "#19161c",
+    "texto": "#f7f4ee",
+    "acento": "#d42336",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "0e5f9d8f"
   },
   "blankets": {
     "fondo": "#96576a",
@@ -605,6 +861,14 @@
     "aspecto": 0.65,
     "version": "eceb627c"
   },
+  "breve-historia-del-mundo": {
+    "fondo": "#ece0c6",
+    "texto": "#181614",
+    "acento": "#020306",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.659,
+    "version": "5e7484b7"
+  },
   "breves-respuestas-a-las-grandes-preguntas": {
     "fondo": "#1e2655",
     "texto": "#f7f4ee",
@@ -621,6 +885,14 @@
     "aspecto": 0.666,
     "version": "0645a859",
     "ingles": true
+  },
+  "buena-economia-para-tiempos-dificiles": {
+    "fondo": "#e8493d",
+    "texto": "#181614",
+    "acento": "#962613",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.625,
+    "version": "ae453f0c"
   },
   "buenos-presagios": {
     "fondo": "#0d0c0a",
@@ -657,6 +929,14 @@
     "version": "87f00a8a",
     "ingles": true
   },
+  "calculo": {
+    "fondo": "#1f296f",
+    "texto": "#f7f4ee",
+    "acento": "#fb99d1",
+    "textoAcento": "#181614",
+    "aspecto": 0.745,
+    "version": "c92c5a66"
+  },
   "calculus-spivak": {
     "fondo": "#d4ddb9",
     "texto": "#181614",
@@ -681,6 +961,14 @@
     "aspecto": 0.65,
     "version": "9ee4676d",
     "ingles": true
+  },
+  "calvin-y-hobbes": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#fde42c",
+    "textoAcento": "#181614",
+    "aspecto": 0.784,
+    "version": "1e7a8bf9"
   },
   "camino-de-servidumbre": {
     "fondo": "#f3f2ed",
@@ -731,6 +1019,30 @@
     "version": "0d31d404",
     "ingles": true
   },
+  "capitalismo-socialismo-y-democracia": {
+    "fondo": "#fd1840",
+    "texto": "#181614",
+    "acento": "#9d0e27",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.628,
+    "version": "e7c5f199"
+  },
+  "capitalismo-y-libertad": {
+    "fondo": "#c6b367",
+    "texto": "#181614",
+    "acento": "#564f2c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.661,
+    "version": "eff91e2a"
+  },
+  "carlos-v-el-cesar-y-el-hombre": {
+    "fondo": "#0a0b09",
+    "texto": "#f7f4ee",
+    "acento": "#9a876b",
+    "textoAcento": "#181614",
+    "aspecto": 0.691,
+    "version": "0aa31d0e"
+  },
   "carta-de-una-desconocida": {
     "fondo": "#201b20",
     "texto": "#f7f4ee",
@@ -763,6 +1075,14 @@
     "aspecto": 0.62,
     "version": "ed74dc92"
   },
+  "castellio-contra-calvino": {
+    "fondo": "#201b21",
+    "texto": "#f7f4ee",
+    "acento": "#da1818",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.644,
+    "version": "7b0d0264"
+  },
   "catedral": {
     "fondo": "#b89ba3",
     "texto": "#181614",
@@ -778,6 +1098,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.646,
     "version": "cf94c5b1"
+  },
+  "cero": {
+    "fondo": "#c7c5c6",
+    "texto": "#181614",
+    "acento": "#c63627",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.669,
+    "version": "8c5e3e7d"
   },
   "chacal": {
     "fondo": "#b7b69a",
@@ -796,6 +1124,14 @@
     "version": "3b5b5ec9",
     "ingles": true
   },
+  "charlas-ted": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#b4393b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.662,
+    "version": "1ed21f01"
+  },
   "children-of-time": {
     "fondo": "#090a08",
     "texto": "#f7f4ee",
@@ -804,6 +1140,14 @@
     "aspecto": 0.666,
     "version": "6d00c99f",
     "ingles": true
+  },
+  "churchill-la-biografia": {
+    "fondo": "#26221c",
+    "texto": "#f7f4ee",
+    "acento": "#b5b4b3",
+    "textoAcento": "#181614",
+    "aspecto": 0.692,
+    "version": "502b2729"
   },
   "ciberiada": {
     "fondo": "#3d3f40",
@@ -829,6 +1173,14 @@
     "aspecto": 0.609,
     "version": "859c9433"
   },
+  "circe": {
+    "fondo": "#966240",
+    "texto": "#f7f4ee",
+    "acento": "#ba9983",
+    "textoAcento": "#181614",
+    "aspecto": 0.673,
+    "version": "19796e3a"
+  },
   "cita-con-rama": {
     "fondo": "#3d506d",
     "texto": "#f7f4ee",
@@ -836,6 +1188,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.658,
     "version": "87a32077"
+  },
+  "cleopatra": {
+    "fondo": "#040404",
+    "texto": "#f7f4ee",
+    "acento": "#555352",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.67,
+    "version": "db2b9a93"
   },
   "co-intelligence": {
     "fondo": "#363e23",
@@ -953,6 +1313,22 @@
     "aspecto": 0.652,
     "version": "ac5e9135"
   },
+  "como-mentir-con-estadisticas": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#fc2a4b",
+    "textoAcento": "#181614",
+    "aspecto": 0.672,
+    "version": "13a6a496"
+  },
+  "como-mueren-las-democracias": {
+    "fondo": "#312d28",
+    "texto": "#f7f4ee",
+    "acento": "#b4b3b2",
+    "textoAcento": "#181614",
+    "aspecto": 0.662,
+    "version": "08f4a10b"
+  },
   "como-plantear-y-resolver-problemas": {
     "fondo": "#e9eae3",
     "texto": "#181614",
@@ -961,6 +1337,14 @@
     "aspecto": 0.647,
     "version": "fcdf0d0d"
   },
+  "como-se-hace-un-proceso": {
+    "fondo": "#fef7e1",
+    "texto": "#181614",
+    "acento": "#3b3837",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.703,
+    "version": "4d1c2fa0"
+  },
   "como-ser-un-estoico": {
     "fondo": "#8d634d",
     "texto": "#f7f4ee",
@@ -968,6 +1352,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.652,
     "version": "2c47f387"
+  },
+  "como-vivir-una-vida-con-montaigne": {
+    "fondo": "#e1e2e2",
+    "texto": "#181614",
+    "acento": "#241e12",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.63,
+    "version": "aa0023d6"
   },
   "competition-and-entrepreneurship": {
     "fondo": "#e96e06",
@@ -985,6 +1377,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.75,
     "version": "010f2996"
+  },
+  "complicaciones": {
+    "fondo": "#fdfcfc",
+    "texto": "#181614",
+    "acento": "#53645a",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.659,
+    "version": "272ca3b7"
+  },
+  "comportate": {
+    "fondo": "#ebebeb",
+    "texto": "#181614",
+    "acento": "#b5b4b4",
+    "textoAcento": "#181614",
+    "aspecto": 0.636,
+    "version": "32f283d1"
   },
   "comprender-los-medios-de-comunicacion": {
     "fondo": "#fefeff",
@@ -1028,6 +1436,14 @@
     "aspecto": 0.636,
     "version": "1646836d"
   },
+  "confesiones-de-un-publicitario": {
+    "fondo": "#2a201e",
+    "texto": "#f7f4ee",
+    "acento": "#b3b1b6",
+    "textoAcento": "#181614",
+    "aspecto": 0.662,
+    "version": "5a364798"
+  },
   "confieso-que-he-vivido": {
     "fondo": "#e6e2e6",
     "texto": "#181614",
@@ -1035,6 +1451,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.654,
     "version": "ad872b9a"
+  },
+  "contra-el-fanatismo": {
+    "fondo": "#d2cdc3",
+    "texto": "#181614",
+    "acento": "#403e38",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.683,
+    "version": "2ccf9d98"
+  },
+  "contra-el-rebano-digital": {
+    "fondo": "#050505",
+    "texto": "#f7f4ee",
+    "acento": "#3d3c35",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.659,
+    "version": "8690209f"
   },
   "contra-las-elecciones": {
     "fondo": "#fefefe",
@@ -1076,6 +1508,14 @@
     "aspecto": 0.634,
     "version": "84b63eae"
   },
+  "conversaciones-dificiles": {
+    "fondo": "#fdfdfc",
+    "texto": "#181614",
+    "acento": "#9c9d9c",
+    "textoAcento": "#181614",
+    "aspecto": 0.659,
+    "version": "abb59fb6"
+  },
   "coraline": {
     "fondo": "#242422",
     "texto": "#f7f4ee",
@@ -1092,6 +1532,14 @@
     "aspecto": 0.644,
     "version": "450404ee"
   },
+  "cordero": {
+    "fondo": "#67cc5c",
+    "texto": "#181614",
+    "acento": "#00a656",
+    "textoAcento": "#181614",
+    "aspecto": 0.627,
+    "version": "06beab54"
+  },
   "correr": {
     "fondo": "#281c1c",
     "texto": "#f7f4ee",
@@ -1099,6 +1547,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.658,
     "version": "005095a1"
+  },
+  "cosecha-roja": {
+    "fondo": "#040303",
+    "texto": "#f7f4ee",
+    "acento": "#fdfdfd",
+    "textoAcento": "#181614",
+    "aspecto": 0.63,
+    "version": "08dc0cb7"
   },
   "cosmos": {
     "fondo": "#060405",
@@ -1159,6 +1615,14 @@
     "aspecto": 0.667,
     "version": "54a089e2"
   },
+  "cripto": {
+    "fondo": "#e78544",
+    "texto": "#181614",
+    "acento": "#f1a8b3",
+    "textoAcento": "#181614",
+    "aspecto": 0.694,
+    "version": "85f45486"
+  },
   "critica-de-la-razon-pura": {
     "fondo": "#284938",
     "texto": "#f7f4ee",
@@ -1191,6 +1655,14 @@
     "aspecto": 0.62,
     "version": "750bd3b5"
   },
+  "cronicas-volumen-i": {
+    "fondo": "#fcfcfc",
+    "texto": "#181614",
+    "acento": "#b2b5b0",
+    "textoAcento": "#181614",
+    "aspecto": 0.655,
+    "version": "fef29c3c"
+  },
   "crossing-the-chasm": {
     "fondo": "#cd210f",
     "texto": "#f7f4ee",
@@ -1216,6 +1688,14 @@
     "aspecto": 0.703,
     "version": "aedd38ad"
   },
+  "cuestion-de-principios": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#b4b4b4",
+    "textoAcento": "#181614",
+    "aspecto": 0.68,
+    "version": "f542cd62"
+  },
   "cumbres-borrascosas": {
     "fondo": "#02c7fd",
     "texto": "#181614",
@@ -1223,6 +1703,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.572,
     "version": "c18dc3bc"
+  },
+  "curso-de-argumentacion-juridica": {
+    "fondo": "#17518e",
+    "texto": "#f7f4ee",
+    "acento": "#b0cbe6",
+    "textoAcento": "#181614",
+    "aspecto": 0.63,
+    "version": "d517845f"
+  },
+  "curso-intensivo-de-python": {
+    "fondo": "#fdfdd0",
+    "texto": "#181614",
+    "acento": "#c4b966",
+    "textoAcento": "#181614",
+    "aspecto": 0.773,
+    "version": "367554f9"
   },
   "david-copperfield": {
     "fondo": "#846944",
@@ -1248,6 +1744,14 @@
     "aspecto": 0.628,
     "version": "b449812d"
   },
+  "de-cero-a-uno": {
+    "fondo": "#ce873d",
+    "texto": "#181614",
+    "acento": "#6f4e2e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "0f76510f"
+  },
   "de-lo-espiritual-en-el-arte": {
     "fondo": "#36bbc6",
     "texto": "#181614",
@@ -1263,6 +1767,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.668,
     "version": "d3844e77"
+  },
+  "de-que-hablo-cuando-hablo-de-correr": {
+    "fondo": "#011323",
+    "texto": "#f7f4ee",
+    "acento": "#694123",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.656,
+    "version": "039ce9f3"
   },
   "de-ratones-y-hombres": {
     "fondo": "#fffbdd",
@@ -1356,6 +1868,22 @@
     "aspecto": 0.652,
     "version": "e417d35c"
   },
+  "dentro-del-cubo-blanco": {
+    "fondo": "#b2b3b5",
+    "texto": "#181614",
+    "acento": "#fdfdfd",
+    "textoAcento": "#181614",
+    "aspecto": 0.719,
+    "version": "823c09c1"
+  },
+  "derecho-y-razon": {
+    "fondo": "#2c4c58",
+    "texto": "#f7f4ee",
+    "acento": "#b9af5f",
+    "textoAcento": "#181614",
+    "aspecto": 0.631,
+    "version": "0c76539a"
+  },
   "designing-data-intensive-applications": {
     "fondo": "#fdfefe",
     "texto": "#181614",
@@ -1374,6 +1902,14 @@
     "version": "a2372bc2",
     "ingles": true
   },
+  "despierta-tu-gigante-interior": {
+    "fondo": "#03aebc",
+    "texto": "#181614",
+    "acento": "#f8a202",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "c22c58b4"
+  },
   "dhammapada": {
     "fondo": "#73838f",
     "texto": "#181614",
@@ -1381,6 +1917,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.644,
     "version": "d97c1d17"
+  },
+  "dialogo-sobre-los-dos-maximos-sistemas-del-mundo": {
+    "fondo": "#dec772",
+    "texto": "#181614",
+    "acento": "#cbcdcc",
+    "textoAcento": "#181614",
+    "aspecto": 0.655,
+    "version": "58c5e69d"
+  },
+  "dialogos-sobre-la-religion-natural": {
+    "fondo": "#6cc7c2",
+    "texto": "#181614",
+    "acento": "#41706e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.577,
+    "version": "685da436"
   },
   "diario-de-ana-frank": {
     "fondo": "#848583",
@@ -1397,6 +1949,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.644,
     "version": "dfb1c2ff"
+  },
+  "diario-para-estoicos": {
+    "fondo": "#fcf8df",
+    "texto": "#181614",
+    "acento": "#968b6a",
+    "textoAcento": "#181614",
+    "aspecto": 0.667,
+    "version": "2b310107"
   },
   "diarios-de-motocicleta": {
     "fondo": "#cab796",
@@ -1423,6 +1983,46 @@
     "version": "e0656437",
     "ingles": true
   },
+  "diez-razones-para-borrar-tus-redes-sociales-de-inmediato": {
+    "fondo": "#fbf8e7",
+    "texto": "#181614",
+    "acento": "#bab8ad",
+    "textoAcento": "#181614",
+    "aspecto": 0.611,
+    "version": "b9f9de78"
+  },
+  "dinastia": {
+    "fondo": "#f9f7eb",
+    "texto": "#181614",
+    "acento": "#716555",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.609,
+    "version": "3a90c03c"
+  },
+  "dinero-domina-el-juego": {
+    "fondo": "#060707",
+    "texto": "#f7f4ee",
+    "acento": "#7a6c49",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "e2fe95de"
+  },
+  "diplomacia": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#6b6d6c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.675,
+    "version": "6324ff5d"
+  },
+  "direccion-de-marketing": {
+    "fondo": "#02437b",
+    "texto": "#f7f4ee",
+    "acento": "#acadaf",
+    "textoAcento": "#181614",
+    "aspecto": 0.797,
+    "version": "27c539a2"
+  },
   "discurso-del-metodo": {
     "fondo": "#fdfdae",
     "texto": "#181614",
@@ -1438,6 +2038,38 @@
     "textoAcento": "#181614",
     "aspecto": 0.678,
     "version": "d90249a8"
+  },
+  "disenar-para-el-mundo-real": {
+    "fondo": "#fdfefd",
+    "texto": "#181614",
+    "acento": "#9c9a9b",
+    "textoAcento": "#181614",
+    "aspecto": 0.708,
+    "version": "321bf99f"
+  },
+  "disertaciones": {
+    "fondo": "#2b3b5f",
+    "texto": "#f7f4ee",
+    "acento": "#788299",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "00513e89"
+  },
+  "divertirse-hasta-morir": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#a09fa0",
+    "textoAcento": "#181614",
+    "aspecto": 0.639,
+    "version": "e2a46a29"
+  },
+  "doce-hombres-sin-piedad": {
+    "fondo": "#860f13",
+    "texto": "#f7f4ee",
+    "acento": "#242021",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.652,
+    "version": "85b1c857"
   },
   "domain-driven-design": {
     "fondo": "#05badb",
@@ -1516,6 +2148,38 @@
     "aspecto": 0.636,
     "version": "ccdf4a89"
   },
+  "economia-basica": {
+    "fondo": "#fff7f2",
+    "texto": "#181614",
+    "acento": "#b2ccb2",
+    "textoAcento": "#181614",
+    "aspecto": 0.661,
+    "version": "f4b89c95"
+  },
+  "economia-en-una-leccion": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#b6b7b5",
+    "textoAcento": "#181614",
+    "aspecto": 0.613,
+    "version": "8abbee5c"
+  },
+  "economia-para-el-99-de-la-poblacion": {
+    "fondo": "#fcf7e4",
+    "texto": "#181614",
+    "acento": "#f1ae9e",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "d07d8131"
+  },
+  "economia-rosquilla": {
+    "fondo": "#be443b",
+    "texto": "#f7f4ee",
+    "acento": "#d4c2b7",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "24d62fb4"
+  },
   "edda-mayor": {
     "fondo": "#5068b8",
     "texto": "#f7f4ee",
@@ -1523,6 +2187,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.638,
     "version": "e9603329"
+  },
+  "edipo-rey": {
+    "fondo": "#fcfdfd",
+    "texto": "#181614",
+    "acento": "#393b3a",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.653,
+    "version": "350bd524"
   },
   "eichmann-en-jerusalen": {
     "fondo": "#3d3d38",
@@ -1564,6 +2236,30 @@
     "aspecto": 0.594,
     "version": "6287dabe"
   },
+  "el-alma-de-la-toga": {
+    "fondo": "#dae0de",
+    "texto": "#181614",
+    "acento": "#813b3f",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.62,
+    "version": "fc1af762"
+  },
+  "el-alma-de-los-pulpos": {
+    "fondo": "#fefefd",
+    "texto": "#181614",
+    "acento": "#e6c6b8",
+    "textoAcento": "#181614",
+    "aspecto": 0.578,
+    "version": "d6d23889"
+  },
+  "el-amanecer-de-todo": {
+    "fondo": "#f7eee7",
+    "texto": "#181614",
+    "acento": "#b9b3ae",
+    "textoAcento": "#181614",
+    "aspecto": 0.639,
+    "version": "9b7382c4"
+  },
   "el-amor-en-los-tiempos-del-colera": {
     "fondo": "#392427",
     "texto": "#f7f4ee",
@@ -1571,6 +2267,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.646,
     "version": "8370f6c6"
+  },
+  "el-andar-del-borracho": {
+    "fondo": "#b84b3d",
+    "texto": "#f7f4ee",
+    "acento": "#eae9e9",
+    "textoAcento": "#181614",
+    "aspecto": 0.681,
+    "version": "835448e6"
+  },
+  "el-anillo-del-rey-salomon": {
+    "fondo": "#252421",
+    "texto": "#f7f4ee",
+    "acento": "#6d6b66",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.648,
+    "version": "2296a06a"
   },
   "el-animal-divino": {
     "fondo": "#1c1c1c",
@@ -1628,6 +2340,14 @@
     "aspecto": 0.606,
     "version": "53beb020"
   },
+  "el-arte-de-la-intrusion": {
+    "fondo": "#1c1a1b",
+    "texto": "#f7f4ee",
+    "acento": "#831c1c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "f477e880"
+  },
   "el-arte-de-la-novela": {
     "fondo": "#f9f9f9",
     "texto": "#181614",
@@ -1676,6 +2396,22 @@
     "aspecto": 0.722,
     "version": "4c371b44"
   },
+  "el-arte-y-la-ilusion": {
+    "fondo": "#8996b8",
+    "texto": "#181614",
+    "acento": "#fcfbfb",
+    "textoAcento": "#181614",
+    "aspecto": 0.659,
+    "version": "923e6564"
+  },
+  "el-ascenso-del-dinero": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#9a8459",
+    "textoAcento": "#181614",
+    "aspecto": 0.648,
+    "version": "2d9e222a"
+  },
   "el-asesinato-de-roger-ackroyd": {
     "fondo": "#0a0b0e",
     "texto": "#f7f4ee",
@@ -1692,6 +2428,14 @@
     "aspecto": 0.578,
     "version": "3e9538b7"
   },
+  "el-banquete": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#b7b6af",
+    "textoAcento": "#181614",
+    "aspecto": 0.656,
+    "version": "2902efe7"
+  },
   "el-baron-rampante": {
     "fondo": "#042968",
     "texto": "#f7f4ee",
@@ -1699,6 +2443,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.63,
     "version": "fa146070"
+  },
+  "el-buen-soldado-svejk": {
+    "fondo": "#acae02",
+    "texto": "#181614",
+    "acento": "#d3d481",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "7c9316a6"
   },
   "el-camino": {
     "fondo": "#7d6c34",
@@ -1708,6 +2460,14 @@
     "aspecto": 0.634,
     "version": "7e491707"
   },
+  "el-camino-a-oxiana": {
+    "fondo": "#b5adab",
+    "texto": "#181614",
+    "acento": "#5d6d91",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.714,
+    "version": "de8608a4"
+  },
   "el-camino-del-artista": {
     "fondo": "#fefefe",
     "texto": "#181614",
@@ -1715,6 +2475,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.646,
     "version": "d98fa400"
+  },
+  "el-camino-del-tao": {
+    "fondo": "#ffe056",
+    "texto": "#181614",
+    "acento": "#ce0a24",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.636,
+    "version": "4f0e760a"
+  },
+  "el-camino-simple-hacia-la-riqueza": {
+    "fondo": "#e6f4f7",
+    "texto": "#181614",
+    "acento": "#acb9bb",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "4bfd1604"
   },
   "el-candor-del-padre-brown": {
     "fondo": "#24315d",
@@ -1748,6 +2524,22 @@
     "aspecto": 0.632,
     "version": "c512b932"
   },
+  "el-caso-de-los-exploradores-de-cavernas": {
+    "fondo": "#373535",
+    "texto": "#f7f4ee",
+    "acento": "#f5e7b4",
+    "textoAcento": "#181614",
+    "aspecto": 0.723,
+    "version": "4ef930c2"
+  },
+  "el-cerebro-nuestra-historia": {
+    "fondo": "#0c0606",
+    "texto": "#f7f4ee",
+    "acento": "#0770b2",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.636,
+    "version": "89786b16"
+  },
   "el-choque-de-civilizaciones": {
     "fondo": "#564f50",
     "texto": "#f7f4ee",
@@ -1780,6 +2572,14 @@
     "aspecto": 0.652,
     "version": "25d91c2b"
   },
+  "el-clamor-de-los-bosques": {
+    "fondo": "#e1cbb6",
+    "texto": "#181614",
+    "acento": "#b5876c",
+    "textoAcento": "#181614",
+    "aspecto": 0.662,
+    "version": "25ba257a"
+  },
   "el-club-de-las-5-de-la-manana": {
     "fondo": "#fefefd",
     "texto": "#181614",
@@ -1803,6 +2603,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.716,
     "version": "7a66c4cc"
+  },
+  "el-codigo-de-la-vida": {
+    "fondo": "#1f2123",
+    "texto": "#f7f4ee",
+    "acento": "#69666b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "1379c920"
   },
   "el-color-de-la-magia": {
     "fondo": "#e2b56f",
@@ -1860,6 +2668,14 @@
     "aspecto": 0.648,
     "version": "29ae13ab"
   },
+  "el-cuadrante-del-flujo-del-dinero": {
+    "fondo": "#703c6f",
+    "texto": "#f7f4ee",
+    "acento": "#111212",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "f82ffac4"
+  },
   "el-cuento-de-la-criada": {
     "fondo": "#e8e7e3",
     "texto": "#181614",
@@ -1867,6 +2683,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.58,
     "version": "546b8ca2"
+  },
+  "el-cuerpo-humano": {
+    "fondo": "#e5e4e4",
+    "texto": "#181614",
+    "acento": "#dc6c5c",
+    "textoAcento": "#181614",
+    "aspecto": 0.667,
+    "version": "62002569"
   },
   "el-cuerpo-lleva-la-cuenta": {
     "fondo": "#e5e5e5",
@@ -1892,6 +2716,14 @@
     "aspecto": 0.656,
     "version": "741e74ad"
   },
+  "el-derecho-a-tener-derechos": {
+    "fondo": "#bac2c4",
+    "texto": "#181614",
+    "acento": "#0556a1",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.589,
+    "version": "4a431b7e"
+  },
   "el-derecho-ductil": {
     "fondo": "#fade74",
     "texto": "#181614",
@@ -1907,6 +2739,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.706,
     "version": "644b4dd4"
+  },
+  "el-detective-en-el-supermercado": {
+    "fondo": "#fdfefd",
+    "texto": "#181614",
+    "acento": "#e7db2a",
+    "textoAcento": "#181614",
+    "aspecto": 0.672,
+    "version": "665f60bb"
   },
   "el-dia-que-nietzsche-lloro": {
     "fondo": "#040404",
@@ -1940,6 +2780,14 @@
     "aspecto": 0.676,
     "version": "69cf9a09"
   },
+  "el-dilema-del-omnivoro": {
+    "fondo": "#ebeae8",
+    "texto": "#181614",
+    "acento": "#b7b6b3",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "d94c2ca1"
+  },
   "el-doctor-zhivago": {
     "fondo": "#f8df94",
     "texto": "#181614",
@@ -1955,6 +2803,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.592,
     "version": "ee1b0557"
+  },
+  "el-efecto-lucifer": {
+    "fondo": "#f7f6f3",
+    "texto": "#181614",
+    "acento": "#cf604b",
+    "textoAcento": "#181614",
+    "aspecto": 0.68,
+    "version": "bb0b76f8"
   },
   "el-ego-es-el-enemigo": {
     "fondo": "#033956",
@@ -1972,6 +2828,14 @@
     "aspecto": 0.63,
     "version": "5f363699"
   },
+  "el-elogio-de-la-sombra": {
+    "fondo": "#0d0c14",
+    "texto": "#f7f4ee",
+    "acento": "#6e3e26",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "ba7ce9e2"
+  },
   "el-emperador-de-todos-los-males": {
     "fondo": "#c8ba97",
     "texto": "#181614",
@@ -1980,6 +2844,22 @@
     "aspecto": 0.62,
     "version": "00a400b6"
   },
+  "el-enemigo-conoce-el-sistema": {
+    "fondo": "#01013c",
+    "texto": "#f7f4ee",
+    "acento": "#55547d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.652,
+    "version": "92d58e26"
+  },
+  "el-error-de-descartes": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#f8e89f",
+    "textoAcento": "#181614",
+    "aspecto": 0.659,
+    "version": "29aa0d72"
+  },
   "el-espia-que-surgio-del-frio": {
     "fondo": "#050303",
     "texto": "#f7f4ee",
@@ -1987,6 +2867,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.66,
     "version": "fffa6f46"
+  },
+  "el-estado-emprendedor": {
+    "fondo": "#f4ece4",
+    "texto": "#181614",
+    "acento": "#e2999e",
+    "textoAcento": "#181614",
+    "aspecto": 0.63,
+    "version": "2bc15b60"
   },
   "el-eternauta": {
     "fondo": "#676c6f",
@@ -2044,6 +2932,14 @@
     "aspecto": 0.6,
     "version": "e7facc75"
   },
+  "el-fin-del-trabajo": {
+    "fondo": "#1e3a28",
+    "texto": "#f7f4ee",
+    "acento": "#b61d10",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.664,
+    "version": "9aec969e"
+  },
   "el-gatopardo": {
     "fondo": "#cccec7",
     "texto": "#181614",
@@ -2051,6 +2947,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.584,
     "version": "9feb7f5b"
+  },
+  "el-gen-deportivo": {
+    "fondo": "#9db2c4",
+    "texto": "#181614",
+    "acento": "#3a2b1f",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.652,
+    "version": "63c26dcd"
   },
   "el-gen-egoista": {
     "fondo": "#0f251b",
@@ -2123,6 +3027,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.668,
     "version": "c99135e2"
+  },
+  "el-hombre-autorrealizado": {
+    "fondo": "#fffefe",
+    "texto": "#181614",
+    "acento": "#cdcdb4",
+    "textoAcento": "#181614",
+    "aspecto": 0.63,
+    "version": "95bb522b"
   },
   "el-hombre-en-busca-de-sentido": {
     "fondo": "#fafafa",
@@ -2212,6 +3124,14 @@
     "aspecto": 0.618,
     "version": "092ea81f"
   },
+  "el-idiota": {
+    "fondo": "#fe6b02",
+    "texto": "#181614",
+    "acento": "#f6f3eb",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "ad0db9ee"
+  },
   "el-imperio-final": {
     "fondo": "#553722",
     "texto": "#f7f4ee",
@@ -2235,6 +3155,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.667,
     "version": "0d283f47"
+  },
+  "el-invierno-del-dibujante": {
+    "fondo": "#696e6c",
+    "texto": "#f7f4ee",
+    "acento": "#afb2b5",
+    "textoAcento": "#181614",
+    "aspecto": 0.702,
+    "version": "c7a7c788"
   },
   "el-jinete-polaco": {
     "fondo": "#0f1013",
@@ -2284,6 +3212,14 @@
     "aspecto": 0.7,
     "version": "6bcb82f0"
   },
+  "el-lenguaje-de-programacion-c": {
+    "fondo": "#f4f9f5",
+    "texto": "#181614",
+    "acento": "#b1b6b4",
+    "textoAcento": "#181614",
+    "aspecto": 0.655,
+    "version": "b804078e"
+  },
   "el-lenguaje-del-cine": {
     "fondo": "#2595c5",
     "texto": "#181614",
@@ -2291,6 +3227,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.696,
     "version": "798595bc"
+  },
+  "el-leopardo-de-las-nieves": {
+    "fondo": "#ece2cf",
+    "texto": "#181614",
+    "acento": "#574d3e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.673,
+    "version": "2a119370"
   },
   "el-libro-del-porque": {
     "fondo": "#f5eed1",
@@ -2307,6 +3251,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.634,
     "version": "0b40464f"
+  },
+  "el-libro-negro-del-programador": {
+    "fondo": "#242424",
+    "texto": "#f7f4ee",
+    "acento": "#86292c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.647,
+    "version": "fa27fa4f"
   },
   "el-llano-en-llamas": {
     "fondo": "#a4a83a",
@@ -2331,6 +3283,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.63,
     "version": "bd840571"
+  },
+  "el-maestro-y-margarita": {
+    "fondo": "#b53437",
+    "texto": "#f7f4ee",
+    "acento": "#0f1010",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.648,
+    "version": "987b4410"
   },
   "el-malestar-en-la-cultura": {
     "fondo": "#c7635d",
@@ -2364,6 +3324,14 @@
     "aspecto": 0.658,
     "version": "7417a342"
   },
+  "el-metodo-lean-startup": {
+    "fondo": "#3970aa",
+    "texto": "#f7f4ee",
+    "acento": "#fdfefe",
+    "textoAcento": "#181614",
+    "aspecto": 0.659,
+    "version": "9e35869e"
+  },
   "el-miedo-a-la-libertad": {
     "fondo": "#020202",
     "texto": "#f7f4ee",
@@ -2371,6 +3339,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.64,
     "version": "b905cf62"
+  },
+  "el-millonario-de-al-lado": {
+    "fondo": "#e6dfca",
+    "texto": "#181614",
+    "acento": "#9c9f89",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "4f25507c"
   },
   "el-misterio-de-la-cripta-embrujada": {
     "fondo": "#4f5357",
@@ -2387,6 +3363,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.765,
     "version": "d69f9b98"
+  },
+  "el-mitico-hombre-mes": {
+    "fondo": "#09090a",
+    "texto": "#f7f4ee",
+    "acento": "#275964",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.673,
+    "version": "9d880ce4"
+  },
+  "el-mito-de-la-inteligencia-artificial": {
+    "fondo": "#fafbfc",
+    "texto": "#181614",
+    "acento": "#adc4d4",
+    "textoAcento": "#181614",
+    "aspecto": 0.684,
+    "version": "e09866fb"
   },
   "el-mito-de-sisifo": {
     "fondo": "#010013",
@@ -2476,6 +3468,14 @@
     "aspecto": 0.644,
     "version": "c6a05508"
   },
+  "el-orden-del-tiempo": {
+    "fondo": "#ccb210",
+    "texto": "#181614",
+    "acento": "#22211d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "421d7fc8"
+  },
   "el-origen-de-las-especies": {
     "fondo": "#d2c59c",
     "texto": "#181614",
@@ -2500,6 +3500,22 @@
     "aspecto": 0.632,
     "version": "7f4d561f"
   },
+  "el-peor-viaje-del-mundo": {
+    "fondo": "#ae8556",
+    "texto": "#181614",
+    "acento": "#d1dce3",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "5867db0f"
+  },
+  "el-pequeno-libro-para-invertir-con-sentido-comun": {
+    "fondo": "#7e2522",
+    "texto": "#f7f4ee",
+    "acento": "#cd3026",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.633,
+    "version": "b05e3f18"
+  },
   "el-perfume": {
     "fondo": "#842405",
     "texto": "#f7f4ee",
@@ -2507,6 +3523,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.568,
     "version": "9a63865b"
+  },
+  "el-perro-canelo": {
+    "fondo": "#050506",
+    "texto": "#f7f4ee",
+    "acento": "#403c3d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "71ebb9c0"
   },
   "el-placer-de-la-x": {
     "fondo": "#fefefe",
@@ -2516,6 +3540,22 @@
     "aspecto": 0.632,
     "version": "aa08e7c6"
   },
+  "el-planeta-inhospito": {
+    "fondo": "#ece7e1",
+    "texto": "#181614",
+    "acento": "#a29f9b",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "f82f37a9"
+  },
+  "el-poder-de-la-presencia": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#0a0a0c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.667,
+    "version": "981c038b"
+  },
   "el-poder-de-los-habitos": {
     "fondo": "#fbe523",
     "texto": "#181614",
@@ -2523,6 +3563,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.648,
     "version": "2ed23281"
+  },
+  "el-poder-de-los-introvertidos": {
+    "fondo": "#f5eee6",
+    "texto": "#181614",
+    "acento": "#bab4af",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "9479af14"
+  },
+  "el-poder-de-ser-vulnerable": {
+    "fondo": "#84cbd2",
+    "texto": "#181614",
+    "acento": "#090c0d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "1d332bb7"
   },
   "el-poder-del-ahora": {
     "fondo": "#3a4c42",
@@ -2540,6 +3596,14 @@
     "aspecto": 0.586,
     "version": "17261c8c"
   },
+  "el-poder-del-pensamiento-matematico": {
+    "fondo": "#fdfefe",
+    "texto": "#181614",
+    "acento": "#85d1ed",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "1c03f1f1"
+  },
   "el-politico-y-el-cientifico": {
     "fondo": "#f9ebe2",
     "texto": "#181614",
@@ -2547,6 +3611,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.646,
     "version": "5b652564"
+  },
+  "el-poquer-del-mentiroso": {
+    "fondo": "#212223",
+    "texto": "#f7f4ee",
+    "acento": "#6a6a6a",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "397a3c2b"
   },
   "el-precio-de-la-desigualdad": {
     "fondo": "#010100",
@@ -2572,6 +3644,14 @@
     "aspecto": 0.662,
     "version": "7353ed63"
   },
+  "el-problema-de-los-tres-cuerpos": {
+    "fondo": "#220b0e",
+    "texto": "#f7f4ee",
+    "acento": "#555250",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.731,
+    "version": "696087ae"
+  },
   "el-proceso": {
     "fondo": "#e84a2d",
     "texto": "#181614",
@@ -2588,6 +3668,14 @@
     "aspecto": 0.716,
     "version": "59cbb5b1"
   },
+  "el-programador-pragmatico": {
+    "fondo": "#252121",
+    "texto": "#f7f4ee",
+    "acento": "#878285",
+    "textoAcento": "#181614",
+    "aspecto": 0.778,
+    "version": "8688f197"
+  },
   "el-queso-y-los-gusanos": {
     "fondo": "#e5e6e4",
     "texto": "#181614",
@@ -2595,6 +3683,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.654,
     "version": "f0d2cdf8"
+  },
+  "el-relojero-ciego": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#e8556f",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "21f5c6a8"
   },
   "el-resplandor": {
     "fondo": "#e9e6e3",
@@ -2611,6 +3707,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.64,
     "version": "8b247662"
+  },
+  "el-rio-del-eden": {
+    "fondo": "#d22607",
+    "texto": "#f7f4ee",
+    "acento": "#dd665a",
+    "textoAcento": "#181614",
+    "aspecto": 0.627,
+    "version": "3558c4c4"
   },
   "el-ritmo-perdido": {
     "fondo": "#040404",
@@ -2668,6 +3772,14 @@
     "aspecto": 0.624,
     "version": "0763a076"
   },
+  "el-sentido-del-estilo": {
+    "fondo": "#d0ccc4",
+    "texto": "#181614",
+    "acento": "#95346b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.641,
+    "version": "dc5c9a05"
+  },
   "el-ser-y-la-nada": {
     "fondo": "#335948",
     "texto": "#f7f4ee",
@@ -2699,6 +3811,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.624,
     "version": "25059c4e"
+  },
+  "el-sutil-arte-de-que-casi-todo-te-importe-una-mierda": {
+    "fondo": "#fc5001",
+    "texto": "#181614",
+    "acento": "#853511",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.661,
+    "version": "f2e27d99"
   },
   "el-talento-de-mr-ripley": {
     "fondo": "#e5dfce",
@@ -2732,6 +3852,14 @@
     "aspecto": 0.666,
     "version": "2c92b14a"
   },
+  "el-tiempo-de-los-derechos": {
+    "fondo": "#082e6d",
+    "texto": "#f7f4ee",
+    "acento": "#566b93",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.652,
+    "version": "7632b13d"
+  },
   "el-tiempo-de-los-regalos": {
     "fondo": "#3e3820",
     "texto": "#f7f4ee",
@@ -2740,6 +3868,22 @@
     "aspecto": 0.672,
     "version": "8d072ab6"
   },
+  "el-tio-petros-y-la-conjetura-de-goldbach": {
+    "fondo": "#9b581d",
+    "texto": "#f7f4ee",
+    "acento": "#ca9e52",
+    "textoAcento": "#181614",
+    "aspecto": 0.656,
+    "version": "ef6fd65e"
+  },
+  "el-topo": {
+    "fondo": "#080707",
+    "texto": "#f7f4ee",
+    "acento": "#525152",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.655,
+    "version": "30018d68"
+  },
   "el-tunel": {
     "fondo": "#071211",
     "texto": "#f7f4ee",
@@ -2747,6 +3891,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.661,
     "version": "c6057280"
+  },
+  "el-ultimo-dia-de-un-condenado": {
+    "fondo": "#050404",
+    "texto": "#f7f4ee",
+    "acento": "#403e37",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.648,
+    "version": "3803ddd8"
   },
   "el-ultimo-teorema-de-fermat": {
     "fondo": "#b2263c",
@@ -2788,6 +3940,14 @@
     "aspecto": 0.644,
     "version": "0999e087"
   },
+  "el-viaje-del-beagle": {
+    "fondo": "#c4cdb6",
+    "texto": "#181614",
+    "acento": "#81856f",
+    "textoAcento": "#181614",
+    "aspecto": 0.695,
+    "version": "0b57ebe2"
+  },
   "el-viejo-y-el-mar": {
     "fondo": "#dfdceb",
     "texto": "#181614",
@@ -2795,6 +3955,38 @@
     "textoAcento": "#181614",
     "aspecto": 0.597,
     "version": "983cec96"
+  },
+  "elogio-de-la-locura": {
+    "fondo": "#dae5dc",
+    "texto": "#181614",
+    "acento": "#85849a",
+    "textoAcento": "#181614",
+    "aspecto": 0.622,
+    "version": "4538ba87"
+  },
+  "elogio-de-la-ociosidad": {
+    "fondo": "#fffac6",
+    "texto": "#181614",
+    "acento": "#b5826b",
+    "textoAcento": "#181614",
+    "aspecto": 0.63,
+    "version": "3c475091"
+  },
+  "elogio-de-los-jueces-escrito-por-un-abogado": {
+    "fondo": "#ffffff",
+    "texto": "#181614",
+    "acento": "#cacaca",
+    "textoAcento": "#181614",
+    "aspecto": 0.62,
+    "version": "9ab123fb"
+  },
+  "elon-musk": {
+    "fondo": "#030205",
+    "texto": "#f7f4ee",
+    "acento": "#e0b09b",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "8c59674f"
   },
   "eloquent-javascript": {
     "fondo": "#f2d257",
@@ -2854,6 +4046,14 @@
     "aspecto": 0.638,
     "version": "df46226c"
   },
+  "en-el-cafe-de-los-existencialistas": {
+    "fondo": "#f9f6e7",
+    "texto": "#181614",
+    "acento": "#e47b60",
+    "textoAcento": "#181614",
+    "aspecto": 0.639,
+    "version": "f9bdfab3"
+  },
   "en-el-camino": {
     "fondo": "#37b7e7",
     "texto": "#181614",
@@ -2869,6 +4069,30 @@
     "textoAcento": "#181614",
     "aspecto": 0.62,
     "version": "31494dc0"
+  },
+  "en-la-senda-del-hombre": {
+    "fondo": "#0b0b0b",
+    "texto": "#f7f4ee",
+    "acento": "#6c6c6c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "f7e0dcac"
+  },
+  "en-las-antipodas": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#aea294",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "026d5b46"
+  },
+  "endurance": {
+    "fondo": "#f7f7f5",
+    "texto": "#181614",
+    "acento": "#6b513b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.708,
+    "version": "ae899218"
   },
   "endure": {
     "fondo": "#fafafa",
@@ -2887,6 +4111,14 @@
     "aspecto": 0.598,
     "version": "0149f50c"
   },
+  "enganchado": {
+    "fondo": "#dbd2a9",
+    "texto": "#181614",
+    "acento": "#ac202d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.667,
+    "version": "639adad8"
+  },
   "ensayo-sobre-la-ceguera": {
     "fondo": "#fdfdfd",
     "texto": "#181614",
@@ -2902,6 +4134,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.692,
     "version": "2363a617"
+  },
+  "eramos-unos-ninos": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#9c9c9c",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "da055b7b"
+  },
+  "es-dios-un-matematico": {
+    "fondo": "#202024",
+    "texto": "#f7f4ee",
+    "acento": "#b3b3b6",
+    "textoAcento": "#181614",
+    "aspecto": 0.63,
+    "version": "3f2d22d9"
   },
   "escucha-esto": {
     "fondo": "#fdfcfd",
@@ -2919,6 +4167,22 @@
     "aspecto": 0.626,
     "version": "624c0646"
   },
+  "esencialismo": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#ca1f3b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.652,
+    "version": "c70c35a2"
+  },
+  "eso-no-estaba-en-mi-libro-de-historia-de-la-quimica": {
+    "fondo": "#e5e5e1",
+    "texto": "#181614",
+    "acento": "#6b6654",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.633,
+    "version": "f9f7caf1"
+  },
   "espana-invertebrada": {
     "fondo": "#ceb07d",
     "texto": "#181614",
@@ -2935,6 +4199,30 @@
     "aspecto": 0.7,
     "version": "34e96d0c"
   },
+  "estadistica": {
+    "fondo": "#5ac542",
+    "texto": "#181614",
+    "acento": "#f9f61f",
+    "textoAcento": "#181614",
+    "aspecto": 0.732,
+    "version": "d1054ef4"
+  },
+  "esto-te-va-a-doler": {
+    "fondo": "#3a9e9d",
+    "texto": "#181614",
+    "acento": "#0b5551",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.662,
+    "version": "f348a9d5"
+  },
+  "estrategia-competitiva": {
+    "fondo": "#010201",
+    "texto": "#f7f4ee",
+    "acento": "#404d11",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "74878d66"
+  },
   "estudio-en-escarlata": {
     "fondo": "#852007",
     "texto": "#f7f4ee",
@@ -2950,6 +4238,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.667,
     "version": "5aaef750"
+  },
+  "etica-de-la-inteligencia-artificial": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#b397a1",
+    "textoAcento": "#181614",
+    "aspecto": 0.644,
+    "version": "7fc0fb41"
   },
   "etica-demostrada-segun-el-orden-geometrico": {
     "fondo": "#0f0a0d",
@@ -2975,6 +4271,14 @@
     "aspecto": 0.658,
     "version": "c5f0b228",
     "ingles": true
+  },
+  "eva": {
+    "fondo": "#fcfcfc",
+    "texto": "#181614",
+    "acento": "#be011e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.594,
+    "version": "c0e57ad7"
   },
   "everybody-lies": {
     "fondo": "#fdfcfc",
@@ -3037,6 +4341,14 @@
     "aspecto": 0.65,
     "version": "b5da3f81"
   },
+  "factfulness": {
+    "fondo": "#cb3914",
+    "texto": "#f7f4ee",
+    "acento": "#e89d85",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "72e5d943"
+  },
   "fahrenheit-451": {
     "fondo": "#080505",
     "texto": "#f7f4ee",
@@ -3052,6 +4364,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.654,
     "version": "30b8f176"
+  },
+  "fedon": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#e66a50",
+    "textoAcento": "#181614",
+    "aspecto": 0.656,
+    "version": "45471725"
   },
   "fenomenologia-del-espiritu": {
     "fondo": "#e7e6e2",
@@ -3084,6 +4404,23 @@
     "textoAcento": "#181614",
     "aspecto": 0.654,
     "version": "ca0f1f04"
+  },
+  "fifty-challenging-problems-in-probability": {
+    "fondo": "#03399c",
+    "texto": "#f7f4ee",
+    "acento": "#069de6",
+    "textoAcento": "#181614",
+    "aspecto": 0.644,
+    "version": "e23e591c",
+    "ingles": true
+  },
+  "filosofia-para-la-vida-y-otras-situaciones-peligrosas": {
+    "fondo": "#fafafa",
+    "texto": "#181614",
+    "acento": "#c6cc28",
+    "textoAcento": "#181614",
+    "aspecto": 0.625,
+    "version": "7d931ffb"
   },
   "financial-intelligence": {
     "fondo": "#242021",
@@ -3119,6 +4456,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.724,
     "version": "45ceacfa"
+  },
+  "fisica-para-futuros-presidentes": {
+    "fondo": "#f5f5ed",
+    "texto": "#181614",
+    "acento": "#e38439",
+    "textoAcento": "#181614",
+    "aspecto": 0.661,
+    "version": "8db47bde"
   },
   "fixed-income-securities": {
     "fondo": "#fafcfb",
@@ -3172,6 +4517,14 @@
     "aspecto": 0.642,
     "version": "68357a41"
   },
+  "forastero-en-tierra-extrana": {
+    "fondo": "#2a2a2a",
+    "texto": "#f7f4ee",
+    "acento": "#838482",
+    "textoAcento": "#181614",
+    "aspecto": 0.614,
+    "version": "da3702a5"
+  },
   "fortunata-y-jacinta": {
     "fondo": "#291d1c",
     "texto": "#f7f4ee",
@@ -3179,6 +4532,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.68,
     "version": "c6f5aecb"
+  },
+  "fouche": {
+    "fondo": "#4b4f4c",
+    "texto": "#f7f4ee",
+    "acento": "#9b7f51",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "4d0fc423"
   },
   "frankenstein": {
     "fondo": "#112511",
@@ -3195,6 +4556,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.636,
     "version": "3d9c24b4"
+  },
+  "from-hell": {
+    "fondo": "#080908",
+    "texto": "#f7f4ee",
+    "acento": "#6b6967",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.648,
+    "version": "d1bb4603"
+  },
+  "fuera-de-serie": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#80839e",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "d3da500d"
   },
   "fun-home": {
     "fondo": "#f6b869",
@@ -3219,6 +4596,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.595,
     "version": "c4ed8d7b"
+  },
+  "generacion-de-modelos-de-negocio": {
+    "fondo": "#fafafa",
+    "texto": "#181614",
+    "acento": "#b2b2b4",
+    "textoAcento": "#181614",
+    "aspecto": 0.704,
+    "version": "1236c728"
+  },
+  "gengis-kan-y-el-inicio-del-mundo-moderno": {
+    "fondo": "#f3e7cd",
+    "texto": "#181614",
+    "acento": "#ac4d43",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.653,
+    "version": "c632605b"
   },
   "genius-makers": {
     "fondo": "#133159",
@@ -3272,6 +4665,14 @@
     "aspecto": 0.664,
     "version": "3e68e8c4"
   },
+  "godel-para-todos": {
+    "fondo": "#1e2029",
+    "texto": "#f7f4ee",
+    "acento": "#69523e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.652,
+    "version": "d3d2b1bf"
+  },
   "good-strategy-bad-strategy": {
     "fondo": "#030303",
     "texto": "#f7f4ee",
@@ -3280,6 +4681,22 @@
     "aspecto": 0.658,
     "version": "a48f8052",
     "ingles": true
+  },
+  "gorilas-en-la-niebla": {
+    "fondo": "#06120f",
+    "texto": "#f7f4ee",
+    "acento": "#51513d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.702,
+    "version": "b900d9ce"
+  },
+  "goya": {
+    "fondo": "#f6fee2",
+    "texto": "#181614",
+    "acento": "#3d3727",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.682,
+    "version": "5d659641"
   },
   "gramatica-de-la-fantasia": {
     "fondo": "#e9e4e1",
@@ -3321,6 +4738,23 @@
     "aspecto": 0.658,
     "version": "9c359e0d"
   },
+  "guerra-y-paz": {
+    "fondo": "#b2cecf",
+    "texto": "#181614",
+    "acento": "#1d2727",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "796ba92d"
+  },
+  "guesstimation": {
+    "fondo": "#fcfcfc",
+    "texto": "#181614",
+    "acento": "#af9e80",
+    "textoAcento": "#181614",
+    "aspecto": 0.6,
+    "version": "10b8ed58",
+    "ingles": true
+  },
   "guia-del-autoestopista-galactico": {
     "fondo": "#252422",
     "texto": "#f7f4ee",
@@ -3328,6 +4762,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.658,
     "version": "17260bb6"
+  },
+  "h-de-halcon": {
+    "fondo": "#25251d",
+    "texto": "#f7f4ee",
+    "acento": "#e0cfb1",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "3913757c"
   },
   "habitos-atomicos": {
     "fondo": "#f6f5ea",
@@ -3337,6 +4779,22 @@
     "aspecto": 0.667,
     "version": "05b502d3"
   },
+  "habitos-minimos": {
+    "fondo": "#eb5a55",
+    "texto": "#181614",
+    "acento": "#103757",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.667,
+    "version": "37e04c43"
+  },
+  "hablar-como-en-ted": {
+    "fondo": "#fbfbfb",
+    "texto": "#181614",
+    "acento": "#c7243e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.659,
+    "version": "67632b20"
+  },
   "hacia-rutas-salvajes": {
     "fondo": "#e4e8fa",
     "texto": "#181614",
@@ -3344,6 +4802,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.638,
     "version": "c0ed0a3e"
+  },
+  "hacia-una-arquitectura": {
+    "fondo": "#f7f7f7",
+    "texto": "#181614",
+    "acento": "#74b7c3",
+    "textoAcento": "#181614",
+    "aspecto": 0.68,
+    "version": "db49db9d"
+  },
+  "hackers": {
+    "fondo": "#252525",
+    "texto": "#f7f4ee",
+    "acento": "#b3b3b3",
+    "textoAcento": "#181614",
+    "aspecto": 0.646,
+    "version": "00c23443"
   },
   "hackers-painters": {
     "fondo": "#fdfdfb",
@@ -3362,6 +4836,14 @@
     "aspecto": 0.666,
     "version": "450486ad",
     "ingles": true
+  },
+  "hambre": {
+    "fondo": "#202223",
+    "texto": "#f7f4ee",
+    "acento": "#41556a",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.645,
+    "version": "43e9367d"
   },
   "hamlet": {
     "fondo": "#0c0b11",
@@ -3421,6 +4903,14 @@
     "aspecto": 0.734,
     "version": "ad384ef7"
   },
+  "historia-de-la-fealdad": {
+    "fondo": "#090f0d",
+    "texto": "#f7f4ee",
+    "acento": "#6a6a52",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.717,
+    "version": "82f6c287"
+  },
   "historia-de-la-filosofia-occidental": {
     "fondo": "#276ab1",
     "texto": "#f7f4ee",
@@ -3428,6 +4918,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.656,
     "version": "cd25be74"
+  },
+  "historia-de-la-guerra-del-peloponeso": {
+    "fondo": "#4c5246",
+    "texto": "#f7f4ee",
+    "acento": "#858583",
+    "textoAcento": "#181614",
+    "aspecto": 0.681,
+    "version": "02aa44b9"
+  },
+  "historia-de-las-matematicas": {
+    "fondo": "#036397",
+    "texto": "#f7f4ee",
+    "acento": "#5686b0",
+    "textoAcento": "#181614",
+    "aspecto": 0.742,
+    "version": "494573ba"
   },
   "historia-del-cine": {
     "fondo": "#fefefe",
@@ -3468,6 +4974,30 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.646,
     "version": "8362d481"
+  },
+  "historias-de-tu-vida": {
+    "fondo": "#cbcbc9",
+    "texto": "#181614",
+    "acento": "#273738",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.656,
+    "version": "1b108cbf"
+  },
+  "hitler": {
+    "fondo": "#de030b",
+    "texto": "#f7f4ee",
+    "acento": "#f2989d",
+    "textoAcento": "#181614",
+    "aspecto": 0.678,
+    "version": "b668432a"
+  },
+  "hola-mundo": {
+    "fondo": "#252022",
+    "texto": "#f7f4ee",
+    "acento": "#b4b3b5",
+    "textoAcento": "#181614",
+    "aspecto": 0.633,
+    "version": "ab02ab49"
   },
   "homenaje-a-cataluna": {
     "fondo": "#554e59",
@@ -3591,6 +5121,14 @@
     "version": "8b8ad242",
     "ingles": true
   },
+  "ideas-que-pegan": {
+    "fondo": "#ea511e",
+    "texto": "#181614",
+    "acento": "#848381",
+    "textoAcento": "#181614",
+    "aspecto": 0.644,
+    "version": "5460f241"
+  },
   "if-anyone-builds-it-everyone-dies": {
     "fondo": "#fdfdfd",
     "texto": "#181614",
@@ -3633,6 +5171,14 @@
     "aspecto": 0.658,
     "version": "bdc8cbdc"
   },
+  "imperios-del-mundo-atlantico": {
+    "fondo": "#6d5139",
+    "texto": "#f7f4ee",
+    "acento": "#d1c7b8",
+    "textoAcento": "#181614",
+    "aspecto": 0.63,
+    "version": "00890cfd"
+  },
   "in-the-blink-of-an-eye": {
     "fondo": "#080202",
     "texto": "#f7f4ee",
@@ -3658,6 +5204,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.658,
     "version": "7ee7346e"
+  },
+  "independizate-de-papa-estado": {
+    "fondo": "#39393a",
+    "texto": "#f7f4ee",
+    "acento": "#cc9c3c",
+    "textoAcento": "#181614",
+    "aspecto": 0.667,
+    "version": "fd38eb92"
   },
   "indistractable": {
     "fondo": "#fced23",
@@ -3685,6 +5239,54 @@
     "aspecto": 0.65,
     "version": "2e7856a8"
   },
+  "ingenieria-del-software-un-enfoque-practico": {
+    "fondo": "#dc9a4f",
+    "texto": "#181614",
+    "acento": "#a15b28",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.777,
+    "version": "d1585ea8"
+  },
+  "inmune": {
+    "fondo": "#edcd2c",
+    "texto": "#181614",
+    "acento": "#080b3b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.659,
+    "version": "2ed685c7"
+  },
+  "inteligencia-artificial": {
+    "fondo": "#fdd236",
+    "texto": "#181614",
+    "acento": "#9a9474",
+    "textoAcento": "#181614",
+    "aspecto": 0.641,
+    "version": "70a879ab"
+  },
+  "inteligencia-artificial-101-cosas-que-debes-saber-hoy-sobre-nuestro-futuro": {
+    "fondo": "#02aae6",
+    "texto": "#181614",
+    "acento": "#659fd3",
+    "textoAcento": "#181614",
+    "aspecto": 0.678,
+    "version": "af680ec1"
+  },
+  "inteligencia-artificial-guia-para-seres-pensantes": {
+    "fondo": "#f6f6f6",
+    "texto": "#181614",
+    "acento": "#b6d4b2",
+    "textoAcento": "#181614",
+    "aspecto": 0.641,
+    "version": "e4abe0f5"
+  },
+  "inteligencia-artificial-un-enfoque-moderno": {
+    "fondo": "#cecdcd",
+    "texto": "#181614",
+    "acento": "#a31a37",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.78,
+    "version": "a7132dee"
+  },
   "inteligencia-emocional": {
     "fondo": "#fdf809",
     "texto": "#181614",
@@ -3692,6 +5294,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.562,
     "version": "a1ed37b0"
+  },
+  "inteligencia-intuitiva": {
+    "fondo": "#fbfcfc",
+    "texto": "#181614",
+    "acento": "#b0b0b0",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "5bebecdb"
+  },
+  "interaccion-del-color": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#448aa4",
+    "textoAcento": "#181614",
+    "aspecto": 0.655,
+    "version": "3b99a2b6"
   },
   "international-finance": {
     "fondo": "#0c122b",
@@ -3701,6 +5319,22 @@
     "aspecto": 0.662,
     "version": "0b64b456",
     "ingles": true
+  },
+  "introduccion-a-la-filosofia-matematica": {
+    "fondo": "#979d9b",
+    "texto": "#181614",
+    "acento": "#090909",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.656,
+    "version": "d0351733"
+  },
+  "introduccion-al-derecho": {
+    "fondo": "#b43658",
+    "texto": "#f7f4ee",
+    "acento": "#f9f7ec",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "f321864c"
   },
   "introduction-to-algorithms": {
     "fondo": "#cdd3c5",
@@ -3737,6 +5371,14 @@
     "aspecto": 0.622,
     "version": "ff5eb7c5"
   },
+  "investigaciones-filosoficas": {
+    "fondo": "#fff5dc",
+    "texto": "#181614",
+    "acento": "#7c023e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.63,
+    "version": "27b1a535"
+  },
   "investment-banking": {
     "fondo": "#3d0f3c",
     "texto": "#f7f4ee",
@@ -3755,6 +5397,14 @@
     "version": "44dc78d7",
     "ingles": true
   },
+  "invirtiendo-a-largo-plazo": {
+    "fondo": "#fcfcfb",
+    "texto": "#181614",
+    "acento": "#9e9e9d",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "98306dd9"
+  },
   "invisible-women": {
     "fondo": "#d30807",
     "texto": "#f7f4ee",
@@ -3764,6 +5414,14 @@
     "version": "6fd40b82",
     "ingles": true
   },
+  "invitacion-a-la-filosofia": {
+    "fondo": "#ffffff",
+    "texto": "#181614",
+    "acento": "#7b261c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.642,
+    "version": "01d4f0ad"
+  },
   "irrational-exuberance": {
     "fondo": "#0f1013",
     "texto": "#f7f4ee",
@@ -3772,6 +5430,14 @@
     "aspecto": 0.668,
     "version": "4633db6b",
     "ingles": true
+  },
+  "isabel-la-catolica": {
+    "fondo": "#e9ceb3",
+    "texto": "#181614",
+    "acento": "#975553",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.662,
+    "version": "6c65a0e3"
   },
   "it": {
     "fondo": "#ada397",
@@ -3814,6 +5480,14 @@
     "aspecto": 0.638,
     "version": "35aadb1a"
   },
+  "jugarse-la-piel": {
+    "fondo": "#6992ca",
+    "texto": "#181614",
+    "acento": "#66696c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.662,
+    "version": "dfc3ab9e"
+  },
   "just-for-fun": {
     "fondo": "#838583",
     "texto": "#181614",
@@ -3848,6 +5522,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.65,
     "version": "07023f8c"
+  },
+  "kafka-en-la-orilla": {
+    "fondo": "#12161d",
+    "texto": "#f7f4ee",
+    "acento": "#526b3e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.653,
+    "version": "f830854d"
+  },
+  "kallocaina": {
+    "fondo": "#f9f4df",
+    "texto": "#181614",
+    "acento": "#b4a082",
+    "textoAcento": "#181614",
+    "aspecto": 0.755,
+    "version": "e5fe9507"
   },
   "kindred": {
     "fondo": "#08100d",
@@ -3898,6 +5588,14 @@
     "aspecto": 0.616,
     "version": "44520e83"
   },
+  "la-agonia-y-el-extasis": {
+    "fondo": "#0a0b0b",
+    "texto": "#f7f4ee",
+    "acento": "#c99a58",
+    "textoAcento": "#181614",
+    "aspecto": 0.656,
+    "version": "29516d76"
+  },
   "la-amiga-estupenda": {
     "fondo": "#b6b6b1",
     "texto": "#181614",
@@ -3905,6 +5603,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.63,
     "version": "42770880"
+  },
+  "la-arquitectura-de-la-felicidad": {
+    "fondo": "#d2b4d1",
+    "texto": "#181614",
+    "acento": "#6a5b87",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.652,
+    "version": "e36f0d87"
   },
   "la-balada-de-la-carcel-de-reading": {
     "fondo": "#1f2a36",
@@ -3930,6 +5636,14 @@
     "aspecto": 0.632,
     "version": "75aad94b"
   },
+  "la-broma-infinita": {
+    "fondo": "#693d29",
+    "texto": "#f7f4ee",
+    "acento": "#ca8357",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "ad5a97e0"
+  },
   "la-buena-suerte": {
     "fondo": "#fef9c5",
     "texto": "#181614",
@@ -3937,6 +5651,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.628,
     "version": "1f693430"
+  },
+  "la-caida-del-imperio-romano": {
+    "fondo": "#828089",
+    "texto": "#181614",
+    "acento": "#3c3d3e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.678,
+    "version": "a3ea72d7"
   },
   "la-camara-lucida": {
     "fondo": "#fcfcfc",
@@ -3970,6 +5692,14 @@
     "aspecto": 0.655,
     "version": "444fd96d"
   },
+  "la-casa": {
+    "fondo": "#b48467",
+    "texto": "#181614",
+    "acento": "#e2cb8b",
+    "textoAcento": "#181614",
+    "aspecto": 0.682,
+    "version": "4c376388"
+  },
   "la-casa-de-bernarda-alba": {
     "fondo": "#222124",
     "texto": "#f7f4ee",
@@ -3985,6 +5715,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.642,
     "version": "7cee48f6"
+  },
+  "la-catedral-de-turing": {
+    "fondo": "#e4cd9e",
+    "texto": "#181614",
+    "acento": "#99896d",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "2d362841"
+  },
+  "la-catedral-y-el-bazar": {
+    "fondo": "#c7cac7",
+    "texto": "#181614",
+    "acento": "#696a69",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.65,
+    "version": "3e54368c"
   },
   "la-celestina": {
     "fondo": "#e6ded1",
@@ -4082,6 +5828,14 @@
     "aspecto": 0.65,
     "version": "7b45bccf"
   },
+  "la-democracia-en-america": {
+    "fondo": "#0d6689",
+    "texto": "#f7f4ee",
+    "acento": "#ede7c2",
+    "textoAcento": "#181614",
+    "aspecto": 0.694,
+    "version": "cb771a27"
+  },
   "la-deshumanizacion-del-arte": {
     "fondo": "#a17d22",
     "texto": "#181614",
@@ -4089,6 +5843,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.624,
     "version": "7db06365"
+  },
+  "la-devocion-del-sospechoso-x": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#e3b4b7",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "ca27284c"
+  },
+  "la-digestion-es-la-cuestion": {
+    "fondo": "#dfde34",
+    "texto": "#181614",
+    "acento": "#9f9e35",
+    "textoAcento": "#181614",
+    "aspecto": 0.634,
+    "version": "d4945f80"
   },
   "la-divina-comedia": {
     "fondo": "#fcfcfc",
@@ -4121,6 +5891,46 @@
     "textoAcento": "#181614",
     "aspecto": 0.584,
     "version": "1431d7c1"
+  },
+  "la-enfermedad-y-sus-metaforas": {
+    "fondo": "#84a09b",
+    "texto": "#181614",
+    "acento": "#416f63",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "e3021359"
+  },
+  "la-era-de-la-inteligencia-artificial-y-nuestro-futuro-humano": {
+    "fondo": "#1b1815",
+    "texto": "#f7f4ee",
+    "acento": "#706c6b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.659,
+    "version": "034656b6"
+  },
+  "la-era-de-la-revolucion": {
+    "fondo": "#fd323b",
+    "texto": "#181614",
+    "acento": "#6d5227",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.675,
+    "version": "755a6013"
+  },
+  "la-era-del-capitalismo-de-la-vigilancia": {
+    "fondo": "#fcf9ea",
+    "texto": "#181614",
+    "acento": "#b9b8af",
+    "textoAcento": "#181614",
+    "aspecto": 0.673,
+    "version": "d5fed16d"
+  },
+  "la-espana-imperial": {
+    "fondo": "#070a25",
+    "texto": "#f7f4ee",
+    "acento": "#05277c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.686,
+    "version": "31fe940a"
   },
   "la-estrategia-del-oceano-azul": {
     "fondo": "#535a7d",
@@ -4162,6 +5972,14 @@
     "aspecto": 0.624,
     "version": "6fb44a44"
   },
+  "la-forma-del-cine": {
+    "fondo": "#070605",
+    "texto": "#f7f4ee",
+    "acento": "#70511e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.634,
+    "version": "74f0c3b2"
+  },
   "la-gaya-ciencia": {
     "fondo": "#caceb5",
     "texto": "#181614",
@@ -4178,6 +5996,30 @@
     "aspecto": 0.566,
     "version": "ffe7a97f"
   },
+  "la-generacion-ansiosa": {
+    "fondo": "#6c4f22",
+    "texto": "#f7f4ee",
+    "acento": "#c79b39",
+    "textoAcento": "#181614",
+    "aspecto": 0.68,
+    "version": "05dd10f2"
+  },
+  "la-gran-apuesta": {
+    "fondo": "#262723",
+    "texto": "#f7f4ee",
+    "acento": "#6c6d6a",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "eba9da57"
+  },
+  "la-gran-hambruna-en-la-china-de-mao": {
+    "fondo": "#d4261b",
+    "texto": "#f7f4ee",
+    "acento": "#f7b039",
+    "textoAcento": "#181614",
+    "aspecto": 0.631,
+    "version": "b4660797"
+  },
   "la-gran-transformacion": {
     "fondo": "#fefefe",
     "texto": "#181614",
@@ -4193,6 +6035,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.688,
     "version": "3661e283"
+  },
+  "la-guerra-de-las-galias": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#e6694c",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "94a6a016"
+  },
+  "la-guerra-de-los-chips": {
+    "fondo": "#706e6f",
+    "texto": "#f7f4ee",
+    "acento": "#b39e41",
+    "textoAcento": "#181614",
+    "aspecto": 0.641,
+    "version": "b6c89219"
   },
   "la-guerra-de-los-mundos": {
     "fondo": "#434b52",
@@ -4217,6 +6075,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.606,
     "version": "a6efeb69"
+  },
+  "la-guerra-no-tiene-rostro-de-mujer": {
+    "fondo": "#f7f7f7",
+    "texto": "#181614",
+    "acento": "#999c9f",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "c15d4206"
+  },
+  "la-hipotesis-de-la-felicidad": {
+    "fondo": "#f3f3e9",
+    "texto": "#181614",
+    "acento": "#b5b4ae",
+    "textoAcento": "#181614",
+    "aspecto": 0.661,
+    "version": "978f6318"
   },
   "la-historia-del-arte": {
     "fondo": "#0b100f",
@@ -4249,6 +6123,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.7,
     "version": "06aa5015"
+  },
+  "la-invencion-de-la-naturaleza": {
+    "fondo": "#030303",
+    "texto": "#f7f4ee",
+    "acento": "#525427",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.634,
+    "version": "cec7c97b"
   },
   "la-invencion-de-morel": {
     "fondo": "#112850",
@@ -4322,6 +6204,14 @@
     "aspecto": 0.654,
     "version": "1d852d15"
   },
+  "la-maquina-de-las-emociones": {
+    "fondo": "#c8d524",
+    "texto": "#181614",
+    "acento": "#060603",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.675,
+    "version": "15001258"
+  },
   "la-maquina-del-tiempo": {
     "fondo": "#090808",
     "texto": "#f7f4ee",
@@ -4370,6 +6260,14 @@
     "aspecto": 0.664,
     "version": "56022e62"
   },
+  "la-muerte-de-ivan-ilich": {
+    "fondo": "#3d454c",
+    "texto": "#f7f4ee",
+    "acento": "#a19889",
+    "textoAcento": "#181614",
+    "aspecto": 0.656,
+    "version": "55c9dff9"
+  },
   "la-musica-de-los-numeros-primos": {
     "fondo": "#151a1d",
     "texto": "#f7f4ee",
@@ -4378,6 +6276,14 @@
     "aspecto": 0.636,
     "version": "831cecb6"
   },
+  "la-musica-en-el-castillo-del-cielo": {
+    "fondo": "#221f23",
+    "texto": "#f7f4ee",
+    "acento": "#da1718",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.622,
+    "version": "a722feab"
+  },
   "la-naranja-mecanica": {
     "fondo": "#e54d07",
     "texto": "#181614",
@@ -4385,6 +6291,54 @@
     "textoAcento": "#181614",
     "aspecto": 0.62,
     "version": "8e139729"
+  },
+  "la-nausea": {
+    "fondo": "#95bacf",
+    "texto": "#181614",
+    "acento": "#faf8f8",
+    "textoAcento": "#181614",
+    "aspecto": 0.648,
+    "version": "ea481390"
+  },
+  "la-noche": {
+    "fondo": "#0c0b53",
+    "texto": "#f7f4ee",
+    "acento": "#54537e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.65,
+    "version": "baa9063b"
+  },
+  "la-novia-gitana": {
+    "fondo": "#fefdfd",
+    "texto": "#181614",
+    "acento": "#82381c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.648,
+    "version": "3d709527"
+  },
+  "la-obra-de-arte-en-la-epoca-de-su-reproductibilidad-tecnica": {
+    "fondo": "#fdfdcb",
+    "texto": "#181614",
+    "acento": "#9bd0ad",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "36b309e8"
+  },
+  "la-ola-que-viene": {
+    "fondo": "#d0e7e5",
+    "texto": "#181614",
+    "acento": "#21f8f9",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "b6be4e2d"
+  },
+  "la-paciente-silenciosa": {
+    "fondo": "#eaddcd",
+    "texto": "#181614",
+    "acento": "#cf9b88",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "2c6bdf70"
   },
   "la-peste": {
     "fondo": "#aaa598",
@@ -4402,6 +6356,14 @@
     "aspecto": 0.666,
     "version": "e91ba362"
   },
+  "la-politica-en-tiempos-de-indignacion": {
+    "fondo": "#242222",
+    "texto": "#f7f4ee",
+    "acento": "#f4ae1b",
+    "textoAcento": "#181614",
+    "aspecto": 0.675,
+    "version": "01dfaad4"
+  },
   "la-princesa-prometida": {
     "fondo": "#373628",
     "texto": "#f7f4ee",
@@ -4409,6 +6371,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.638,
     "version": "92c30d3b"
+  },
+  "la-proporcion-aurea": {
+    "fondo": "#ece8e0",
+    "texto": "#181614",
+    "acento": "#9e8153",
+    "textoAcento": "#181614",
+    "aspecto": 0.633,
+    "version": "b876e457"
+  },
+  "la-psicologia-de-los-objetos-cotidianos": {
+    "fondo": "#0a0a0c",
+    "texto": "#f7f4ee",
+    "acento": "#9b1c1f",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.655,
+    "version": "d32cdecf"
   },
   "la-psicologia-del-dinero": {
     "fondo": "#fefefe",
@@ -4418,6 +6396,22 @@
     "aspecto": 0.658,
     "version": "8cad06c6"
   },
+  "la-rama-dorada": {
+    "fondo": "#98296b",
+    "texto": "#f7f4ee",
+    "acento": "#e8e4e3",
+    "textoAcento": "#181614",
+    "aspecto": 0.717,
+    "version": "6440e6d6"
+  },
+  "la-realidad-no-es-lo-que-parece": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#72848b",
+    "textoAcento": "#181614",
+    "aspecto": 0.655,
+    "version": "81fcfe36"
+  },
   "la-rebelion-de-las-masas": {
     "fondo": "#fde773",
     "texto": "#181614",
@@ -4425,6 +6419,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.565,
     "version": "0e07964e"
+  },
+  "la-red-oculta-de-la-vida": {
+    "fondo": "#020202",
+    "texto": "#f7f4ee",
+    "acento": "#6c6b6b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.655,
+    "version": "66b4f12f"
+  },
+  "la-regenta": {
+    "fondo": "#d27397",
+    "texto": "#181614",
+    "acento": "#6b3b26",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.677,
+    "version": "d617fafb"
   },
   "la-republica": {
     "fondo": "#b09b62",
@@ -4458,6 +6468,14 @@
     "aspecto": 0.644,
     "version": "1e93d11b"
   },
+  "la-segunda-guerra-mundial": {
+    "fondo": "#f9fae8",
+    "texto": "#181614",
+    "acento": "#696e6a",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.641,
+    "version": "57d5e9f8"
+  },
   "la-semana-laboral-de-4-horas": {
     "fondo": "#fbc25a",
     "texto": "#181614",
@@ -4482,6 +6500,22 @@
     "aspecto": 0.7,
     "version": "28fd386a"
   },
+  "la-sexta-extincion": {
+    "fondo": "#fd173f",
+    "texto": "#181614",
+    "acento": "#f66c85",
+    "textoAcento": "#181614",
+    "aspecto": 0.688,
+    "version": "7bb40f62"
+  },
+  "la-singularidad-esta-cerca": {
+    "fondo": "#c7c8d1",
+    "texto": "#181614",
+    "acento": "#828389",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "b8527ae4"
+  },
   "la-sociedad-abierta-y-sus-enemigos": {
     "fondo": "#fcfcfc",
     "texto": "#181614",
@@ -4489,6 +6523,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.69,
     "version": "ec187d9a"
+  },
+  "la-sociedad-de-la-mente": {
+    "fondo": "#cec49b",
+    "texto": "#181614",
+    "acento": "#868376",
+    "textoAcento": "#181614",
+    "aspecto": 0.782,
+    "version": "8a1a5df5"
+  },
+  "la-sociedad-del-cansancio": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#010101",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.625,
+    "version": "24119eb3"
   },
   "la-sombra-del-viento": {
     "fondo": "#cdd0ca",
@@ -4538,6 +6588,14 @@
     "aspecto": 0.622,
     "version": "cd939105"
   },
+  "la-tirania-del-merito": {
+    "fondo": "#f7f7f7",
+    "texto": "#181614",
+    "acento": "#665755",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "5dab9e55"
+  },
   "la-transfiguracion-del-lugar-comun": {
     "fondo": "#fafef8",
     "texto": "#181614",
@@ -4553,6 +6611,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.61,
     "version": "ffbfc62c"
+  },
+  "la-vaca-purpura": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#544371",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "5be6cecd"
   },
   "la-vegetariana": {
     "fondo": "#da5762",
@@ -4586,6 +6652,14 @@
     "aspecto": 0.634,
     "version": "b5a72dee"
   },
+  "la-vida-de-samuel-johnson": {
+    "fondo": "#010f1e",
+    "texto": "#f7f4ee",
+    "acento": "#cda180",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "9d5d771f"
+  },
   "la-vida-es-sueno": {
     "fondo": "#9a0336",
     "texto": "#f7f4ee",
@@ -4593,6 +6667,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.646,
     "version": "13eed71d"
+  },
+  "la-vida-inmortal-de-henrietta-lacks": {
+    "fondo": "#e0dedf",
+    "texto": "#181614",
+    "acento": "#e54d35",
+    "textoAcento": "#181614",
+    "aspecto": 0.659,
+    "version": "e3025e0f"
   },
   "la-vida-secreta-de-los-arboles": {
     "fondo": "#3b3827",
@@ -4609,6 +6691,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.682,
     "version": "c4f88154"
+  },
+  "la-vuelta-al-mundo-de-un-novelista": {
+    "fondo": "#86342a",
+    "texto": "#f7f4ee",
+    "acento": "#ccb59c",
+    "textoAcento": "#181614",
+    "aspecto": 0.717,
+    "version": "9a84e5fa"
   },
   "la-vuelta-al-mundo-en-ochenta-dias": {
     "fondo": "#cfcdc8",
@@ -4651,6 +6741,14 @@
     "aspecto": 0.682,
     "version": "2bc78821"
   },
+  "las-almas-muertas": {
+    "fondo": "#95b6c7",
+    "texto": "#181614",
+    "acento": "#c62323",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.661,
+    "version": "51d5e4e6"
+  },
   "las-armas-y-las-letras": {
     "fondo": "#100f0d",
     "texto": "#f7f4ee",
@@ -4675,6 +6773,14 @@
     "aspecto": 0.616,
     "version": "9e8b39ad"
   },
+  "las-aventuras-de-un-guionista-en-hollywood": {
+    "fondo": "#f8a121",
+    "texto": "#181614",
+    "acento": "#6a8684",
+    "textoAcento": "#181614",
+    "aspecto": 0.683,
+    "version": "208af87d"
+  },
   "las-consecuencias-economicas-de-la-paz": {
     "fondo": "#6c52b7",
     "texto": "#f7f4ee",
@@ -4682,6 +6788,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.622,
     "version": "6ff8b966"
+  },
+  "las-consolaciones-de-la-filosofia": {
+    "fondo": "#e0edf7",
+    "texto": "#181614",
+    "acento": "#f3af37",
+    "textoAcento": "#181614",
+    "aspecto": 0.622,
+    "version": "6ae4c6f9"
   },
   "las-correcciones": {
     "fondo": "#851f1c",
@@ -4691,6 +6805,14 @@
     "aspecto": 0.664,
     "version": "6e9a7a9e"
   },
+  "las-estrellas-mi-destino": {
+    "fondo": "#232023",
+    "texto": "#f7f4ee",
+    "acento": "#a04f3a",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.664,
+    "version": "4d20618a"
+  },
   "las-leyes-de-la-naturaleza-humana": {
     "fondo": "#284a66",
     "texto": "#f7f4ee",
@@ -4699,6 +6821,14 @@
     "aspecto": 0.738,
     "version": "b23b32fb"
   },
+  "las-matematicas-del-amor": {
+    "fondo": "#9c0455",
+    "texto": "#f7f4ee",
+    "acento": "#e74935",
+    "textoAcento": "#181614",
+    "aspecto": 0.72,
+    "version": "2dc37a22"
+  },
   "las-mil-y-una-noches": {
     "fondo": "#e5dbc1",
     "texto": "#181614",
@@ -4706,6 +6836,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.572,
     "version": "950a1e30"
+  },
+  "las-miserias-del-proceso-penal": {
+    "fondo": "#0b0b0b",
+    "texto": "#f7f4ee",
+    "acento": "#f7ebdf",
+    "textoAcento": "#181614",
+    "aspecto": 0.697,
+    "version": "e9a4c61f"
   },
   "las-penas-del-joven-werther": {
     "fondo": "#393a54",
@@ -4739,6 +6877,14 @@
     "aspecto": 0.652,
     "version": "cf8d68cc"
   },
+  "las-rutas-de-la-seda": {
+    "fondo": "#33274a",
+    "texto": "#f7f4ee",
+    "acento": "#84828b",
+    "textoAcento": "#181614",
+    "aspecto": 0.678,
+    "version": "41573e67"
+  },
   "las-trampas-del-deseo": {
     "fondo": "#fefefe",
     "texto": "#181614",
@@ -4762,6 +6908,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.608,
     "version": "85a6a87f"
+  },
+  "las-vidas-de-los-mas-excelentes-pintores-escultores-y-arquitectos": {
+    "fondo": "#0a0a0b",
+    "texto": "#f7f4ee",
+    "acento": "#503e24",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.811,
+    "version": "55777f85"
   },
   "lateral-thinking": {
     "fondo": "#010101",
@@ -4830,6 +6984,22 @@
     "aspecto": 0.654,
     "version": "5259176d"
   },
+  "libertad-de-elegir": {
+    "fondo": "#bb6e2a",
+    "texto": "#181614",
+    "acento": "#0e0907",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.661,
+    "version": "8e115a3e"
+  },
+  "libro-de-las-maravillas-del-mundo": {
+    "fondo": "#fafafa",
+    "texto": "#181614",
+    "acento": "#66553d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.611,
+    "version": "c6fce41f"
+  },
   "libro-del-desasosiego": {
     "fondo": "#fdfdfd",
     "texto": "#181614",
@@ -4864,6 +7034,14 @@
     "version": "965c64cd",
     "ingles": true
   },
+  "lo-bello-y-lo-sublime": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#dd092c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.667,
+    "version": "06dda33a"
+  },
   "lo-que-el-dinero-no-puede-comprar": {
     "fondo": "#e7e8e3",
     "texto": "#181614",
@@ -4871,6 +7049,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.658,
     "version": "16789fd4"
+  },
+  "lo-sagrado-y-lo-profano": {
+    "fondo": "#251b15",
+    "texto": "#f7f4ee",
+    "acento": "#82401a",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.662,
+    "version": "ac19a752"
   },
   "lolita": {
     "fondo": "#8b4e67",
@@ -4896,6 +7082,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.674,
     "version": "5a019cf1"
+  },
+  "los-angeles-que-llevamos-dentro": {
+    "fondo": "#cfc8c2",
+    "texto": "#181614",
+    "acento": "#dc8b66",
+    "textoAcento": "#181614",
+    "aspecto": 0.673,
+    "version": "b703f7e1"
   },
   "los-anos": {
     "fondo": "#ddd3fc",
@@ -4961,6 +7155,14 @@
     "aspecto": 0.636,
     "version": "f3bcb364"
   },
+  "los-derechos-en-serio": {
+    "fondo": "#e8e9d9",
+    "texto": "#181614",
+    "acento": "#121713",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.63,
+    "version": "c7b78d00"
+  },
   "los-desposeidos": {
     "fondo": "#222322",
     "texto": "#f7f4ee",
@@ -4984,6 +7186,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.684,
     "version": "5b591b28"
+  },
+  "los-elementos": {
+    "fondo": "#0a2140",
+    "texto": "#f7f4ee",
+    "acento": "#576479",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.628,
+    "version": "126883ec"
   },
   "los-enemigos-del-comercio": {
     "fondo": "#c89c3d",
@@ -5049,6 +7259,14 @@
     "aspecto": 0.632,
     "version": "7fa1b38b"
   },
+  "los-lideres-comen-al-final": {
+    "fondo": "#fdfdfc",
+    "texto": "#181614",
+    "acento": "#afb399",
+    "textoAcento": "#181614",
+    "aspecto": 0.633,
+    "version": "31909b4a"
+  },
   "los-mares-del-sur": {
     "fondo": "#030201",
     "texto": "#f7f4ee",
@@ -5073,6 +7291,14 @@
     "aspecto": 0.612,
     "version": "e3618e8c"
   },
+  "los-nueve-libros-de-la-historia": {
+    "fondo": "#ddbb45",
+    "texto": "#181614",
+    "acento": "#6d3f1e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.714,
+    "version": "a9fc4d5b"
+  },
   "los-origenes-del-totalitarismo": {
     "fondo": "#fefef7",
     "texto": "#181614",
@@ -5096,6 +7322,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.624,
     "version": "02466f47"
+  },
+  "los-problemas-de-la-filosofia": {
+    "fondo": "#ffffff",
+    "texto": "#181614",
+    "acento": "#b76e53",
+    "textoAcento": "#181614",
+    "aspecto": 0.659,
+    "version": "f04024fe"
   },
   "los-renglones-torcidos-de-dios": {
     "fondo": "#202021",
@@ -5128,6 +7362,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.754,
     "version": "d73816b2"
+  },
+  "los-senores-de-las-finanzas": {
+    "fondo": "#fdf9e2",
+    "texto": "#181614",
+    "acento": "#57554e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.661,
+    "version": "206e94d6"
   },
   "los-siete-habitos-de-la-gente-altamente-efectiva": {
     "fondo": "#d1614e",
@@ -5202,6 +7444,14 @@
     "aspecto": 0.602,
     "version": "921d3caa"
   },
+  "maestria": {
+    "fondo": "#121312",
+    "texto": "#f7f4ee",
+    "acento": "#825898",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.733,
+    "version": "e94c71c9"
+  },
   "magallanes": {
     "fondo": "#9daec5",
     "texto": "#181614",
@@ -5218,6 +7468,14 @@
     "aspecto": 0.654,
     "version": "a74209e2",
     "ingles": true
+  },
+  "maigret-y-el-cuerpo-sin-cabeza": {
+    "fondo": "#f3f3ee",
+    "texto": "#181614",
+    "acento": "#6d8599",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "91bce002"
   },
   "make-it-stick": {
     "fondo": "#b4daec",
@@ -5253,6 +7511,30 @@
     "aspecto": 0.668,
     "version": "2072903a"
   },
+  "mala-sangre": {
+    "fondo": "#f7f7f7",
+    "texto": "#181614",
+    "acento": "#66393c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.641,
+    "version": "f85edb58"
+  },
+  "maniac": {
+    "fondo": "#e7e2df",
+    "texto": "#181614",
+    "acento": "#b3a19a",
+    "textoAcento": "#181614",
+    "aspecto": 0.637,
+    "version": "cf369224"
+  },
+  "manias-panicos-y-cracs": {
+    "fondo": "#fef8f8",
+    "texto": "#181614",
+    "acento": "#546821",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.63,
+    "version": "a73b4e0b"
+  },
   "manual-de-vida": {
     "fondo": "#de9a8d",
     "texto": "#181614",
@@ -5269,6 +7551,14 @@
     "aspecto": 0.654,
     "version": "d395fb02",
     "ingles": true
+  },
+  "maquinas-como-yo": {
+    "fondo": "#fff598",
+    "texto": "#181614",
+    "acento": "#020101",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.637,
+    "version": "00684f55"
   },
   "maquinas-predictivas": {
     "fondo": "#ce6e75",
@@ -5294,6 +7584,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.642,
     "version": "b4fe9f78"
+  },
+  "maria-estuardo": {
+    "fondo": "#4f362a",
+    "texto": "#f7f4ee",
+    "acento": "#ee4134",
+    "textoAcento": "#181614",
+    "aspecto": 0.633,
+    "version": "19facc6b"
+  },
+  "marie-curie-la-vida-heroica": {
+    "fondo": "#0f0b0b",
+    "texto": "#f7f4ee",
+    "acento": "#4f4136",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.602,
+    "version": "954be853"
   },
   "market-wizards": {
     "fondo": "#080508",
@@ -5338,6 +7644,14 @@
     "version": "3aeed159",
     "ingles": true
   },
+  "masters-of-doom": {
+    "fondo": "#69686a",
+    "texto": "#f7f4ee",
+    "acento": "#090b0e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.65,
+    "version": "c7656819"
+  },
   "matadero-cinco": {
     "fondo": "#b32215",
     "texto": "#f7f4ee",
@@ -5361,6 +7675,15 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.71,
     "version": "582c05fd"
+  },
+  "mathematical-circles": {
+    "fondo": "#fefdfd",
+    "texto": "#181614",
+    "acento": "#ad863b",
+    "textoAcento": "#181614",
+    "aspecto": 0.662,
+    "version": "8e2d1234",
+    "ingles": true
   },
   "mathematics-for-machine-learning": {
     "fondo": "#565253",
@@ -5414,6 +7737,14 @@
     "aspecto": 0.667,
     "version": "555c3eaa"
   },
+  "meditaciones-de-cine": {
+    "fondo": "#e6e7e7",
+    "texto": "#181614",
+    "acento": "#0d0d0d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "96c2ded3"
+  },
   "meditaciones-del-quijote": {
     "fondo": "#0e0d0c",
     "texto": "#f7f4ee",
@@ -5430,6 +7761,14 @@
     "aspecto": 0.666,
     "version": "4a764e46"
   },
+  "meditaciones-para-mortales": {
+    "fondo": "#e6ad79",
+    "texto": "#181614",
+    "acento": "#9e7a58",
+    "textoAcento": "#181614",
+    "aspecto": 0.639,
+    "version": "d39720a7"
+  },
   "memorias-de-adriano": {
     "fondo": "#090e08",
     "texto": "#f7f4ee",
@@ -5445,6 +7784,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.612,
     "version": "c111f49d"
+  },
+  "memorias-de-un-operador-de-bolsa": {
+    "fondo": "#050505",
+    "texto": "#f7f4ee",
+    "acento": "#fdfdfd",
+    "textoAcento": "#181614",
+    "aspecto": 0.661,
+    "version": "57e7f694"
+  },
+  "memorias-del-subsuelo": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#cb6361",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "da9efdb2"
   },
   "meridiano-de-sangre": {
     "fondo": "#020301",
@@ -5494,6 +7849,14 @@
     "aspecto": 0.61,
     "version": "3573601d"
   },
+  "mi-vida-en-rose": {
+    "fondo": "#b5b386",
+    "texto": "#181614",
+    "acento": "#78865c",
+    "textoAcento": "#181614",
+    "aspecto": 0.588,
+    "version": "459037fb"
+  },
   "microeconomia-intermedia": {
     "fondo": "#66affa",
     "texto": "#181614",
@@ -5526,6 +7889,30 @@
     "aspecto": 0.658,
     "version": "52f1cb45"
   },
+  "mil-cerebros": {
+    "fondo": "#f6f4eb",
+    "texto": "#181614",
+    "acento": "#be4813",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "b3a884ae"
+  },
+  "mil-mesetas": {
+    "fondo": "#f9f5d7",
+    "texto": "#181614",
+    "acento": "#afab96",
+    "textoAcento": "#181614",
+    "aspecto": 0.644,
+    "version": "afb0f1ea"
+  },
+  "miles-la-autobiografia": {
+    "fondo": "#fedbc5",
+    "texto": "#181614",
+    "acento": "#cc9b99",
+    "textoAcento": "#181614",
+    "aspecto": 0.702,
+    "version": "fbdc490d"
+  },
   "millionaire-teacher": {
     "fondo": "#262721",
     "texto": "#f7f4ee",
@@ -5543,6 +7930,14 @@
     "aspecto": 0.64,
     "version": "d8116201"
   },
+  "minimalismo-digital": {
+    "fondo": "#fffffe",
+    "texto": "#181614",
+    "acento": "#4f4540",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.673,
+    "version": "12929a57"
+  },
   "misery": {
     "fondo": "#040507",
     "texto": "#f7f4ee",
@@ -5559,6 +7954,14 @@
     "aspecto": 0.654,
     "version": "edae01e1",
     "ingles": true
+  },
+  "mitos-nordicos": {
+    "fondo": "#070709",
+    "texto": "#f7f4ee",
+    "acento": "#6f6b65",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.586,
+    "version": "74b095e4"
   },
   "moby-dick": {
     "fondo": "#a097b2",
@@ -5591,6 +7994,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.624,
     "version": "c472cedd"
+  },
+  "moneyball": {
+    "fondo": "#6bae83",
+    "texto": "#181614",
+    "acento": "#fbf2e1",
+    "textoAcento": "#181614",
+    "aspecto": 0.642,
+    "version": "9b5bdc54"
   },
   "moonwalking-with-einstein": {
     "fondo": "#a1c7a0",
@@ -5626,6 +8037,14 @@
     "aspecto": 0.642,
     "version": "a86253f4"
   },
+  "mozart-retrato-de-un-genio": {
+    "fondo": "#dcbba3",
+    "texto": "#181614",
+    "acento": "#0b0a0e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.642,
+    "version": "f3197839"
+  },
   "muerte-en-el-nilo": {
     "fondo": "#090409",
     "texto": "#f7f4ee",
@@ -5649,6 +8068,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.712,
     "version": "67c7bc2b"
+  },
+  "mujeres-y-poder": {
+    "fondo": "#6e6c67",
+    "texto": "#f7f4ee",
+    "acento": "#252723",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.62,
+    "version": "f98660c4"
   },
   "musicofilia": {
     "fondo": "#ecc45f",
@@ -5801,6 +8228,30 @@
     "version": "c96c1a38",
     "ingles": true
   },
+  "no-me-hagas-pensar": {
+    "fondo": "#6a0d0e",
+    "texto": "#f7f4ee",
+    "acento": "#ceba1e",
+    "textoAcento": "#181614",
+    "aspecto": 0.777,
+    "version": "0460d20e"
+  },
+  "no-puedes-hacerme-dano": {
+    "fondo": "#13110f",
+    "texto": "#f7f4ee",
+    "acento": "#b88c2d",
+    "textoAcento": "#181614",
+    "aspecto": 0.667,
+    "version": "0ccab4ee"
+  },
+  "noches-blancas": {
+    "fondo": "#d2000e",
+    "texto": "#f7f4ee",
+    "acento": "#203a55",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.728,
+    "version": "aacd6a87"
+  },
   "normal-people": {
     "fondo": "#ae9d87",
     "texto": "#181614",
@@ -5809,6 +8260,22 @@
     "aspecto": 0.624,
     "version": "3dfadc2a",
     "ingles": true
+  },
+  "nosotros": {
+    "fondo": "#fefefd",
+    "texto": "#181614",
+    "acento": "#cd6c56",
+    "textoAcento": "#181614",
+    "aspecto": 0.669,
+    "version": "2c33e0d6"
+  },
+  "notas-sobre-el-cinematografo": {
+    "fondo": "#ffffff",
+    "texto": "#181614",
+    "acento": "#26396d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.82,
+    "version": "e3fa6422"
   },
   "novela-de-ajedrez": {
     "fondo": "#fdfdfd",
@@ -5825,6 +8292,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.636,
     "version": "1430da10"
+  },
+  "nuestro-grupo-podria-ser-tu-vida": {
+    "fondo": "#0a0a0a",
+    "texto": "#f7f4ee",
+    "acento": "#535456",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.656,
+    "version": "aee67353"
+  },
+  "nunca-comas-solo": {
+    "fondo": "#f4f4f4",
+    "texto": "#181614",
+    "acento": "#ec996a",
+    "textoAcento": "#181614",
+    "aspecto": 0.639,
+    "version": "08373f9c"
   },
   "nunca-me-abandones": {
     "fondo": "#c99d80",
@@ -5850,6 +8333,30 @@
     "aspecto": 0.696,
     "version": "4d6d58d4"
   },
+  "oblomov": {
+    "fondo": "#e1d0b4",
+    "texto": "#181614",
+    "acento": "#9c8768",
+    "textoAcento": "#181614",
+    "aspecto": 0.67,
+    "version": "10c0dff6"
+  },
+  "obra-abierta": {
+    "fondo": "#e3d0ca",
+    "texto": "#181614",
+    "acento": "#d3b56e",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "d476ba82"
+  },
+  "obtenga-el-si": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#62ad2e",
+    "textoAcento": "#181614",
+    "aspecto": 0.661,
+    "version": "4eb07682"
+  },
   "odisea": {
     "fondo": "#ebc9b1",
     "texto": "#181614",
@@ -5865,6 +8372,31 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.654,
     "version": "5aadb4cf",
+    "ingles": true
+  },
+  "opciones-futuros-y-otros-derivados": {
+    "fondo": "#c69668",
+    "texto": "#181614",
+    "acento": "#694f3d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.8,
+    "version": "395887db"
+  },
+  "open": {
+    "fondo": "#4c5341",
+    "texto": "#f7f4ee",
+    "acento": "#c8a287",
+    "textoAcento": "#181614",
+    "aspecto": 0.653,
+    "version": "2805e8e3"
+  },
+  "operating-systems-three-easy-pieces": {
+    "fondo": "#090909",
+    "texto": "#f7f4ee",
+    "acento": "#3d3d3d",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "14d12512",
     "ingles": true
   },
   "option-volatility-and-pricing": {
@@ -5900,6 +8432,14 @@
     "aspecto": 0.652,
     "version": "b6494de7"
   },
+  "origen-y-fundamentos-de-la-desigualdad-entre-los-hombres": {
+    "fondo": "#3e3b35",
+    "texto": "#f7f4ee",
+    "acento": "#9a7f56",
+    "textoAcento": "#181614",
+    "aspecto": 0.622,
+    "version": "3a6a7cbc"
+  },
   "otra-vuelta-de-tuerca": {
     "fondo": "#f7f4e5",
     "texto": "#181614",
@@ -5907,6 +8447,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.704,
     "version": "52904fde"
+  },
+  "otras-mentes": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#c9b69d",
+    "textoAcento": "#181614",
+    "aspecto": 0.63,
+    "version": "4890b562"
   },
   "outlive": {
     "fondo": "#fbfdfe",
@@ -5917,6 +8465,22 @@
     "version": "a6b46044",
     "ingles": true
   },
+  "pablo-escobar-mi-padre": {
+    "fondo": "#0d0d0d",
+    "texto": "#f7f4ee",
+    "acento": "#c9663f",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "3b7f066c"
+  },
+  "pachinko": {
+    "fondo": "#e1ceb1",
+    "texto": "#181614",
+    "acento": "#685938",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.683,
+    "version": "598d85ea"
+  },
   "padre-rico-padre-pobre": {
     "fondo": "#070709",
     "texto": "#f7f4ee",
@@ -5924,6 +8488,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.606,
     "version": "1c92912d"
+  },
+  "padres-e-hijos": {
+    "fondo": "#cecccc",
+    "texto": "#181614",
+    "acento": "#566668",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.677,
+    "version": "27340519"
+  },
+  "pajaro-a-pajaro": {
+    "fondo": "#c8dece",
+    "texto": "#181614",
+    "acento": "#58503e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.65,
+    "version": "63f1d9f4"
   },
   "palestina": {
     "fondo": "#222a29",
@@ -5967,6 +8547,14 @@
     "aspecto": 0.7,
     "version": "20a5f14b"
   },
+  "patrones-de-diseno": {
+    "fondo": "#cd2d4d",
+    "texto": "#f7f4ee",
+    "acento": "#214f83",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.78,
+    "version": "7242fb36"
+  },
   "pattern-recognition-and-machine-learning": {
     "fondo": "#985526",
     "texto": "#f7f4ee",
@@ -6001,6 +8589,14 @@
     "aspecto": 0.61,
     "version": "fef53735"
   },
+  "pensar-rapido-pensar-despacio": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#c9c9c9",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "29ed2d1a"
+  },
   "peopleware": {
     "fondo": "#cccbcd",
     "texto": "#181614",
@@ -6026,6 +8622,14 @@
     "aspecto": 0.65,
     "version": "2cfe5da4"
   },
+  "pero-hermoso": {
+    "fondo": "#030303",
+    "texto": "#f7f4ee",
+    "acento": "#3c3c3c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.594,
+    "version": "c05d0c6b"
+  },
   "persepolis": {
     "fondo": "#da0b09",
     "texto": "#f7f4ee",
@@ -6033,6 +8637,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.642,
     "version": "7752408e"
+  },
+  "picnic-extraterrestre": {
+    "fondo": "#21211e",
+    "texto": "#f7f4ee",
+    "acento": "#9f8740",
+    "textoAcento": "#181614",
+    "aspecto": 0.653,
+    "version": "ed23e588"
+  },
+  "piensa-claro": {
+    "fondo": "#e9e4e4",
+    "texto": "#181614",
+    "acento": "#9c9b9b",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "61f5f88b"
   },
   "piensa-como-un-artista": {
     "fondo": "#cfc8b6",
@@ -6092,6 +8712,14 @@
     "aspecto": 0.606,
     "version": "a08cf9bb"
   },
+  "poema-de-gilgamesh": {
+    "fondo": "#fafafa",
+    "texto": "#181614",
+    "acento": "#181713",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.683,
+    "version": "1f97bb66"
+  },
   "politica": {
     "fondo": "#97bda0",
     "texto": "#181614",
@@ -6125,6 +8753,22 @@
     "aspecto": 0.632,
     "version": "3a257563"
   },
+  "por-favor-matame": {
+    "fondo": "#3a3a34",
+    "texto": "#f7f4ee",
+    "acento": "#b24c41",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.655,
+    "version": "7f2f77cc"
+  },
+  "por-que-dormimos": {
+    "fondo": "#e4e4e4",
+    "texto": "#181614",
+    "acento": "#86b3cb",
+    "textoAcento": "#181614",
+    "aspecto": 0.641,
+    "version": "9c0d0353"
+  },
   "por-que-fracasan-los-paises": {
     "fondo": "#b3dfe8",
     "texto": "#181614",
@@ -6133,6 +8777,14 @@
     "aspecto": 0.681,
     "version": "9b9789de"
   },
+  "por-que-las-cebras-no-tienen-ulcera": {
+    "fondo": "#373c88",
+    "texto": "#f7f4ee",
+    "acento": "#6684b4",
+    "textoAcento": "#181614",
+    "aspecto": 0.673,
+    "version": "6da0ea95"
+  },
   "por-quien-doblan-las-campanas": {
     "fondo": "#b69f52",
     "texto": "#181614",
@@ -6140,6 +8792,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.63,
     "version": "a3fb88ca"
+  },
+  "posicionamiento-la-batalla-por-su-mente": {
+    "fondo": "#030203",
+    "texto": "#f7f4ee",
+    "acento": "#ca2908",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.638,
+    "version": "79dca9ae"
   },
   "postguerra": {
     "fondo": "#070706",
@@ -6200,6 +8860,14 @@
     "version": "c7826540",
     "ingles": true
   },
+  "principios": {
+    "fondo": "#020101",
+    "texto": "#f7f4ee",
+    "acento": "#fdfcfc",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "28210f30"
+  },
   "principios-de-economia": {
     "fondo": "#aeb09f",
     "texto": "#181614",
@@ -6215,6 +8883,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.778,
     "version": "6812f1e5"
+  },
+  "principios-de-inversiones": {
+    "fondo": "#9cb6ce",
+    "texto": "#181614",
+    "acento": "#536687",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.708,
+    "version": "298af63c"
   },
   "principles-of-mathematical-analysis": {
     "fondo": "#a05206",
@@ -6309,6 +8985,14 @@
     "aspecto": 0.72,
     "version": "a3f4720d"
   },
+  "psicopatologia-de-la-vida-cotidiana": {
+    "fondo": "#504d40",
+    "texto": "#f7f4ee",
+    "acento": "#858581",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "934688b4"
+  },
   "punto-y-linea-sobre-el-plano": {
     "fondo": "#b5c6c8",
     "texto": "#181614",
@@ -6325,6 +9009,14 @@
     "aspecto": 0.724,
     "version": "844eddbb"
   },
+  "python-para-todos": {
+    "fondo": "#2a292c",
+    "texto": "#f7f4ee",
+    "acento": "#f9fafa",
+    "textoAcento": "#181614",
+    "aspecto": 0.698,
+    "version": "2df26b6b"
+  },
   "quantitative-equity-portfolio-management": {
     "fondo": "#070807",
     "texto": "#f7f4ee",
@@ -6333,6 +9025,14 @@
     "aspecto": 0.658,
     "version": "3c9003cb",
     "ingles": true
+  },
+  "que-estas-mirando": {
+    "fondo": "#e3e3e2",
+    "texto": "#181614",
+    "acento": "#b03840",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.63,
+    "version": "3854f056"
   },
   "que-son-las-matematicas": {
     "fondo": "#110f11",
@@ -6358,6 +9058,14 @@
     "aspecto": 0.671,
     "version": "fecf762b",
     "ingles": true
+  },
+  "r-u-r": {
+    "fondo": "#feffff",
+    "texto": "#181614",
+    "acento": "#e3b6b0",
+    "textoAcento": "#181614",
+    "aspecto": 0.772,
+    "version": "c30cbb1d"
   },
   "radical-candor": {
     "fondo": "#a09686",
@@ -6419,6 +9127,22 @@
     "version": "b80aaaae",
     "ingles": true
   },
+  "recuerda-que-vas-a-morir-vive": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#d596a1",
+    "textoAcento": "#181614",
+    "aspecto": 0.588,
+    "version": "a8ebb922"
+  },
+  "recuerdos-suenos-pensamientos": {
+    "fondo": "#fefdfe",
+    "texto": "#181614",
+    "acento": "#6e4339",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.567,
+    "version": "37ad36c2"
+  },
   "redes-de-computadoras": {
     "fondo": "#848783",
     "texto": "#181614",
@@ -6469,6 +9193,14 @@
     "aspecto": 0.646,
     "version": "607335b4"
   },
+  "repensar-la-pobreza": {
+    "fondo": "#e4e4e6",
+    "texto": "#181614",
+    "acento": "#7f6956",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.634,
+    "version": "0b0cea40"
+  },
   "requiem-por-un-campesino-espanol": {
     "fondo": "#e84633",
     "texto": "#181614",
@@ -6476,6 +9208,22 @@
     "textoAcento": "#181614",
     "aspecto": 0.648,
     "version": "ca065d17"
+  },
+  "respira": {
+    "fondo": "#f3d400",
+    "texto": "#181614",
+    "acento": "#839b53",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "5c9139c1"
+  },
+  "retorica": {
+    "fondo": "#0a2140",
+    "texto": "#f7f4ee",
+    "acento": "#4d5c72",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.631,
+    "version": "e6938ca5"
   },
   "rivers-of-london": {
     "fondo": "#fefae7",
@@ -6485,6 +9233,14 @@
     "aspecto": 0.65,
     "version": "7a9c4b8f",
     "ingles": true
+  },
+  "roba-como-un-artista": {
+    "fondo": "#030302",
+    "texto": "#f7f4ee",
+    "acento": "#3c3c3c",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.859,
+    "version": "a22a98ce"
   },
   "robinson-crusoe": {
     "fondo": "#535222",
@@ -6559,6 +9315,14 @@
     "version": "0a64c12a",
     "ingles": true
   },
+  "saber-ver-la-arquitectura": {
+    "fondo": "#6a3d3e",
+    "texto": "#f7f4ee",
+    "acento": "#fbe73b",
+    "textoAcento": "#181614",
+    "aspecto": 0.655,
+    "version": "ec3fbf0d"
+  },
   "salt": {
     "fondo": "#a09f99",
     "texto": "#181614",
@@ -6593,6 +9357,14 @@
     "aspecto": 0.708,
     "version": "50c023a3"
   },
+  "sangre-sudor-y-pixeles": {
+    "fondo": "#0e2342",
+    "texto": "#f7f4ee",
+    "acento": "#f8f9f9",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "b71717b1"
+  },
   "sapiens": {
     "fondo": "#e7d6c4",
     "texto": "#181614",
@@ -6600,6 +9372,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.657,
     "version": "7516ce6a"
+  },
+  "security-analysis": {
+    "fondo": "#a55524",
+    "texto": "#f7f4ee",
+    "acento": "#d4b19a",
+    "textoAcento": "#181614",
+    "aspecto": 0.664,
+    "version": "65da1e02"
   },
   "security-analysis-and-business-valuation-on-wall-street": {
     "fondo": "#b49f82",
@@ -6643,6 +9423,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.662,
     "version": "3490657a"
+  },
+  "seis-piezas-faciles": {
+    "fondo": "#fefefd",
+    "texto": "#181614",
+    "acento": "#8e6536",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.656,
+    "version": "b1ae7b4a"
   },
   "seis-sombreros-para-pensar": {
     "fondo": "#e5e5e1",
@@ -6735,6 +9523,14 @@
     "aspecto": 0.658,
     "version": "f840df00"
   },
+  "siete-breves-lecciones-de-fisica": {
+    "fondo": "#6ca3b5",
+    "texto": "#181614",
+    "acento": "#242125",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "8b7e4c34"
+  },
   "sin-noticias-de-gurb": {
     "fondo": "#fefefd",
     "texto": "#181614",
@@ -6785,6 +9581,14 @@
     "aspecto": 0.668,
     "version": "5454bb92"
   },
+  "sobre-la-brevedad-de-la-vida": {
+    "fondo": "#ded6cc",
+    "texto": "#181614",
+    "acento": "#52443e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.642,
+    "version": "585395a8"
+  },
   "sobre-la-fotografia": {
     "fondo": "#4d6fa0",
     "texto": "#f7f4ee",
@@ -6792,6 +9596,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.658,
     "version": "8524e42e"
+  },
+  "sobre-la-inteligencia": {
+    "fondo": "#0568b7",
+    "texto": "#f7f4ee",
+    "acento": "#fefefe",
+    "textoAcento": "#181614",
+    "aspecto": 0.664,
+    "version": "a2941d84"
   },
   "sobre-la-libertad": {
     "fondo": "#7f1e29",
@@ -6842,6 +9654,14 @@
     "version": "0542126b",
     "ingles": true
   },
+  "sonambulos": {
+    "fondo": "#4988a7",
+    "texto": "#181614",
+    "acento": "#fdfdfd",
+    "textoAcento": "#181614",
+    "aspecto": 0.603,
+    "version": "aff582c9"
+  },
   "soy-leyenda": {
     "fondo": "#080807",
     "texto": "#f7f4ee",
@@ -6866,6 +9686,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.684,
     "version": "19878709"
+  },
+  "stalin-la-corte-del-zar-rojo": {
+    "fondo": "#ffffff",
+    "texto": "#181614",
+    "acento": "#e74a29",
+    "textoAcento": "#181614",
+    "aspecto": 0.708,
+    "version": "e97d47b9"
   },
   "stalingrado": {
     "fondo": "#0a0a0b",
@@ -6996,6 +9824,14 @@
     "version": "0b7f1e26",
     "ingles": true
   },
+  "supercomunicadores": {
+    "fondo": "#f9faf9",
+    "texto": "#181614",
+    "acento": "#de99c4",
+    "textoAcento": "#181614",
+    "aspecto": 0.664,
+    "version": "7d113478"
+  },
   "superficiales": {
     "fondo": "#f7f6f6",
     "texto": "#181614",
@@ -7003,6 +9839,30 @@
     "textoAcento": "#181614",
     "aspecto": 0.662,
     "version": "5c5e4563"
+  },
+  "superinteligencia": {
+    "fondo": "#e4e2e0",
+    "texto": "#181614",
+    "acento": "#e897a1",
+    "textoAcento": "#181614",
+    "aspecto": 0.719,
+    "version": "a988591a"
+  },
+  "superpotencias-de-la-inteligencia-artificial": {
+    "fondo": "#ce0e1c",
+    "texto": "#f7f4ee",
+    "acento": "#e27f86",
+    "textoAcento": "#181614",
+    "aspecto": 0.661,
+    "version": "2acfbe63"
+  },
+  "superpronosticadores": {
+    "fondo": "#fbc9cb",
+    "texto": "#181614",
+    "acento": "#d71d26",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.666,
+    "version": "9b03a7a0"
   },
   "supremacy": {
     "fondo": "#020207",
@@ -7012,6 +9872,22 @@
     "aspecto": 0.658,
     "version": "67fbce53",
     "ingles": true
+  },
+  "tao-te-ching": {
+    "fondo": "#ffffff",
+    "texto": "#181614",
+    "acento": "#385943",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.789,
+    "version": "32e4849d"
+  },
+  "tecnopolis": {
+    "fondo": "#e4e7b2",
+    "texto": "#181614",
+    "acento": "#80c1b2",
+    "textoAcento": "#181614",
+    "aspecto": 0.636,
+    "version": "679a0139"
   },
   "temor-y-temblor": {
     "fondo": "#cfcdad",
@@ -7037,6 +9913,14 @@
     "aspecto": 0.636,
     "version": "265c098e"
   },
+  "teogonia": {
+    "fondo": "#fefdfd",
+    "texto": "#181614",
+    "acento": "#cc624a",
+    "textoAcento": "#181614",
+    "aspecto": 0.656,
+    "version": "19a44cc9"
+  },
   "teoria-de-la-clase-ociosa": {
     "fondo": "#f49c3f",
     "texto": "#181614",
@@ -7060,6 +9944,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.644,
     "version": "623e136e"
+  },
+  "teoria-general-del-derecho": {
+    "fondo": "#fff3e2",
+    "texto": "#181614",
+    "acento": "#f9b74f",
+    "textoAcento": "#181614",
+    "aspecto": 0.697,
+    "version": "7ee39179"
+  },
+  "teoria-pura-del-derecho": {
+    "fondo": "#af1180",
+    "texto": "#f7f4ee",
+    "acento": "#c966ac",
+    "textoAcento": "#181614",
+    "aspecto": 0.63,
+    "version": "f70a1d7c"
   },
   "test-driven-development": {
     "fondo": "#070707",
@@ -7205,6 +10105,15 @@
     "version": "8ea3aee4",
     "ingles": true
   },
+  "the-deficit-myth": {
+    "fondo": "#fdfdfd",
+    "texto": "#181614",
+    "acento": "#c63d3e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.65,
+    "version": "f0d24b15",
+    "ingles": true
+  },
   "the-demon-in-the-freezer": {
     "fondo": "#fab74f",
     "texto": "#181614",
@@ -7230,6 +10139,15 @@
     "textoAcento": "#181614",
     "aspecto": 0.664,
     "version": "4266b283",
+    "ingles": true
+  },
+  "the-elements-of-computing-systems": {
+    "fondo": "#213d66",
+    "texto": "#f7f4ee",
+    "acento": "#7482a6",
+    "textoAcento": "#181614",
+    "aspecto": 0.86,
+    "version": "c5ffd39a",
     "ingles": true
   },
   "the-elements-of-statistical-learning": {
@@ -7329,6 +10247,15 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.596,
     "version": "a35d3daa",
+    "ingles": true
+  },
+  "the-great-mental-models": {
+    "fondo": "#cb3237",
+    "texto": "#f7f4ee",
+    "acento": "#de8285",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "95bb75a8",
     "ingles": true
   },
   "the-handbook-of-fixed-income-securities": {
@@ -7475,6 +10402,15 @@
     "version": "ce21cc10",
     "ingles": true
   },
+  "the-mom-test": {
+    "fondo": "#d11a66",
+    "texto": "#f7f4ee",
+    "acento": "#e986b0",
+    "textoAcento": "#181614",
+    "aspecto": 0.648,
+    "version": "9e72255a",
+    "ingles": true
+  },
   "the-most-important-thing": {
     "fondo": "#fbfae7",
     "texto": "#181614",
@@ -7491,6 +10427,15 @@
     "textoAcento": "#181614",
     "aspecto": 0.652,
     "version": "d6b9e5c0",
+    "ingles": true
+  },
+  "the-murderbot-diaries-all-systems-red": {
+    "fondo": "#22281f",
+    "texto": "#f7f4ee",
+    "acento": "#a47570",
+    "textoAcento": "#181614",
+    "aspecto": 0.653,
+    "version": "5df876db",
     "ingles": true
   },
   "the-personal-mba": {
@@ -7619,6 +10564,15 @@
     "version": "077b2f42",
     "ingles": true
   },
+  "the-story-of-art-without-men": {
+    "fondo": "#f8f5e2",
+    "texto": "#181614",
+    "acento": "#efb181",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "db917e32",
+    "ingles": true
+  },
   "the-theory-that-would-not-die": {
     "fondo": "#fbfbfb",
     "texto": "#181614",
@@ -7698,6 +10652,15 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.64,
     "version": "a80a92d6",
+    "ingles": true
+  },
+  "the-worlds-i-see": {
+    "fondo": "#111323",
+    "texto": "#f7f4ee",
+    "acento": "#3f5565",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.658,
+    "version": "4ece2c58",
     "ingles": true
   },
   "the-yellow-house": {
@@ -7815,6 +10778,14 @@
     "aspecto": 0.664,
     "version": "154bb13a"
   },
+  "tierras-de-sangre": {
+    "fondo": "#555356",
+    "texto": "#f7f4ee",
+    "acento": "#c8c9cd",
+    "textoAcento": "#181614",
+    "aspecto": 0.603,
+    "version": "faef7810"
+  },
   "titan": {
     "fondo": "#c7b79d",
     "texto": "#181614",
@@ -7832,6 +10803,14 @@
     "aspecto": 0.656,
     "version": "d26de523"
   },
+  "todo-lo-que-he-aprendido-con-la-psicologia-economica": {
+    "fondo": "#021f45",
+    "texto": "#f7f4ee",
+    "acento": "#b4738c",
+    "textoAcento": "#181614",
+    "aspecto": 0.641,
+    "version": "ad0be30d"
+  },
   "todo-mafalda": {
     "fondo": "#fefefe",
     "texto": "#181614",
@@ -7847,6 +10826,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.658,
     "version": "aa66b108"
+  },
+  "tokio-blues": {
+    "fondo": "#060607",
+    "texto": "#f7f4ee",
+    "acento": "#cecf81",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "5cdcf246"
   },
   "tomorrow-and-tomorrow-and-tomorrow": {
     "fondo": "#9c9c9a",
@@ -7899,6 +10886,14 @@
     "aspecto": 0.586,
     "version": "8ccbba85"
   },
+  "tres-maestros-balzac-dickens-dostoievski": {
+    "fondo": "#222325",
+    "texto": "#f7f4ee",
+    "acento": "#e94621",
+    "textoAcento": "#181614",
+    "aspecto": 0.613,
+    "version": "a30b596c"
+  },
   "trilogia-de-nueva-york": {
     "fondo": "#fff687",
     "texto": "#181614",
@@ -7906,6 +10901,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.636,
     "version": "3be6d571"
+  },
+  "tristram-shandy": {
+    "fondo": "#6a295f",
+    "texto": "#f7f4ee",
+    "acento": "#9e769f",
+    "textoAcento": "#181614",
+    "aspecto": 0.662,
+    "version": "4ebc520d"
   },
   "tropezar-con-la-felicidad": {
     "fondo": "#f5f4f2",
@@ -7965,6 +10968,46 @@
     "version": "af2d1baa",
     "ingles": true
   },
+  "un-ano-en-los-bosques": {
+    "fondo": "#565439",
+    "texto": "#f7f4ee",
+    "acento": "#b2cb54",
+    "textoAcento": "#181614",
+    "aspecto": 0.652,
+    "version": "a5308ff6"
+  },
+  "un-antropologo-en-marte": {
+    "fondo": "#fb3d24",
+    "texto": "#181614",
+    "acento": "#392924",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.659,
+    "version": "05710b97"
+  },
+  "un-espejo-lejano": {
+    "fondo": "#e9e4e0",
+    "texto": "#181614",
+    "acento": "#6c6956",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.659,
+    "version": "2cd3303e"
+  },
+  "un-fantasma-en-el-sistema": {
+    "fondo": "#060709",
+    "texto": "#f7f4ee",
+    "acento": "#828285",
+    "textoAcento": "#181614",
+    "aspecto": 0.641,
+    "version": "412a52c2"
+  },
+  "un-juez-rural": {
+    "fondo": "#232326",
+    "texto": "#f7f4ee",
+    "acento": "#b69d70",
+    "textoAcento": "#181614",
+    "aspecto": 0.75,
+    "version": "46a43d28"
+  },
   "un-mago-de-terramar": {
     "fondo": "#ddc7c7",
     "texto": "#181614",
@@ -7980,6 +11023,38 @@
     "textoAcento": "#181614",
     "aspecto": 0.638,
     "version": "723b349f"
+  },
+  "un-paseo-aleatorio-por-wall-street": {
+    "fondo": "#e4e3e2",
+    "texto": "#181614",
+    "acento": "#9c9d9d",
+    "textoAcento": "#181614",
+    "aspecto": 0.673,
+    "version": "23462b67"
+  },
+  "un-paseo-por-el-bosque": {
+    "fondo": "#fcfcfc",
+    "texto": "#181614",
+    "acento": "#6e593b",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.653,
+    "version": "18c6eb6e"
+  },
+  "un-paso-por-delante-de-wall-street": {
+    "fondo": "#1f1f36",
+    "texto": "#f7f4ee",
+    "acento": "#69666e",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.661,
+    "version": "d9b74969"
+  },
+  "un-pequeno-empujon": {
+    "fondo": "#fbdc43",
+    "texto": "#181614",
+    "acento": "#9b8932",
+    "textoAcento": "#181614",
+    "aspecto": 0.625,
+    "version": "3d350c62"
   },
   "un-punto-azul-palido": {
     "fondo": "#010101",
@@ -8012,6 +11087,22 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.654,
     "version": "126f13e9"
+  },
+  "una-historia-de-dios": {
+    "fondo": "#faf6e3",
+    "texto": "#181614",
+    "acento": "#b9b7af",
+    "textoAcento": "#181614",
+    "aspecto": 0.673,
+    "version": "ae4940a9"
+  },
+  "una-mente-prodigiosa": {
+    "fondo": "#34373c",
+    "texto": "#f7f4ee",
+    "acento": "#b87154",
+    "textoAcento": "#181614",
+    "aspecto": 0.655,
+    "version": "86e6b471"
   },
   "una-temporada-en-tinker-creek": {
     "fondo": "#b4b9ae",
@@ -8047,6 +11138,15 @@
     "version": "b7b6ca68",
     "ingles": true
   },
+  "unix-a-history-and-a-memoir": {
+    "fondo": "#fefefe",
+    "texto": "#181614",
+    "acento": "#868086",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "829e6143",
+    "ingles": true
+  },
   "upstream": {
     "fondo": "#026cc4",
     "texto": "#f7f4ee",
@@ -8063,6 +11163,14 @@
     "textoAcento": "#181614",
     "aspecto": 0.604,
     "version": "3d8c1846"
+  },
+  "v-de-vendetta": {
+    "fondo": "#040a09",
+    "texto": "#f7f4ee",
+    "acento": "#d01819",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.655,
+    "version": "2d584ccd"
   },
   "valuation-measuring-and-managing-the-value-of-companies": {
     "fondo": "#ced3c6",
@@ -8088,6 +11196,30 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.66,
     "version": "62346b9a"
+  },
+  "venecia": {
+    "fondo": "#f7f2d4",
+    "texto": "#181614",
+    "acento": "#b29c6e",
+    "textoAcento": "#181614",
+    "aspecto": 0.753,
+    "version": "9fc15ada"
+  },
+  "verdadera-historia-de-la-conquista-de-la-nueva-espana": {
+    "fondo": "#70b74c",
+    "texto": "#181614",
+    "acento": "#e4e7e3",
+    "textoAcento": "#181614",
+    "aspecto": 0.661,
+    "version": "4955d62e"
+  },
+  "verdugo-del-amor": {
+    "fondo": "#fcfbfb",
+    "texto": "#181614",
+    "acento": "#b3b4b3",
+    "textoAcento": "#181614",
+    "aspecto": 0.65,
+    "version": "3afcf2b0"
   },
   "viaje-a-la-alcarria": {
     "fondo": "#542522",
@@ -8121,6 +11253,14 @@
     "aspecto": 0.646,
     "version": "da8733b7"
   },
+  "vida": {
+    "fondo": "#0c0c08",
+    "texto": "#f7f4ee",
+    "acento": "#666658",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.631,
+    "version": "862be60f"
+  },
   "vida-3-0": {
     "fondo": "#0b0f10",
     "texto": "#f7f4ee",
@@ -8128,6 +11268,46 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.625,
     "version": "8e5499dc"
+  },
+  "vida-secreta-de-salvador-dali": {
+    "fondo": "#9ece6c",
+    "texto": "#181614",
+    "acento": "#cacfcd",
+    "textoAcento": "#181614",
+    "aspecto": 0.701,
+    "version": "9efed3ab"
+  },
+  "vida-y-destino": {
+    "fondo": "#f9f9f9",
+    "texto": "#181614",
+    "acento": "#9c9a9f",
+    "textoAcento": "#181614",
+    "aspecto": 0.603,
+    "version": "487214fc"
+  },
+  "vidas-de-los-doce-cesares": {
+    "fondo": "#fcfcfc",
+    "texto": "#181614",
+    "acento": "#b8b7b7",
+    "textoAcento": "#181614",
+    "aspecto": 0.609,
+    "version": "fe3d5477"
+  },
+  "vidas-paralelas": {
+    "fondo": "#060607",
+    "texto": "#f7f4ee",
+    "acento": "#fefefe",
+    "textoAcento": "#181614",
+    "aspecto": 0.708,
+    "version": "40f8100e"
+  },
+  "vigilancia-permanente": {
+    "fondo": "#f9f9f9",
+    "texto": "#181614",
+    "acento": "#222222",
+    "textoAcento": "#f7f4ee",
+    "aspecto": 0.65,
+    "version": "d5630bf0"
   },
   "vigilar-y-castigar": {
     "fondo": "#fefefe",
@@ -8144,6 +11324,14 @@
     "textoAcento": "#f7f4ee",
     "aspecto": 0.606,
     "version": "d8271240"
+  },
+  "voces-de-chernobil": {
+    "fondo": "#e0e3ea",
+    "texto": "#181614",
+    "acento": "#9b9c9d",
+    "textoAcento": "#181614",
+    "aspecto": 0.658,
+    "version": "5aaa9675"
   },
   "walden": {
     "fondo": "#4a7903",
@@ -8318,5 +11506,13 @@
     "aspecto": 0.648,
     "version": "e854b154",
     "ingles": true
+  },
+  "zen-y-el-arte-del-mantenimiento-de-la-motocicleta": {
+    "fondo": "#40392b",
+    "texto": "#f7f4ee",
+    "acento": "#ded1b0",
+    "textoAcento": "#181614",
+    "aspecto": 0.666,
+    "version": "8a70fdba"
   }
 }
