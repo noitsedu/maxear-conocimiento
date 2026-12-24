@@ -42,7 +42,7 @@
   "cien-anos-de-soledad": {
     "fondo": "#253d51",
     "texto": "#f7f4ee",
-    "acento": "#e73540",
+    "acento": "#e9444f",
     "textoAcento": "#181614",
     "aspecto": 0.657,
     "version": "9ffe652e"
@@ -192,7 +192,7 @@
     "version": "77a62b57"
   },
   "el-proceso": {
-    "fondo": "#e74324",
+    "fondo": "#e84a2d",
     "texto": "#181614",
     "acento": "#faccb7",
     "textoAcento": "#181614",
@@ -218,7 +218,7 @@
   "historia-del-mundo": {
     "fondo": "#faf2e8",
     "texto": "#181614",
-    "acento": "#856d51",
+    "acento": "#80694e",
     "textoAcento": "#f7f4ee",
     "aspecto": 0.662,
     "version": "83c4cde8"
@@ -242,7 +242,7 @@
   "la-divina-comedia": {
     "fondo": "#fcfcfc",
     "texto": "#181614",
-    "acento": "#987137",
+    "acento": "#a07c47",
     "textoAcento": "#181614",
     "aspecto": 0.614,
     "version": "6f7db73e"
@@ -306,7 +306,7 @@
   "las-preguntas-de-la-vida": {
     "fondo": "#070707",
     "texto": "#f7f4ee",
-    "acento": "#cf4e63",
+    "acento": "#d1596c",
     "textoAcento": "#181614",
     "aspecto": 0.633,
     "version": "9501ad82"
@@ -322,7 +322,7 @@
   "meditaciones": {
     "fondo": "#2c377a",
     "texto": "#f7f4ee",
-    "acento": "#8e755f",
+    "acento": "#957d68",
     "textoAcento": "#181614",
     "aspecto": 0.667,
     "version": "555c3eaa"
@@ -402,7 +402,7 @@
   "stilton-isla-del-tesoro": {
     "fondo": "#b4deeb",
     "texto": "#181614",
-    "acento": "#cc3d20",
+    "acento": "#c83c1f",
     "textoAcento": "#f7f4ee",
     "aspecto": 0.673,
     "version": "38a29e67"

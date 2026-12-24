@@ -5,8 +5,10 @@ import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
 import MenuCompartir from "@/components/MenuCompartir";
 
-// Los tres botones de una lista, cada uno con su explicación debajo:
-// compartirla, barajar (otros libros, mismas respuestas) y empezar de nuevo.
+// Los tres botones de una lista: compartirla, barajar (otros libros,
+// mismas respuestas) y empezar de nuevo. Solo «Barajar» lleva nota: es el único que no se explica solo.
+
+const MAX_VISTOS = 250; // para que la petición no se haga enorme
 
 const BOTON =
   "flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-linea bg-pista px-3 text-[14px] font-semibold whitespace-nowrap text-tinta transition outline-none hover:bg-mando focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinta active:scale-[0.97] disabled:opacity-50 sm:px-5 sm:text-[15px]";
@@ -24,11 +26,21 @@ export default function AccionesLista({ respuestas, consulta, titulo }: { respue
   const [fallo, setFallo] = useState(false);
   const [compartiendo, setCompartiendo] = useState(false);
 
-  // Otros libros con las mismas respuestas; «no» son los que ya se están viendo
+  // Otros libros con las mismas respuestas. «no» son los ya vistos en esta visita (del más antiguo al
+  // más reciente), para que no vuelvan hasta que se acaben los nuevos.
   const barajar = () =>
     cambiar(async () => {
-      const slugs = new URLSearchParams(consulta).get("l");
-      const res = await fetch(`/api/lista?${respuestas}&no=${slugs}`).catch(() => null);
+      const ahora = (new URLSearchParams(consulta).get("l") ?? "").split(",");
+      const clave = `vistos:${respuestas}`;
+      let vistos: string[] = [];
+      try {
+        vistos = JSON.parse(sessionStorage.getItem(clave) ?? "[]");
+      } catch {} // sin almacenamiento, se evita solo la lista actual
+      vistos = [...vistos.filter((s) => !ahora.includes(s)), ...ahora].slice(-MAX_VISTOS);
+      try {
+        sessionStorage.setItem(clave, JSON.stringify(vistos));
+      } catch {}
+      const res = await fetch(`/api/lista?${respuestas}&no=${vistos.join(",")}`).catch(() => null);
       const url = res?.ok && (await res.json()).url;
       setFallo(!url);
       if (url) router.push(url);
@@ -41,7 +53,6 @@ export default function AccionesLista({ respuestas, consulta, titulo }: { respue
           <Icono d="M12 15V4M8 7.5L12 3.5l4 4M6 11H5v9h14v-9h-1" />
           Compartir
         </button>
-        <p className={NOTA}>Enlace, imagen o PDF</p>
       </div>
       {respuestas && (
         <div>
@@ -66,7 +77,6 @@ export default function AccionesLista({ respuestas, consulta, titulo }: { respue
             "Crear mi lista"
           )}
         </Link>
-        <p className={NOTA}>{respuestas ? "Vuelves al formulario, sin rencores" : "Seis preguntas y es tuya"}</p>
       </div>
       <MenuCompartir consulta={consulta} titulo={titulo} abierto={compartiendo} alCerrar={() => setCompartiendo(false)} />
     </div>

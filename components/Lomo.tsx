@@ -34,6 +34,29 @@ export function autorDeLomo(autor: string): string {
     .join(" y ");
 }
 
+/** «Gabriel García Márquez» → «G. García Márquez» */
+const conInicial = (nombre: string) => (/^\p{Lu}\p{L}+ \S/u.test(nombre) ? nombre.replace(/^(\p{Lu})\p{L}+/u, "$1.") : nombre);
+
+// Tamaños (px) a partir de los que título y autor se leen bien
+const TITULO_LEGIBLE = 10.5;
+const AUTOR_LEGIBLE = 9;
+
+/**
+ * Reparte el lomo entre título y autor. Empieza por el nombre completo y poco sitio para el autor;
+ * si algo quedaría ilegible, prueba a darle más sitio o a abreviar el nombre de pila.
+ */
+function repartir(titulo: string, nombre: string, alto: number, grosor: number, bloque: number) {
+  const opciones = [...new Set([nombre, conInicial(nombre)])].flatMap((autor) =>
+    [0.25, 0.3, 0.35].map((parte) => {
+      const zonaAutor = alto * parte;
+      const t = ajustar(titulo, alto - bloque - zonaAutor - alto * 0.1, grosor, alto * 0.05, alto * 0.03);
+      const a = ajustar(autor, zonaAutor * 0.88, grosor, Math.max(alto * 0.033, AUTOR_LEGIBLE), Math.max(alto * 0.027, AUTOR_LEGIBLE), 0.72);
+      return { t, a, autor, zonaAutor, nota: Math.min(1, t.tam / TITULO_LEGIBLE, a.tam / AUTOR_LEGIBLE) };
+    }),
+  );
+  return opciones.reduce((mejor, o) => (o.nota > mejor.nota + 0.001 ? o : mejor));
+}
+
 type Props = {
   libro: Libro;
   aspecto: AspectoLibro;
@@ -43,12 +66,7 @@ type Props = {
 
 export default function Lomo({ libro, aspecto, alto, grosor }: Props) {
   const bloque = Math.round(alto * 0.11);
-  const zonaAutor = alto * 0.2;
-  const zonaTitulo = alto - bloque - zonaAutor - alto * 0.1;
-
-  const titulo = ajustar(libro.titulo, zonaTitulo, grosor, alto * 0.05, alto * 0.03);
-  const nombreAutor = autorDeLomo(libro.autor);
-  const autor = ajustar(nombreAutor, zonaAutor * 0.88, grosor, alto * 0.024, alto * 0.019, 0.74);
+  const { t: titulo, a: autor, autor: nombreAutor, zonaAutor } = repartir(libro.titulo, autorDeLomo(libro.autor), alto, grosor, bloque);
 
   const estilo: CSSProperties = {
     width: grosor,
@@ -90,7 +108,7 @@ export default function Lomo({ libro, aspecto, alto, grosor }: Props) {
       {/* Autor abajo, en versalitas */}
       <div className="flex shrink-0 items-start justify-center overflow-hidden pb-[8%]" style={{ height: zonaAutor }}>
         <span
-          className="block max-h-full overflow-hidden leading-[1.15] tracking-[0.08em] uppercase opacity-80"
+          className="block max-h-full overflow-hidden leading-[1.15] font-medium tracking-[0.03em] uppercase"
           style={{ ...vertical, fontSize: autor.tam, whiteSpace: autor.lineas === 1 ? "nowrap" : "normal", textWrap: "balance" }}
         >
           {nombreAutor}

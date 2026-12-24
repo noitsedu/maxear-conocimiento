@@ -56,7 +56,7 @@ export default function BarraTramos({ actual, alElegir, presentes, duracion }: P
               onClick={() => alElegir(id)}
               aria-current={esActual || undefined}
               title={tramos[id].descripcion}
-              className={`relative z-10 rounded-full px-3.5 py-[7px] text-[13px] font-semibold tracking-[-0.01em] whitespace-nowrap transition-colors duration-500 md:px-5 md:text-[15px] ${
+              className={`relative z-10 min-h-11 rounded-full px-3.5 text-[13px] font-semibold tracking-[-0.01em] whitespace-nowrap transition-colors duration-500 md:px-5 md:text-[15px] ${
                 esActual ? "text-tinta" : "text-tinta-2 hover:text-tinta"
               }`}
             >

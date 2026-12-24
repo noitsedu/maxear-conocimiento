@@ -63,6 +63,13 @@ function grupos(px) {
 const CLARO = [247, 244, 238];
 const OSCURO = [24, 22, 20];
 const resultado = {};
+const letraPara = (c) => (contraste(c, CLARO) >= contraste(c, OSCURO) ? CLARO : OSCURO);
+/** Si ninguna letra se lee bien encima (contraste 4,5), aparta el color poco a poco hasta que sí. */
+function legible(c) {
+  const letra = letraPara(c);
+  while (contraste(c.map(Math.round), letra) < 4.6) c = c.map((v) => (letra === CLARO ? v * 0.98 : v + (255 - v) * 0.02));
+  return c;
+}
 
 for (const archivo of readdirSync(DIR).filter((f) => f.endsWith(".jpg")).sort()) {
   const slug = archivo.replace(/\.jpg$/, "");
@@ -79,18 +86,18 @@ for (const archivo of readdirSync(DIR).filter((f) => f.endsWith(".jpg")).sort())
   const gs = grupos(leerBMP(bmp));
 
   // Fondo del lomo: el color que más ocupa en la portada
-  const fondo = gs[0].color;
+  const fondo = legible(gs[0].color);
   // Acento (bloque del número): color abundante, distinto del fondo, con preferencia por los vivos
   const candidatos = gs.filter((g) => dist(g.color, fondo) > 90);
-  const acento = candidatos.length
+  const acento = legible(candidatos.length
     ? candidatos.sort((a, b) => b.n * (0.4 + saturacion(b.color)) - a.n * (0.4 + saturacion(a.color)))[0].color
-    : fondo.map((v) => (luminancia(fondo) > 0.4 ? v * 0.7 : v + (255 - v) * 0.35));
+    : fondo.map((v) => (luminancia(fondo) > 0.4 ? v * 0.7 : v + (255 - v) * 0.35)));
 
   resultado[slug] = {
     fondo: hex(fondo),
-    texto: hex(contraste(fondo, CLARO) >= contraste(fondo, OSCURO) ? CLARO : OSCURO),
+    texto: hex(letraPara(fondo)),
     acento: hex(acento),
-    textoAcento: hex(contraste(acento, CLARO) >= contraste(acento, OSCURO) ? CLARO : OSCURO),
+    textoAcento: hex(letraPara(acento)),
     aspecto: Number((ancho / alto).toFixed(3)),
     // Huella del archivo: cambia si cambias la imagen, para que nadie vea la portada antigua en caché
     version: createHash("md5").update(readFileSync(ruta)).digest("hex").slice(0, 8),

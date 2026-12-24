@@ -1,5 +1,6 @@
 import type { LibroCatalogo } from "@/lib/catalogo";
-import { DE_FICCION, type Respuestas } from "@/lib/listas/respuestas";
+import { DE_FICCION, TEMAS, type Respuestas } from "@/lib/listas/respuestas";
+import type { Libro } from "@/lib/tipos";
 
 // ─── La máquina de listas ─────────────────────────────────────────────────────
 // Convierte las respuestas del formulario en una lista ordenada de fácil a difícil.
@@ -22,10 +23,11 @@ const NOVELAS_DE_OTROS_TEMAS = new Set([
   "la-joven-de-la-perla", "el-dia-que-nietzsche-lloro", "la-meta", "circe", "la-cancion-de-aquiles", "leyendas",
   "las-mil-y-una-noches", "mitos-nordicos", "metamorfosis", "el-clamor-de-los-bosques",
 ]);
-const esNovela = (l: LibroCatalogo) => DE_FICCION.includes(l.categoria) || (l.categoria === "derecho" && l.tema2 === "literatura") || NOVELAS_DE_OTROS_TEMAS.has(l.slug);
+export const esNovela = (l: Pick<LibroCatalogo, "slug" | "categoria" | "tema2">) => DE_FICCION.includes(l.categoria) || (l.categoria === "derecho" && l.tema2 === "literatura") || NOVELAS_DE_OTROS_TEMAS.has(l.slug);
 
+/** «excluir»: libros ya vistos, del más antiguo al más reciente. */
 export function elegir(r: Respuestas, catalogo: LibroCatalogo[], excluir: string[] = [], azar = Math.random): LibroCatalogo[] {
-  const fuera = new Set(excluir);
+  const visto = new Map(excluir.map((slug, i) => [slug, i])); // cuanto más alto, más reciente
   const encaja = (l: LibroCatalogo) => r.temas.includes(l.categoria) || (l.tema2 !== undefined && r.temas.includes(l.tema2));
   const enIdioma = (l: LibroCatalogo) => (r.idioma === "es" ? !l.soloEn : r.idioma === "en" ? Boolean(l.en) : true);
   const soloFiccion = r.temas.every((t) => DE_FICCION.includes(t));
@@ -35,12 +37,16 @@ export function elegir(r: Respuestas, catalogo: LibroCatalogo[], excluir: string
   const nota = new Map(catalogo.map((l) => [l, (r.temas.includes(l.categoria) ? 3 : 0) + (l.deLaCasa ? 0.8 : 0) + azar() * 3]));
   const posibles = catalogo.filter((l) => l.porque && enIdioma(l) && encaja(l)).sort((a, b) => nota.get(b)! - nota.get(a)!);
 
-  // Rondas de más a menos exigentes: si no hay bastantes libros perfectos, se va cediendo
+  // Rondas de más a menos exigentes: si no hay bastantes libros perfectos, se va cediendo.
+  // Antes que cambiar de tipo se repite algún libro, empezando por el que hace más tiempo que se vio.
+  const nuevos = posibles.filter((l) => !visto.has(l.slug));
+  const repetidos = posibles.filter((l) => visto.has(l.slug)).sort((a, b) => visto.get(a.slug)! - visto.get(b.slug)!);
   const rondas = [
-    posibles.filter((l) => !fuera.has(l.slug) && delTipo(l) && l.semanas <= TOPE[r.tiempo]),
-    posibles.filter((l) => !fuera.has(l.slug) && delTipo(l)),
-    posibles.filter((l) => !fuera.has(l.slug)),
-    posibles, // incluye los de la lista anterior
+    nuevos.filter((l) => delTipo(l) && l.semanas <= TOPE[r.tiempo]),
+    nuevos.filter(delTipo),
+    repetidos.filter(delTipo),
+    nuevos,
+    repetidos,
   ];
 
   const reparto = REPARTO[r.nivel];
@@ -72,16 +78,39 @@ export function elegir(r: Respuestas, catalogo: LibroCatalogo[], excluir: string
   }
   coger(posibles, r.cuantos - elegidos.length); // último recurso: cualquier tramo
 
+  // Ningún tema elegido se queda sin sitio: cada uno tiene un mínimo (algo más de la mitad de su parte).
+  // Si no llega, entra un libro suyo en lugar de uno del tema más repetido, y de dificultad parecida.
+  const minimo = Math.max(1, Math.round((r.cuantos / r.temas.length) * 0.6));
+  const porPreferencia = [...new Set(rondas.flat())];
+  for (const tema of r.temas) {
+    while ((porTema.get(tema) ?? 0) < minimo) {
+      const sobra = [...porTema].filter(([t, n]) => t !== tema && n > minimo).sort((a, b) => b[1] - a[1])[0]?.[0];
+      const libres = porPreferencia.filter((l) => temaDe(l) === tema && !elegidos.includes(l) && (l.autor === "Anónimo" || (porAutor.get(l.autor) ?? 0) < 2));
+      const entra = libres.find((l) => reparto[l.tramo - 1] > 0 && l.semanas <= TOPE[r.tiempo]) ?? libres[0];
+      if (!sobra || !entra) break;
+      const sale = elegidos.filter((l) => temaDe(l) === sobra).sort((a, b) => Math.abs(a.tramo - entra.tramo) - Math.abs(b.tramo - entra.tramo))[0];
+      elegidos[elegidos.indexOf(sale)] = entra;
+      porAutor.set(sale.autor, porAutor.get(sale.autor)! - 1);
+      porAutor.set(entra.autor, (porAutor.get(entra.autor) ?? 0) + 1);
+      porTema.set(sobra, porTema.get(sobra)! - 1);
+      porTema.set(tema, (porTema.get(tema) ?? 0) + 1);
+    }
+  }
+
   return elegidos.sort((a, b) => a.tramo - b.tramo || a.semanas - b.semanas);
 }
 
-/** Si no había suficientes libros que cumplieran todo, se dice. */
-export function avisoDe(lista: LibroCatalogo[], r: Respuestas): string {
+/** Lo que la lista no cumple al pie de la letra, dicho con naturalidad. Sale en el Resumen Editorial. */
+export function matizDe(lista: Libro[], r: Respuestas): string {
   const soloFiccion = r.temas.every((t) => DE_FICCION.includes(t));
-  if (lista.length < r.cuantos) return `De momento solo tengo ${lista.length} libros sobre esto. Añade otro tema y la lista crece.`;
-  if (!soloFiccion && r.tipo === "novela" && lista.some((l) => !esNovela(l))) return "No tengo tantas novelas sobre esto, así que he completado con no ficción.";
-  if (!soloFiccion && r.tipo === "ensayo" && lista.some(esNovela)) return "No tengo tanta no ficción sobre esto, así que he completado con novelas.";
-  if (lista.some((l) => !REPARTO[r.nivel][l.tramo - 1])) return "Es un tema exigente: alguno de estos libros es más denso de lo que pedías.";
-  if (lista.some((l) => l.semanas > TOPE[r.tiempo])) return "Hay algún libro más largo de lo que pedías: no tengo tantos cortos sobre esto.";
+  if (lista.length < r.cuantos) return `Son ${lista.length} y no ${r.cuantos}: es todo lo que hay de tus temas. Con un tema más, la lista crece.`;
+  if (!soloFiccion && r.tipo !== "mezcla") {
+    const cambiados = lista.filter((l) => esNovela(l) !== (r.tipo === "novela"));
+    const temas = r.temas.filter((t) => cambiados.some((l) => (r.temas.includes(l.categoria) ? l.categoria : l.tema2) === t));
+    const nombres = temas.map((t) => TEMAS.find((x) => x.id === t)!.nombre.toLowerCase()).join(", ");
+    if (cambiados.length) return r.tipo === "novela" ? `Donde faltaban novelas (${nombres}), entra no ficción.` : `Donde faltaba no ficción (${nombres}), entran novelas.`;
+  }
+  if (lista.some((l) => !REPARTO[r.nivel][l.tramo - 1])) return "Alguno es más denso de lo que pedías: el tema viene así.";
+  if (lista.some((l) => l.semanas > TOPE[r.tiempo])) return "Alguno es más largo de lo que pedías, pero se lo ha ganado.";
   return "";
 }

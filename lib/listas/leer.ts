@@ -9,14 +9,17 @@ export function leerLista(p: Record<string, string | string[] | undefined>) {
   const respuestas = leerRespuestas(p);
   const slugs = libros.map((l) => l.slug).join(",");
   const parametros = respuestas ? comoParametros(respuestas).toString() : "";
+  // El título solo promete los temas que de verdad están en la lista
+  const presentes = respuestas?.temas.filter((t) => libros.some((l) => l.categoria === t || l.tema2 === t)) ?? [];
+  const reales = respuestas && { ...respuestas, temas: presentes.length ? presentes : respuestas.temas };
   return {
     libros,
     respuestas,
     parametros, // solo las respuestas
     consulta: `${parametros && `${parametros}&`}l=${slugs}`, // respuestas y libros
     items: aItems(libros, { enIngles: respuestas?.idioma === "en" }),
-    temas: respuestas ? tituloDe(respuestas) : "Del más fácil al más difícil",
-    titulo: respuestas ? tituloGracioso(respuestas) : "Una lista con mucho peligro",
-    detalle: respuestas ? detalleDe(respuestas, libros.length) : `${libros.length} ${libros.length === 1 ? "libro" : "libros"}, de menos a más difícil.`,
+    temas: reales ? tituloDe(reales) : "Del más fácil al más difícil",
+    titulo: reales ? tituloGracioso(reales) : "Una lista con mucho peligro",
+    detalle: reales ? detalleDe(reales, libros.length) : `${libros.length} ${libros.length === 1 ? "libro" : "libros"}, de menos a más difícil.`,
   };
 }

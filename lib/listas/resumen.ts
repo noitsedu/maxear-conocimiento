@@ -2,6 +2,7 @@ import { APORTES } from "@/data/aportes";
 import { categorias } from "@/data/categorias";
 import { tramos } from "@/data/tramos";
 import type { Item, LibroCatalogo } from "@/lib/catalogo";
+import { matizDe } from "@/lib/listas/elegir";
 import { TEMAS, type Respuestas } from "@/lib/listas/respuestas";
 import type { CategoriaId, TramoId } from "@/lib/tipos";
 
@@ -60,10 +61,11 @@ function seleccionDe({ items, catalogo, respuestas, deLaCasa }: Datos): Resumen[
   // Solo se habla de los temas que de verdad están en la lista
   const partes = conLibros.map((t, i) => (i === 0 ? `${mayuscula(nombreDe(t))} pone ${APORTES[t]}` : `${nombreDe(t)}, ${APORTES[t]}`));
   const reparto = temas.filter((t) => cuenta.get(t)).map((t) => `${cuenta.get(t)} de ${nombreDe(t)}`);
+  const matiz = matizDe(libros, respuestas);
   const falta = sinLibros.length ? ` De ${enumerar(sinLibros.map(nombreDe))} no hay ninguno que encajara con lo que pediste.` : "";
   return {
     tesis: `${partes.join("; ")}.`,
-    cobertura: `En el catálogo hay ${cuantos(candidatos)} de tus temas${idioma === "ambos" ? "" : " en el idioma que pediste"}. Aquí ${libros.length === 1 ? "está uno" : `están ${libros.length}`}${reparto.length > 1 ? `: ${enumerar(reparto)}` : libros.length > 1 ? `, todos de ${nombreDe(temas.find((t) => cuenta.get(t))!)}` : ""}.${falta}`,
+    cobertura: `En el catálogo hay ${cuantos(candidatos)} de tus temas${idioma === "ambos" ? "" : " en el idioma que pediste"}. Aquí ${libros.length === 1 ? "está uno" : `están ${libros.length}`}${reparto.length > 1 ? `: ${enumerar(reparto)}` : libros.length > 1 ? `, todos de ${nombreDe(temas.find((t) => cuenta.get(t))!)}` : ""}.${falta}${matiz && ` ${matiz}`}`,
   };
 }
 
