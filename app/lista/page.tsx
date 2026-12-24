@@ -4,8 +4,11 @@ import { Suspense } from "react";
 import AccionesLista from "@/components/AccionesLista";
 import Estanteria3D from "@/components/Estanteria3D";
 import Marco from "@/components/Marco";
+import ResumenEditorial from "@/components/ResumenEditorial";
+import { catalogo } from "@/lib/catalogo";
 import { avisoDe } from "@/lib/listas/elegir";
 import { leerLista } from "@/lib/listas/leer";
+import { resumenDe } from "@/lib/listas/resumen";
 
 // Una lista: /lista?temas=…&nivel=…&…&l=<libro>,<libro>…
 // Todo está en la dirección (respuestas y libros), así que se comparte sin base de datos.
@@ -38,6 +41,7 @@ async function Lista(props: PageProps<"/lista">) {
         {/* «key»: cada lista estrena estantería y empieza por su primer libro */}
         <Estanteria3D key={consulta} items={items} tituloPagina={`${titulo} · ¿Cómo maxear tu conocimiento?`} urlCierre={`/lista?${consulta}`} />
       </div>
+      <ResumenEditorial {...resumenDe({ items, catalogo, respuestas })} />
     </>
   );
 }

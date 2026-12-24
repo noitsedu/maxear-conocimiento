@@ -1,0 +1,36 @@
+import type { CategoriaId } from "@/lib/tipos";
+
+// Qué pone cada tema en una lista. Se lee así: «Finanzas técnicas pone…; humor, …».
+// Lo usa el Resumen Editorial (lib/listas/resumen.ts).
+export const APORTES: Record<CategoriaId, string> = {
+  dinero: "la calma con tu sueldo",
+  finanzas: "el ojo para leer los números de una empresa",
+  economia: "el mapa de por qué todo cuesta lo que cuesta",
+  negocios: "las ganas de montar algo, y los golpes de quien ya lo montó",
+  problemas: "el método para desatascarte",
+  matematicas: "el gusto por demostrar las cosas",
+  estadistica: "el olfato para pillar un dato tramposo",
+  filosofia: "las preguntas que no caducan",
+  comunicacion: "las palabras para que te hagan caso",
+  "filosofia-practica": "la serenidad para los martes malos",
+  "desarrollo-personal": "el empujón para empezar",
+  psicologia: "el manual de tu propia cabeza",
+  salud: "el cuerpo que lleva la cabeza a todas partes",
+  biografia: "la prueba de que a otros también les salió mal antes",
+  historia: "el contexto de casi todo lo que sale en las noticias",
+  politica: "las razones de quien no piensa como tú",
+  derecho: "las reglas del juego y quién las escribe",
+  ciencia: "el asombro con pruebas",
+  tecnologia: "el aviso de lo que viene",
+  naturaleza: "el recordatorio de que aquí no vivimos solos",
+  mitos: "las historias de las que salen todas las demás",
+  arte: "los ojos para mirar despacio",
+  "musica-cine": "lo que pasó detrás del escenario",
+  viajes: "las ganas de hacer la maleta",
+  literatura: "las vidas que no te va a dar tiempo a vivir",
+  misterio: "la necesidad de leer una página más",
+  "ciencia-ficcion": "los mundos que explican este",
+  comic: "lo que un dibujo cuenta mejor que un párrafo",
+  humor: "la distancia para no tomarte tan en serio",
+  especial: "el guiño",
+};

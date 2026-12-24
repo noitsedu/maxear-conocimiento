@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Estanteria3D from "@/components/Estanteria3D";
 import Marco from "@/components/Marco";
+import ResumenEditorial from "@/components/ResumenEditorial";
 import rutasDatos from "@/data/rutas.json";
 import { aItems, catalogo } from "@/lib/catalogo";
+import { resumenDe } from "@/lib/listas/resumen";
 
 // La lista de la casa: los 52 libros originales y las rutas de «¿Por dónde empiezo?».
 export const metadata: Metadata = {
@@ -30,6 +32,7 @@ export default function PaginaLos52() {
       <div className="mt-5 w-full">
         <Estanteria3D items={items} rutas={rutas} tituloPagina={String(metadata.title)} urlCierre="/los-52" />
       </div>
+      <ResumenEditorial {...resumenDe({ items, catalogo, deLaCasa: true })} />
     </Marco>
   );
 }
