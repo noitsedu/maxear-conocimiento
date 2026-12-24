@@ -1,11 +1,13 @@
 # ¿Cómo maxear tu conocimiento?
 
-52 libros, uno por semana. Entra por curiosidad y sal pensando distinto.
+Contesta a seis preguntas y llévate una lista de libros que sí vas a leer: por dónde empezar, qué va después y por qué.
 
-Una estantería 3D con un itinerario de lectura en cuatro tramos —de lo que engancha a lo que va en serio—,
-una ficha para cada libro y cinco rutas temáticas para saber por dónde empezar.
+Más de 1.400 libros de 31 temas, en una estantería 3D hecha solo con CSS. Sin registro, sin base de datos y sin IA:
+cada lista vive en su propia dirección, así que se comparte copiando el enlace.
 
 ## Ver la web en tu ordenador
+
+Necesitas [Node.js](https://nodejs.org).
 
 ```bash
 npm install   # solo la primera vez
@@ -14,22 +16,31 @@ npm run dev
 
 Después abre http://localhost:3000.
 
-## Dónde está cada cosa
+## Qué tocar para cambiar cada cosa
 
-| Qué | Dónde |
+| Quiero cambiar… | Archivo |
 |---|---|
-| Los 52 libros (orden, tramo, semanas) | `data/libros.json` |
-| Textos de cada ficha (de qué va, gancho y venta) | `data/fichas.json` |
-| Rutas de «¿Por dónde empiezo?» | `data/rutas.json` |
-| Portadas | `public/portadas/<slug>.jpg` (procedencia en `data/portadas.json`) |
-| Estantería 3D | `components/Estanteria3D.tsx` y `components/Libro3D.tsx` |
-| Ficha del libro | `components/FichaLibro.tsx` |
+| La tienda donde se compran los libros | `lib/compra.ts` |
+| Los textos de la web (botones, avisos, menús) | `data/textos.ts` |
+| El título y la descripción al compartir | `lib/sitio.ts` |
+| Los libros (un archivo por tema, una línea por libro) | `data/catalogo/*.txt` y después `node scripts/crear-catalogo.mjs` |
+| La lista fija de los 52 | `data/libros.json` |
+| Las preguntas del formulario | `lib/listas/respuestas.ts` |
+| Cómo se eligen los libros | `lib/listas/elegir.ts` |
 | Colores y tipografías | `app/globals.css` |
 
-## Cambiar o añadir una portada
+Después de tocar libros, portadas o colores: `npm run comprobar`.
 
-1. Guarda la imagen como `public/portadas/<slug>.jpg`.
+## Cambiar una portada
+
+1. Guarda la imagen como `public/portadas/<slug>.jpg`. El *slug* es el final de la dirección del libro: `/libro/<slug>`.
 2. Ejecuta `node scripts/colores-portadas.mjs` para recalcular los colores del lomo.
+
+## Publicar
+
+Cada cambio que llega a la rama `main` se publica solo en Vercel en un par de minutos.
+
+Con dominio propio, añade en Vercel la variable `SITIO_URL` (por ejemplo `https://midominio.com`) para que las tarjetas al compartir usen esa dirección.
 
 ## Aviso
 
